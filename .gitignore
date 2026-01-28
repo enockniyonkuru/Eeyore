@@ -172,3 +172,32 @@ cython_debug/
 
 # PyPI configuration file
 .pypirc
+# Hugging Face Datasets and Cache
+data/huggingface_cache/
+data/models/
+data/datasets/
+.cache/
+
+# Model checkpoints and weights
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.parquet
+models/
+checkpoints/
+
+# Training outputs
+runs/
+outputs/
+logs/
+wandb/
+.wandb/
+
+# Virtual environments
+.venv/
+venv/
+
+# OS files
+.DS_Store
