@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eeyore - Interactive Patient Simulation</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            display: flex;
+            gap: 20px;
+            max-width: 1400px;
+            width: 100%;
+            height: 90vh;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            width: 350px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+            display: flex;
+            flex-direction: column;
+            padding: 20px;
+            overflow-y: auto;
+        }
+
+        .sidebar h2 {
+            color: #667eea;
+            margin-bottom: 20px;
+            font-size: 1.5em;
+        }
+
+        .profile-selector {
+            margin-bottom: 30px;
+        }
+
+        .profile-selector label {
+            display: block;
+            color: #333;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        .profile-selector select {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #667eea;
+            border-radius: 8px;
+            font-size: 1em;
+            cursor: pointer;
+            background-color: white;
+        }
+
+        .profile-info {
+            background: #f5f7fa;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+
+        .profile-info h3 {
+            color: #667eea;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+
+        .profile-info p {
+            color: #555;
+            font-size: 0.9em;
+            margin-bottom: 8px;
+            line-height: 1.4;
+        }
+
+        .profile-info strong {
+            color: #333;
+        }
+
+        .start-btn {
+            width: 100%;
+            padding: 14px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.1em;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .start-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+        }
+
+        .start-btn:active {
+            transform: translateY(0);
+        }
+
+        /* Main chat area */
+        .main {
+            flex: 1;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 25px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .header h1 {
+            font-size: 2em;
+            margin-bottom: 5px;
+        }
+
+        .header p {
+            font-size: 0.95em;
+            opacity: 0.9;
+        }
+
+        .chat-messages {
+            flex: 1;
+            padding: 30px;
+            overflow-y: auto;
+            background: #f9fafb;
+        }
+
+        .message {
+            margin-bottom: 20px;
+            display: flex;
+            animation: slideIn 0.3s ease;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .message.therapist {
+            justify-content: flex-end;
+        }
+
+        .message.patient {
+            justify-content: flex-start;
+        }
+
+        .message-content {
+            max-width: 70%;
+            padding: 15px 20px;
+            border-radius: 12px;
+            line-height: 1.5;
+            word-wrap: break-word;
+        }
+
+        .message.therapist .message-content {
+            background: #667eea;
+            color: white;
+            border-bottom-right-radius: 4px;
+        }
+
+        .message.patient .message-content {
+            background: #e5e7eb;
+            color: #333;
+            border-bottom-left-radius: 4px;
+        }
+
+        .message-label {
+            font-size: 0.8em;
+            font-weight: 600;
+            margin-bottom: 5px;
+            margin-left: 5px;
+            color: #666;
+        }
+
+        .message.therapist .message-label {
+            text-align: right;
+            margin-right: 5px;
+            margin-left: 0;
+            color: #667eea;
+        }
+
+        .message.patient .message-label {
+            color: #764ba2;
+        }
+
+        .loading {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: #667eea;
+            font-style: italic;
+        }
+
+        .loading-dot {
+            width: 8px;
+            height: 8px;
+            background: #667eea;
+            border-radius: 50%;
+            animation: loading 1.4s infinite;
+        }
+
+        .loading-dot:nth-child(2) {
+            animation-delay: 0.2s;
+        }
+
+        .loading-dot:nth-child(3) {
+            animation-delay: 0.4s;
+        }
+
+        @keyframes loading {
+            0%, 80%, 100% { opacity: 0.3; }
+            40% { opacity: 1; }
+        }
+
+        /* Input area */
+        .input-area {
+            padding: 20px;
+            background: white;
+            border-top: 1px solid #e5e7eb;
+            display: flex;
+            gap: 10px;
+        }
+
+        .input-area.disabled {
+            opacity: 0.5;
+            pointer-events: none;
+        }
+
+        .input-field {
+            flex: 1;
+            padding: 14px;
+            border: 2px solid #e5e7eb;
+            border-radius: 8px;
+            font-size: 1em;
+            font-family: inherit;
+            transition: border-color 0.2s;
+        }
+
+        .input-field:focus {
+            outline: none;
+            border-color: #667eea;
+            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+        }
+
+        .input-field:disabled {
+            background: #f5f5f5;
+            color: #999;
+        }
+
+        .send-btn {
+            padding: 14px 30px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 1em;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+            min-width: 100px;
+        }
+
+        .send-btn:hover:not(:disabled) {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+        }
+
+        .send-btn:active:not(:disabled) {
+            transform: translateY(0);
+        }
+
+        .send-btn:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+
+        .welcome-screen {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100%;
+            text-align: center;
+            color: #999;
+        }
+
+        .welcome-screen h2 {
+            color: #667eea;
+            margin-bottom: 15px;
+            font-size: 1.5em;
+        }
+
+        .welcome-screen p {
+            font-size: 1.1em;
+            margin-bottom: 10px;
+        }
+
+        .error-message {
+            background: #fee;
+            color: #c33;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            border-left: 4px solid #c33;
+        }
+
+        @media (max-width: 1024px) {
+            .container {
+                flex-direction: column;
+                height: auto;
+                max-height: 100vh;
+            }
+
+            .sidebar {
+                width: 100%;
+                height: auto;
+            }
+
+            .main {
+                height: 60vh;
+            }
+
+            .message-content {
+                max-width: 85%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <h2>🧠 Eeyore</h2>
+            
+            <div class="profile-selector">
+                <label for="profile-select">Select Patient Profile:</label>
+                <select id="profile-select">
+                    <option value="0">Profile #1 - Loading...</option>
+                </select>
+            </div>
+
+            <div id="profile-display" class="profile-info" style="display: none;">
+                <h3>Patient Information</h3>
+                <p><strong>Age:</strong> <span id="profile-age">-</span></p>
+                <p><strong>Depression:</strong> <span id="profile-depression">-</span></p>
+                <p><strong>Suicidal Ideation:</strong> <span id="profile-suicidal">-</span></p>
+                <p><strong>Situation:</strong> <span id="profile-situation">-</span></p>
+            </div>
+
+            <button class="start-btn" id="start-session-btn">Start Session</button>
+
+            <div id="error-message" class="error-message" style="display: none; margin-top: 20px;"></div>
+        </div>
+
+        <!-- Main Chat Area -->
+        <div class="main">
+            <div class="header">
+                <h1>🧑‍⚕️ Therapy Session</h1>
+                <p id="session-status">Select a patient profile and start a session</p>
+            </div>
+
+            <div class="chat-messages" id="chat-messages">
+                <div class="welcome-screen">
+                    <h2>Welcome to Eeyore</h2>
+                    <p>Select a patient profile from the sidebar</p>
+                    <p>and click "Start Session" to begin</p>
+                </div>
+            </div>
+
+            <div class="input-area disabled" id="input-area">
+                <input 
+                    type="text" 
+                    class="input-field" 
+                    id="message-input" 
+                    placeholder="Type your response..." 
+                    disabled
+                >
+                <button class="send-btn" id="send-btn" disabled>Send</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const profileSelect = document.getElementById('profile-select');
+        const profileDisplay = document.getElementById('profile-display');
+        const startBtn = document.getElementById('start-session-btn');
+        const chatMessages = document.getElementById('chat-messages');
+        const messageInput = document.getElementById('message-input');
+        const sendBtn = document.getElementById('send-btn');
+        const inputArea = document.getElementById('input-area');
+        const sessionStatus = document.getElementById('session-status');
+        const errorMessage = document.getElementById('error-message');
+
+        let currentSessionId = null;
+        let isWaitingForResponse = false;
+        let availableProfiles = [];
+
+        // Load available profiles
+        async function loadProfiles() {
+            try {
+                const response = await fetch('/api/get-profiles');
+                const data = await response.json();
+                
+                if (data.success) {
+                    availableProfiles = data.profiles;
+                    profileSelect.innerHTML = '';
+                    
+                    data.profiles.forEach(p => {
+                        const option = document.createElement('option');
+                        option.value = p.index;
+                        option.textContent = `Profile #${p.index + 1} - Age ${p.age} (${p.depression})`;
+                        profileSelect.appendChild(option);
+                    });
+
+                    updateProfileDisplay();
+                }
+            } catch (error) {
+                console.error('Error loading profiles:', error);
+                showError('Failed to load profiles');
+            }
+        }
+
+        // Update profile display
+        function updateProfileDisplay() {
+            const selectedIdx = parseInt(profileSelect.value);
+            const profile = availableProfiles[selectedIdx];
+            
+            if (profile) {
+                document.getElementById('profile-age').textContent = profile.age;
+                document.getElementById('profile-depression').textContent = profile.depression;
+                document.getElementById('profile-situation').textContent = profile.situation;
+                profileDisplay.style.display = 'block';
+            }
+        }
+
+        // Start a new session
+        startBtn.addEventListener('click', async () => {
+            const profileIdx = parseInt(profileSelect.value);
+            currentSessionId = `session_${Date.now()}`;
+            
+            startBtn.disabled = true;
+            startBtn.textContent = 'Starting...';
+            
+            try {
+                const response = await fetch('/api/start-session', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        profile_idx: profileIdx,
+                        session_id: currentSessionId
+                    })
+                });
+
+                const data = await response.json();
+
+                if (data.success) {
+                    // Clear chat
+                    chatMessages.innerHTML = '';
+                    
+                    // Add therapist's opening
+                    addMessage('Therapist', data.initial_greeting, 'therapist');
+                    
+                    // Add patient's response
+                    setTimeout(() => {
+                        addMessage('Patient (Eeyore)', data.patient_response, 'patient');
+                        
+                        // Enable input
+                        messageInput.disabled = false;
+                        sendBtn.disabled = false;
+                        inputArea.classList.remove('disabled');
+                        sessionStatus.textContent = `In session with patient (Profile #${profileIdx + 1})`;
+                        errorMessage.style.display = 'none';
+                    }, 500);
+                } else {
+                    showError(data.error || 'Failed to start session');
+                }
+            } catch (error) {
+                console.error('Error starting session:', error);
+                showError('Failed to start session. Make sure the API server is running.');
+            } finally {
+                startBtn.disabled = false;
+                startBtn.textContent = 'Start Session';
+            }
+        });
+
+        // Send message
+        async function sendMessage() {
+            const message = messageInput.value.trim();
+            
+            if (!message || isWaitingForResponse || !currentSessionId) return;
+
+            // Add therapist message
+            addMessage('You (Therapist)', message, 'therapist');
+            messageInput.value = '';
+            
+            // Show loading
+            isWaitingForResponse = true;
+            sendBtn.disabled = true;
+            messageInput.disabled = true;
+            
+            const loadingId = `loading_${Date.now()}`;
+            chatMessages.innerHTML += `
+                <div class="message patient" id="${loadingId}">
+                    <div class="message-content">
+                        <div class="loading">
+                            <span>Patient is thinking</span>
+                            <div class="loading-dot"></div>
+                            <div class="loading-dot"></div>
+                            <div class="loading-dot"></div>
+                        </div>
+                    </div>
+                </div>
+            `;
+            
+            chatMessages.scrollTop = chatMessages.scrollHeight;
+
+            try {
+                const response = await fetch('/api/send-message', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        message: message,
+                        session_id: currentSessionId
+                    })
+                });
+
+                const data = await response.json();
+
+                // Remove loading
+                document.getElementById(loadingId).remove();
+
+                if (data.success) {
+                    addMessage('Patient (Eeyore)', data.patient_response, 'patient');
+                    errorMessage.style.display = 'none';
+                } else {
+                    showError(data.error || 'Failed to get response');
+                }
+            } catch (error) {
+                console.error('Error sending message:', error);
+                document.getElementById(loadingId).remove();
+                showError('Failed to send message');
+            } finally {
+                isWaitingForResponse = false;
+                sendBtn.disabled = false;
+                messageInput.disabled = false;
+                messageInput.focus();
+            }
+        }
+
+        // Add message to chat
+        function addMessage(sender, content, type) {
+            const messageDiv = document.createElement('div');
+            messageDiv.className = `message ${type}`;
+            messageDiv.innerHTML = `
+                <div>
+                    <div class="message-label">${sender}</div>
+                    <div class="message-content">${escapeHtml(content)}</div>
+                </div>
+            `;
+            
+            chatMessages.appendChild(messageDiv);
+            chatMessages.scrollTop = chatMessages.scrollHeight;
+        }
+
+        // Escape HTML
+        function escapeHtml(text) {
+            const div = document.createElement('div');
+            div.textContent = text;
+            return div.innerHTML;
+        }
+
+        // Show error
+        function showError(message) {
+            errorMessage.textContent = '❌ ' + message;
+            errorMessage.style.display = 'block';
+        }
+
+        // Event listeners
+        profileSelect.addEventListener('change', updateProfileDisplay);
+        
+        sendBtn.addEventListener('click', sendMessage);
+        messageInput.addEventListener('keypress', (e) => {
+            if (e.key === 'Enter' && !e.shiftKey) {
+                e.preventDefault();
+                sendMessage();
+            }
+        });
+
+        // Initialize
+        loadProfiles();
+    </script>
+</body>
+</html>

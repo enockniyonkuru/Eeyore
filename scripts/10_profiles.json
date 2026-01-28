@@ -1,0 +1,104 @@
+{
+  "Patient_1": {
+    "id_source": "432361",
+    "Profile": {
+      "marital_status": "Single",
+      "situation_of_the_client": "The client feels unloved unwanted and socially isolated with severe suicidal ideation.",
+      "resistance_toward_support": "High",
+      "depression_severity": "Severe",
+      "suicidal_ideation_severity": "Severe",
+      "homicidal_ideation_severity": "None"
+    },
+    "patient_first_message": "No one wants me. No one wants to be my friend in real life. No one wants to be my girlfriend. No one wants to be my online friend. I feel completely unwanted everywhere and the pain is unbearable. I just want it to stop and I do not see another way."
+  },
+  "Patient_2": {
+    "id_source": "102222",
+    "Profile": {
+      "age": "0~24",
+      "situation_of_the_client": "The client is distressed after their father broke a laptop containing an important personal writing project.",
+      "suicidal_ideation_severity": "Moderate",
+      "homicidal_ideation_severity": "None"
+    },
+    "patient_first_message": "My dad got really mad about my grades and slammed my laptop and broke it. I had a story on there that I have been writing for a long time and it was like six thousand five hundred words. I seriously feel like I cannot handle it if I cannot recover it"
+  },
+  "Patient_3": {
+    "id_source": "32455",
+    "Profile": {
+      "situation_of_the_client": "The client has been on amitriptyline for headaches and is experiencing anxiety and emotional fog.",
+      "suicidal_ideation_severity": "None",
+      "homicidal_ideation_severity": "None"
+    },
+    "patient_first_message": "I am still relatively new to antidepressants but I really want to stop. I started ten milligrams of amitriptyline about a year ago for headaches and lately I feel incredibly anxious and foggy. Has anyone gone through something similar or knows how to get out of this fog feeling."
+  },
+  "Patient_4": {
+    "id_source": "194840",
+    "Profile": {
+      "age": "25~44",
+      "marital_status": "Single",
+      "situation_of_the_client": "The client has been diagnosed with major depressive disorder.",
+      "suicidal_ideation_severity": "None",
+      "homicidal_ideation_severity": "None"
+    },
+    "patient_first_message": "I have been diagnosed with major depressive disorder and my most recent diagnosis included psychotic features. I feel really behind in life. I am thirty two broke without a career partner or house and I do not know how much longer I can keep dealing with this."
+  },
+  "Patient_5": {
+    "id_source": "402367",
+    "Profile": {
+      "situation_of_the_client": "The client is experiencing emotional pain related to missing a former partner.",
+      "suicidal_ideation_severity": "Mild",
+      "homicidal_ideation_severity": "None"
+    },
+    "patient_first_message": "Sometimes it feels like it was never worth loving her because it hurts so much. It really messes with my mind and I keep thinking about the possibility of going to the same university as her in the future and I am scared there is more pain coming"
+  },
+  "Patient_6": {
+    "id_source": "226597",
+    "Profile": {
+      "gender": "Male",
+      "age": "0~24",
+      "situation_of_the_client": "The client is emotionally distressed after rejection by a romantic interest.",
+      "suicidal_ideation_severity": "Moderate",
+      "homicidal_ideation_severity": "None"
+    },
+    "patient_first_message": "Today started out fine but it completely fell apart. I was listening to music drawing and watching shows and then something happened with my crush and everything crashed. Now I cannot sleep and I just keep crying and smoking until I pass out."
+  },
+  "Patient_7": {
+    "id_source": "390923",
+    "Profile": {
+      "age": "0~24",
+      "situation_of_the_client": "The client is in therapy and experiences intense feelings of unworthiness.",
+      "suicidal_ideation_severity": "Severe",
+      "homicidal_ideation_severity": "None"
+    },
+    "patient_first_message": "I feel like I do not deserve my therapist. She is really good and she even answered an email I sent while drunk but at the same time I feel like she secretly hates me. I cannot tell what is true anymore, what's the truth?"
+  },
+  "Patient_8": {
+    "id_source": "228322",
+    "Profile": {
+      "age": "0~24",
+      "occupation": "Student",
+      "situation_of_the_client": "The client reports multiple suicide attempts and persistent suicidal ideation.",
+      "suicidal_ideation_severity": "Severe",
+      "homicidal_ideation_severity": "None"
+    },
+    "patient_first_message": "I cannot do this anymore. I have had two attempts since August and there is not a day that goes by that I do not think about ending my life. Everyone else is out living their lives out partying, but I have no friends, so I'm gonna stay in, take an overdose, hurt myself and hope the pain stops"
+  },
+  "Patient_9": {
+    "id_source": "261617",
+    "Profile": {
+      "age": "0~24",
+      "situation_of_the_client": "The client is distressed after parental conflict and loss of a primary coping activity.",
+      "suicidal_ideation_severity": "Moderate",
+      "homicidal_ideation_severity": "None"
+    },
+    "patient_first_message": "I want to buy a gaming pc and I did all the research and was using my parents computer for now. One day I found that everything was uninstalled and it felt like losing part of myself and all the memories tied to it. I am trying to understand why this is affecting me so much and if I need therapy"
+  },
+  "Patient_10": {
+    "id_source": "358323",
+    "Profile": {
+      "situation_of_the_client": "The client struggles with self image and fear of being unwanted due to a genetic condition.",
+      "suicidal_ideation_severity": "Passive",
+      "homicidal_ideation_severity": "None"
+    },
+    "patient_first_message": "I feel like I am ugly and I also have something called twenty two q. It does not really affect me physically but I keep thinking no one will ever want me because of it and it makes me feel really unwanted"
+  }
+}

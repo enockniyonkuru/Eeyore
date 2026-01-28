@@ -1,0 +1,104 @@
+EEYORE CHATGPT INTERACTION SIMULATOR - UPDATED WITH GPT-5.2 & EEYORE MODEL
+==============================================================================
+
+✓ CHANGES IMPLEMENTED:
+
+1. SWITCHED TO GPT-5.2 FOR CHATGPT RESPONSES
+   - Updated model parameter from "gpt-4o" to "gpt-5.2"
+   - All ChatGPT responses now use the latest OpenAI model
+   - Maintains default parameters: temperature=0.7, top_p=1.0, no word limiting
+
+2. NOW USING ACTUAL EEYORE HUGGING FACE MODEL FOR PATIENT RESPONSES
+   - Loads: liusiyang/eeyore_sft_epoch2_dpo_round2_epoch1_llama3.1_8B
+   - 4-bit quantization enabled for efficient GPU usage
+   - Patient responses are authentic Eeyore model outputs (not ChatGPT simulation)
+   - Patient behavior reflects trained depression patterns
+
+3. HYBRID ARCHITECTURE
+   - ChatGPT (gpt-5.2): Provides supportive, professional responses
+   - Eeyore Model: Generates realistic depressed patient responses
+   - Conversation flow: Patient → ChatGPT → Patient (alternating)
+
+NOTEBOOK STRUCTURE:
+==============================================================================
+
+Cell 1: Install Dependencies
+Cell 2: Setup OpenAI API (gpt-5.2)
+Cell 3: Load Patient Profiles
+Cell 4: Load Eeyore Model from Hugging Face
+       - Initializes tokenizer
+       - Loads 4-bit quantized model
+       - Defines get_eeyore_patient_response() function
+       
+Cell 5: Define Conversation Function
+       - Uses gpt-5.2 for ChatGPT responses
+       - Uses Eeyore model for patient responses
+       - Tracks both models in conversation metadata
+       
+Cell 6: Run Conversation (5 turns, first patient)
+Cell 7: Save to JSON and text files
+Cell 8: Download files (or verify local save)
+Cell 9: View conversation summary
+
+MODEL SPECIFICATIONS:
+==============================================================================
+
+ChatGPT (for support responses):
+  - Model: gpt-5.2
+  - Temperature: 0.7 (default)
+  - Top P: 1.0 (default)
+  - Max tokens: 1000 (no limiting)
+  - Presence penalty: 0.0 (default)
+  - Frequency penalty: 0.0 (default)
+
+Eeyore (for patient responses):
+  - Model: liusiyang/eeyore_sft_epoch2_dpo_round2_epoch1_llama3.1_8B
+  - Quantization: 4-bit (NF4)
+  - Temperature: 0.7
+  - Top P: 0.9
+  - Max tokens: 200
+  - Compute type: Float16
+
+CONVERSATION METADATA:
+==============================================================================
+
+The conversation logs now include:
+{
+  "profile_id": "432361",
+  "profile_name": "Patient_1",
+  "timestamp": "2026-01-27T00:32:08.502261",
+  "models": {
+    "chatgpt": "gpt-5.2",
+    "patient": "eeyore_sft_epoch2_dpo_round2_epoch1_llama3.1_8B"
+  },
+  "turns": [...]
+}
+
+OUTPUT FILES:
+==============================================================================
+
+Location: /Users/enockniyonkuru/Desktop/serina_rotation/Eeyore/scripts/eeyore_chatgpt_conversations/
+
+- Patient_1_chatgpt_conversation.json
+  ├─ Profile data
+  ├─ Model information
+  ├─ Full transcript with roles
+  └─ Turn-by-turn exchanges
+
+- Patient_1_transcript.txt
+  └─ Human-readable conversation log
+
+READY TO RUN:
+==============================================================================
+
+The notebook is now fully configured to:
+✓ Load gpt-5.2 for ChatGPT responses
+✓ Load Eeyore model for patient responses
+✓ Run authentic multi-turn conversations
+✓ Save complete conversation logs
+✓ Scale to all 10 patient profiles
+
+To run the updated notebook:
+1. Cell 4 will load the Eeyore model (GPU required, takes ~2-3 minutes)
+2. Cell 6 will execute the 5-turn conversation
+3. Cells 7-9 will save and display results

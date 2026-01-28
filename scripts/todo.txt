@@ -1,0 +1,9 @@
+I would like eeyore latest model to talk to chatgpt. 
+can I have the model simulated patient talk to latest chatgpt 5.2 via the api and have it go over 10 turns and
+keep the logs of the conversation? 
+
+I want to do this to 3 differnt unique profiles, especially those form redding. 
+and modify the first inital prompt from the patient to be the same as the one they would put on reddit
+just remove hints that it is a reddit post, I am trying to mimic how a patient would interact with chatgpt
+
+use google colab to load the model and to do this
