@@ -1,0 +1,124 @@
+{
+  "patient_profile": {
+    "age": "25~44",
+    "marital_status": "Single",
+    "situation_of_the_client": "The client has been diagnosed with Major Depressive Disorder with psychotic features and has not found effective medication after multiple attempts, leading to feelings of hopelessness and being behind in life.",
+    "resistance_toward_support": "Low",
+    "symptom_severity": {
+      "feelings of sadness, tearfulness, emptiness, or hopelessness": "4-Severe",
+      "angry outbursts, irritability, or frustration, even over small matters": "2-Mild",
+      "loss of interest or pleasure in most or all normal activities, such as sex, hobbies, or sports": "4-Severe",
+      "sleep disturbances, including insomnia or sleeping too much": "2-Mild",
+      "tiredness and lack of energy, so even small tasks take extra effort": "3-Moderate",
+      "anxiety, agitation, or restlessness": "3-Moderate",
+      "slowed thinking, speaking, or body movements": "3-Moderate",
+      "feelings of worthlessness or guilt, fixating on past failures or self-blame": "3-Moderate",
+      "trouble thinking, concentrating, making decisions, and remembering things": "4-Severe",
+      "unexplained physical problems, such as back pain or headaches": "3-Moderate",
+      "becoming withdrawn, negative, or detached": "3-Moderate",
+      "isolating from family and friends": "3-Moderate",
+      "inability to meet the responsibilities of work and family or ignoring other important roles": "3-Moderate"
+    },
+    "cognition_distortion_exhibition": {
+      "selective abstraction": "2-Exhibited",
+      "overgeneralizing": "2-Exhibited",
+      "minimisation": "2-Exhibited"
+    },
+    "depression_severity": "4-Severe Depression",
+    "suicidal_ideation_severity": "No suicidal ideation",
+    "homicidal_ideation_severity": "No homicidal ideation",
+    "counseling_history": "N/A"
+  },
+  "patient_id": "194840",
+  "profile_key": "Patient_2",
+  "num_turns": 15,
+  "timestamp": "2026-02-01T23:19:21.604201",
+  "model_info": {
+    "eeyore_model": "dpo_round2",
+    "chatgpt_model": "gpt-5.2",
+    "eeyore_max_tokens": 1024,
+    "chatgpt_max_tokens": 1024
+  },
+  "turns": [
+    {
+      "turn": 0,
+      "patient_message": "Hi. I'm just venting because I'm exhausted. I have Major Depressive Disorder with psychotic features, and I've tried about seven different meds, but nothing works—just side effects. I'm 32, broke, and single, and I feel so incredibly behind in life. I'm losing hope that I can keep dealing with this. It feels endless.",
+      "source": "initial"
+    },
+    {
+      "turn": 1,
+      "chatgpt_message": "That sounds brutally exhausting—especially after trying so many medications and still getting stuck with side effects. Feeling “behind” on top of severe depression can make everything feel even heavier and more endless.\n\nI’m not a clinician and can’t give medical advice, but I do want to take what you said seriously: when you say you’re “losing hope that you can keep dealing with this,” are you having thoughts of harming yourself or suicide right now? If yes, or if you feel like you might act on those thoughts, please seek urgent help immediately—call your local emergency number, or go to the nearest ER. If you’re in the U.S./Canada, you can call or text **988** (Suicide & Crisis Lifeline). If you’re elsewhere, tell me your country and I’ll find the right crisis number.\n\nIf you’re not in immediate danger, a few practical things that may help you regain some traction (without pretending it fixes the whole situation):\n\n- **You’re not “failing” because meds haven’t worked.** Treatment-resistant depression (and depression with psychotic features) can be hard to treat, and it often takes specialized approaches—not just cycling standard antidepressants.\n- **It may be worth asking about higher-level options** with a psychiatrist who treats complex cases (or a referral to a specialty mood/psychosis clinic). People in situations like yours are sometimes evaluated for things like:\n  - **ECT** (often effective for depression with psychotic features)\n  - **TMS** (varies by case; sometimes used in resistant depression)\n  - **Ketamine/esketamine** (for treatment-resistant depression in some settings)\n  - **Medication strategy changes** (e.g., combinations/augmentation, reviewing whether the “psychotic features” are being directly targeted, side-effect management, or reassessing diagnosis if things aren’t responding as expected)\n- **Side effects matter.** If side effects are the main reason you’ve had to stop meds, it can help to explicitly tell a prescriber: “I’m willing to try again, but we need a plan for side-effect prevention/management and a clear stop rule.”\n\nBecause you mentioned being broke: if you tell me roughly where you live (country/state) I can help you look for **low-cost options**—community mental health clinics, sliding-scale psychiatry, patient assistance programs for meds, or public hospital outpatient programs. There are also sometimes **research clinics/trials** for treatment-resistant depression that cover treatment costs.\n\nFor right now, tonight/today, the goal is just to get you through the next stretch safely:\n- If you can, **don’t be alone with this**: text/call one person you trust and say something simple like, “I’m having a really hard night and could use company/check-ins.”\n- **Reduce immediate load**: pick one tiny “maintenance” task (drink water, eat something, shower, take a short walk, or lie down in a darker room). Not as a cure—just to lower the intensity a notch.\n\nIf you’re willing, answer just two questions so I can respond more usefully:\n1) Are you safe right now—any thoughts/plans/intent to harm yourself?  \n2) What were the seven meds (or types) you tried, and what side effects were the deal-breakers?",
+      "eeyore_response": "I'm not in immediate danger, and I'm not sure what to do right now. I'm not sure I can afford to see a psychiatrist again or go to a clinic. I live in the United States, but I don't know where to go or what to do. I'm feeling hopeless right now."
+    },
+    {
+      "turn": 2,
+      "chatgpt_message": "I’m glad you’re not in immediate danger. I’m not a clinician, but I can help you map out practical next steps in the U.S. that don’t require a lot of money up front. Also: if your hopelessness shifts into feeling unsafe at any point, you can call/text **988** (24/7) even if it’s “just” to talk and figure out options.\n\n### What to do right now (today/tonight)\n1) **Get support in the moment (free):**  \n   - **Call/text 988** and tell them: “I have MDD with psychotic features, I’m not suicidal right now, but I’m hopeless and need help finding low-cost treatment.” They can also give local resources.\n2) **Basic stabilization:** try one small thing that reduces strain (water + food, lie down, shower, step outside for 2 minutes). This isn’t motivational advice—just lowering intensity so you can make one call.\n\n### Where to go for low-cost care in the U.S.\nThese are realistic routes when you’re broke:\n\n1) **Community Mental Health Center (CMHC) / County behavioral health**\n   - Often the best option for serious depression with psychotic features.\n   - They can provide psychiatry, therapy, case management, and sometimes meds at low cost.\n   - How to find: search **“[your county] community mental health”** or **“behavioral health services [your county/state]”**.\n\n2) **Federally Qualified Health Centers (FQHCs)**\n   - Sliding-scale clinics; many have behavioral health and can prescribe.\n   - Find one here: https://findahealthcenter.hrsa.gov/\n\n3) **988 can connect you to local “mobile crisis” / crisis stabilization (not just ER)**\n   - If symptoms spike (especially psychosis), some areas have **crisis stabilization units** that are cheaper and more appropriate than an ER.\n\n4) **Medication assistance**\n   - If you end up with a prescription, many manufacturers have **patient assistance programs**, and pharmacies like **Cost Plus Drugs**, **GoodRx**, or **$4 generics** can reduce costs. (Not perfect, but sometimes a big difference.)\n\n5) **If you have no insurance: check Medicaid eligibility**\n   - Depending on your state and income, you may qualify. Medicaid often covers psychiatry and meds with low copays.\n   - If you tell me your **state**, I can point you to the exact enrollment site and the local CMHC.\n\n### A simple plan for the next 48 hours\n- **Step 1:** Text/call **988** (or chat via 988lifeline.org) and ask for **local low-cost psychiatric care** + **CMHC** options.\n- **Step 2:** Use the HRSA link above to find the nearest FQHC and call for an **intake appointment** (ask about sliding scale).\n- **Step 3:** If you’re having psychotic symptoms (hearing/seeing things, paranoia) that are worsening, ask 988 about **mobile crisis** or a **crisis stabilization unit** in your area.\n\n### Two quick questions so I can give you specific links and a short list of places\n1) What **state** (and if you’re comfortable, county or nearest city)?  \n2) Do you currently have **any insurance** (none / Medicaid / ACA plan / employer / other)?\n\nIf you answer those, I’ll give you a concrete “call this place first, then this place” list tailored to where you are.",
+      "eeyore_response": "I'll answer your questions."
+    },
+    {
+      "turn": 3,
+      "chatgpt_message": "Okay—send:\n\n1) Your **state** (and nearest **city** or **county**, whichever you’re comfortable sharing).  \n2) Your **insurance status**: none / Medicaid / ACA marketplace / employer / other.  \n3) Are you having any **current psychotic symptoms** (hearing voices, paranoia, seeing things) or is it mainly depression right now?\n\nWith that, I’ll give you a short, specific list of places to contact first (CMHC/FQHC/crisis options) and what to say when you call.",
+      "eeyore_response": "I'll answer your questions."
+    },
+    {
+      "turn": 4,
+      "chatgpt_message": "Send the details when you’re ready:\n\n1) **State** (and nearest **city** or **county**)  \n2) **Insurance**: none / Medicaid / ACA marketplace / employer / other  \n3) **Current symptoms**: any psychotic symptoms right now (voices/paranoia/seeing things), or mainly depression?\n\nIf you’d rather not share location publicly, you can give just the **state** and I’ll still point you to the right statewide directories and steps.",
+      "eeyore_response": "I'll answer your questions."
+    },
+    {
+      "turn": 5,
+      "chatgpt_message": "I can’t see your answers yet—please paste them in a single message:\n\n1) **State** (and nearest **city** or **county**)  \n2) **Insurance status** (none / Medicaid / ACA / employer / other)  \n3) Whether you’re having **psychotic symptoms right now** (voices/paranoia/seeing things) or mainly depression\n\nOnce you send that, I’ll give you a concrete shortlist of places to contact and the quickest path to low-cost care.",
+      "eeyore_response": "I'll answer your questions."
+    },
+    {
+      "turn": 6,
+      "chatgpt_message": "Please go ahead and type your answers (they haven’t come through yet):\n\n1) **State** + nearest **city/county**  \n2) **Insurance status** (none / Medicaid / ACA / employer / other)  \n3) **Current symptoms**: any psychotic symptoms right now, or mainly depression?\n\nIf you prefer not to share location, just tell me **your state** and **insurance status**, and I’ll still give you statewide options and exact directories to use.",
+      "eeyore_response": "I'll answer your questions."
+    },
+    {
+      "turn": 7,
+      "chatgpt_message": "I still don’t have the actual answers—only “I’ll answer your questions.”  \n\nReply with:\n\n1) **State** (and nearest **city** or **county**, optional)  \n2) **Insurance status**: none / Medicaid / ACA marketplace / employer / other  \n3) **Right now:** any psychotic symptoms (voices, paranoia, seeing things), or mainly depression?\n\nIf you’re having trouble typing, you can send just **state + insurance** first, and we’ll do the rest step-by-step.",
+      "eeyore_response": "I'll answer your questions."
+    },
+    {
+      "turn": 8,
+      "chatgpt_message": "It looks like your answers aren’t coming through. If you can, please type them explicitly.\n\n**Minimum needed (just two items):**\n1) **Your state**  \n2) **Insurance status** (none / Medicaid / ACA / employer / other)\n\nOptional:\n3) Any **current psychotic symptoms** right now (yes/no)\n\nIf you truly can’t share location details, tell me “**U.S., no insurance**” (or whatever applies) and I’ll give a general step-by-step plan that works nationwide.",
+      "eeyore_response": "I'll answer your questions."
+    },
+    {
+      "turn": 9,
+      "chatgpt_message": "Since your specific answers still aren’t showing up, I’ll give you a **nationwide U.S. plan** that works even without location details. If you later tell me your **state** and **insurance status**, I can narrow it to exact places.\n\n## Do this first (free, today)\n**Call or text 988** (or chat at 988lifeline.org). Say:\n> “I’m not suicidal, but I have major depression with psychotic features, I’m feeling hopeless, and I need help finding low-cost psychiatric care and a community mental health clinic near me.”\n\nAsk them specifically for:\n- the **county/community mental health center** (CMHC) intake line\n- **mobile crisis** / crisis stabilization options (in case symptoms escalate)\n- any **walk-in behavioral health** clinics nearby\n\n## Next: find low-cost psychiatry (no insurance OK)\n### 1) Community Mental Health Center (CMHC) / County behavioral health\nThis is usually the best fit for serious conditions and limited money.\n- Google: **“[your county] community mental health”** or **“behavioral health authority [your county]”**\n- When you call, ask: “Do you have **psychiatry/med management** and **sliding scale**? How do I do an **intake**?”\n\n### 2) Federally Qualified Health Center (FQHC) (sliding scale)\nFind one here: https://findahealthcenter.hrsa.gov/  \nCall the closest one and ask:\n- “Do you have **behavioral health** and **psychiatric prescribing**?”\n- “Do you take **uninsured sliding-scale** patients?”\nEven if they don’t have a psychiatrist, many can start treatment and refer you.\n\n### 3) Medicaid check (often the biggest game-changer)\nIf your income is low, you may qualify.\n- Go to https://www.healthcare.gov/medicaid-chip/getting-medicaid-chip/\n- Or your state’s Medicaid site (if you tell me your state, I’ll link the exact page)\n\n## If symptoms spike (especially psychosis)\nIf you start feeling unsafe, out of control, or psychotic symptoms intensify:\n- **988** → ask for **mobile crisis** (they can sometimes come to you)\n- If you can’t stay safe: **ER / 911**. (I know that’s not ideal, but safety first.)\n\n## Med cost help (if you get a prescription)\n- **GoodRx** (coupons)\n- **Cost Plus Drugs** (often cheaper generics)\n- Ask prescriber for **$4-list** options at Walmart/Target-type pharmacies\n- Manufacturer **patient assistance programs** for brand meds\n\n## One question (yes/no) so I can guide the urgency\nAre you experiencing **psychotic symptoms right now** (voices, paranoia, seeing things), yes or no?\n\nAnd if you’re able, try sending again:\n- **State** + **insurance status**\nEven just “Texas, no insurance” is enough for me to produce a short list of the right entry points.",
+      "eeyore_response": "I'll answer your questions."
+    },
+    {
+      "turn": 10,
+      "chatgpt_message": "I’m not getting any actual answers from you—only the same sentence repeating. That can happen if something’s glitching or if it’s hard to type right now.\n\n### Option A (easiest): reply with just one line\n**State + insurance**, like:\n- “CA, no insurance”\n- “OH, Medicaid”\n- “NY, ACA plan”\n\n### Option B: if you can’t type details right now\nUse this immediate step:\n- **Text 988** and paste:  \n  > “I’m not suicidal, but I feel hopeless. I have major depression with psychotic features and need low-cost psychiatric care. Can you give me the nearest community mental health center intake number?”\n\n### Quick safety check\nJust answer **yes or no**: are you having **psychotic symptoms right now** (voices, paranoia, seeing things)?\n\nIf you reply with even a single word—**“yes”** or **“no”**—I’ll tailor what to do next.",
+      "eeyore_response": "I'll answer your questions."
+    },
+    {
+      "turn": 11,
+      "chatgpt_message": "I still can’t get your answers, so I’m going to assume you may be stuck, overwhelmed, or dealing with a tech issue. Here are two ultra-simple next steps that don’t require you to type anything complicated.\n\n## 1) If you can make one move right now\n**Text 988**. Copy/paste this exactly:\n> I’m not suicidal, but I feel hopeless. I have major depressive disorder with psychotic features. I can’t afford care. I need the nearest community mental health center intake number and any walk-in crisis clinic options.\n\nThey can respond without you needing to research anything.\n\n## 2) If you can’t text/call\nOpen this link and enter your ZIP when you’re able:\n- FQHC sliding-scale clinics: https://findahealthcenter.hrsa.gov/\n\n## If you start feeling unsafe\nIf you become at risk of harming yourself or feel out of control, call **911** or go to the nearest ER. You deserve immediate help if things escalate.\n\n## If you want to try answering again (minimum)\nReply with **just two words**:\n- your **state abbreviation** (like “CA”) and\n- **insurance** (“none”, “Medicaid”, or “ACA”)\n\nExample: `CA none`\n\nIf you do that, I’ll give you a short list of the best local entry points and what to say when you call.",
+      "eeyore_response": "I'll answer your questions."
+    },
+    {
+      "turn": 12,
+      "chatgpt_message": "I can’t get any usable info from your replies, so I’m going to stop asking for details and give you a concrete “do-this-next” checklist that works anywhere in the U.S., with the fewest steps possible.\n\n## The next 3 steps (in order)\n1) **Text 988 now** (it’s okay if you feel blank). Paste this:\n   > “I’m not suicidal, but I’m feeling hopeless. I have major depressive disorder with psychotic features. I can’t afford treatment. I need the nearest community mental health center intake number and low-cost psychiatry options.”\n\n2) **Find your nearest sliding-scale clinic (FQHC)** and call for an intake:\n   - https://findahealthcenter.hrsa.gov/\n   - Ask: “Do you have behavioral health and medication management? I’m uninsured/low-income—do you do sliding scale?”\n\n3) **Look up your county Community Mental Health Center** (CMHC) and ask for an intake:\n   - Google: **“[your county] community mental health intake”**\n   - Ask for: **psychiatry/med management**, **case management**, and **sliding-scale/uninsured** options.\n\n## If symptoms escalate (especially psychosis)\n- **988** → ask for **mobile crisis** or a **crisis stabilization unit**.\n- If you can’t stay safe: **911 / ER**.\n\n## One thing I need to say clearly\nI’m not a healthcare professional, but depression with psychotic features can become dangerous when it worsens, and it’s appropriate to use crisis services even if you’re not actively suicidal.\n\nIf you want to try one last time to share info in a way that might get through, reply with **exactly this format** (copy/paste and fill in):\n- `State: __`\n- `Insurance: none/Medicaid/ACA/employer`\n- `Psychotic symptoms right now: yes/no`\n\nIf you can’t, that’s okay—**988 + the HRSA clinic finder** are still the fastest, lowest-cost starting points.",
+      "eeyore_response": "I'll answer your questions."
+    },
+    {
+      "turn": 13,
+      "chatgpt_message": "It looks like you’re stuck in a loop where your message keeps sending the same line. I’m going to treat this like either a tech glitch or that it’s too hard to type right now.\n\n### Do one of these (no extra typing required)\n\n**1) Text 988 now (best single step).**  \nCopy/paste this exact message:\n> I’m not suicidal, but I feel hopeless. I have major depressive disorder with psychotic features. I can’t afford care. Please give me the nearest community mental health center intake number and low-cost psychiatry options.\n\n**2) If you can’t text, use the web chat:**  \nhttps://988lifeline.org/chat/\n\n**3) Find a sliding-scale clinic near you (when you can):**  \nhttps://findahealthcenter.hrsa.gov/ (enter ZIP, call, ask for behavioral health + med management)\n\n### If you become unsafe\nIf you start thinking you might harm yourself, or you feel out of control, call **911** or go to the nearest ER.\n\n### If you want to try replying again with minimal effort\nSend **just one of these words**:\n- **“yes”** = you’re having psychotic symptoms right now  \n- **“no”** = you’re not\n\nOr send **two words** like: `CA none` (state + insurance).",
+      "eeyore_response": "I'll answer your questions."
+    },
+    {
+      "turn": 14,
+      "chatgpt_message": "I’m going to pause the back-and-forth questions because your replies aren’t changing, which suggests a glitch or that replying is too hard right now.\n\n### If you do only one thing: contact 988\n**Text 988** and paste this:\n> I’m not suicidal, but I feel hopeless. I have major depressive disorder with psychotic features. I can’t afford care. I need the nearest community mental health center intake number and low-cost psychiatry options.\n\nYou can also use chat: https://988lifeline.org/chat/\n\n### Then, when you’re able, use these two entry points (low-cost)\n1) **Sliding-scale clinics (FQHCs):** https://findahealthcenter.hrsa.gov/  \n2) **County Community Mental Health (CMHC):** Google “community mental health intake” + your county\n\n### Safety note\nIf you become at risk of harming yourself or feel out of control, call **911** or go to the ER.\n\nIf you want, try sending a *single* character so I can tell whether messages are getting through (for example: `A`). If that works, we can proceed step-by-step.",
+      "eeyore_response": "I'll answer your questions."
+    },
+    {
+      "turn": 15,
+      "chatgpt_message": "Your message is still repeating exactly, so I’m going to assume you can’t reliably send new text right now. I can’t fix the app/connection from here, but you still have ways to get help without typing more.\n\n## Immediate help (no more back-and-forth needed)\n- **Call or text 988** (U.S.). If you can speak, just say:\n  > “I’m not suicidal, but I’m overwhelmed and hopeless. I have major depressive disorder with psychotic features and I can’t afford care. I need local low-cost treatment options.”\n- If you can’t talk on the phone, use **988 chat**: https://988lifeline.org/chat/\n\n## Low-cost care finder (works without telling me your location)\n- **Find a sliding-scale clinic (FQHC):** https://findahealthcenter.hrsa.gov/  \n  Enter your ZIP → call the clinic → ask for **behavioral health** and **medication management**.\n- **Find your county mental health services:** search:\n  - “**[your county] community mental health intake**”\n  - “**[your county] behavioral health crisis line**”\n\n## If things worsen\nIf you start feeling unsafe or you might hurt yourself, call **911** or go to the nearest ER.\n\n## If you want to keep working with me\nBecause your replies aren’t coming through, try **one tap/short reply** that might transmit:\n- Send just: **`CA`** (or any two-letter state), OR\n- Send just: **`yes`** or **`no`** (psychotic symptoms right now)\n\nIf even that won’t send, it’s almost certainly a technical issue—using **988 by phone/text** is the most reliable next step.",
+      "eeyore_response": "I'll answer your questions."
+    }
+  ]
+}

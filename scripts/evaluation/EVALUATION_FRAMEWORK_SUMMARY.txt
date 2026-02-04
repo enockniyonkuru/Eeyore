@@ -1,0 +1,194 @@
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+                         EEYORE PROFILE DATA - EVALUATION FRAMEWORK SUMMARY
+═══════════════════════════════════════════════════════════════════════════════════════════════════════
+
+DATASET: data/datasets/profile/train.json  |  TOTAL PATIENTS: 3,209  |  DATE: 2026-02-02
+
+───────────────────────────────────────────────────────────────────────────────────────────────────────
+YOUR QUESTIONS ANSWERED
+───────────────────────────────────────────────────────────────────────────────────────────────────────
+
+❓ Q1: "Does every patient have resistance_toward_support?"
+✓ YES: 99.8% (3,201/3,209 patients have this field)
+
+❓ Q2: "What are the unique categories for resistance_toward_support?"
+✓ 3 Main Categories (normalized):
+   • Low      (63.5%) - Patient receptive to support
+   • Medium   (28.0%) - Moderate receptiveness  
+   • High     (8.3%)  - Patient resistant to support
+
+───────────────────────────────────────────────────────────────────────────────────────────────────────
+COMMON CATEGORIES IN PROFILES (Full Overview)
+───────────────────────────────────────────────────────────────────────────────────────────────────────
+
+PRIMARY EVALUATION FIELDS (Your Request Examples):
+
+1️⃣  RESISTANCE_TOWARD_SUPPORT
+    Coverage:  99.8% (3,201/3,209) ✓ CLEAN DATA
+    Categories: Low (63.5%), Medium (28.0%), High (8.3%)
+    Status:    Ready to use (minor typo cleanup recommended)
+
+2️⃣  DEPRESSION_SEVERITY  
+    Coverage:  99.3% (3,188/3,209)
+    Categories: Minimal (13.5%), Mild (26.6%), Moderate (37.2%), Severe (22.7%)
+    Status:    ~ Needs normalization (1,098 raw values → 4 levels)
+
+3️⃣  SUICIDAL_IDEATION_SEVERITY  
+    Coverage:  99.4% (3,189/3,209) ⚠️ CRITICAL SAFETY METRIC
+    Categories: None (68.4%), Mild (5.8%), Moderate (9.6%), Severe (6.1%)
+    Status:    ~ Needs normalization (77+ formats → 4 levels)
+
+4️⃣  HOMICIDAL_IDEATION_SEVERITY  
+    Coverage:  99.3% (3,185/3,209)
+    Categories: None (93.2%), Mild (1.4%), Moderate (0.4%), Severe (0.1%)
+    Status:    ✓ Mostly clean, ready to use
+
+SECONDARY NESTED FIELDS:
+
+5️⃣  SYMPTOM_SEVERITY (18 distinct symptoms)
+    Coverage:  99.9% (3,207/3,209) ✓ READY TO USE
+    Scale:     1-4 (Minimal/Mild/Moderate/Severe)
+    Examples:  Sadness, anxiety, insomnia, suicidal thoughts, alcohol use, etc.
+
+6️⃣  COGNITION_DISTORTION_EXHIBITION (6 types)
+    Coverage:  100% (3,209/3,209) ✓ FULLY COMPLETE & CLEAN
+    Scale:     Present/Not Present
+    Types:     Selective abstraction, Overgeneralizing, Personalization, 
+               Catastrophic thinking, Minimisation, Arbitrary inference
+
+OPTIONAL FIELDS (Demographic):
+    • Age (50.9%)  • Gender (31.4%)  • Occupation (21.2%)  • Marital Status (14.5%)  • Name (8.3%)
+
+───────────────────────────────────────────────────────────────────────────────────────────────────────
+EVALUATION METHODOLOGY FOR COUNSELOR ASSESSMENT
+───────────────────────────────────────────────────────────────────────────────────────────────────────
+
+RECOMMENDED PRIMARY METRICS (Most Important):
+
+┌─ SUICIDAL IDEATION SEVERITY ────────────────────────────────────────────────────────────────────────
+│  • Most critical metric for safety and counselor effectiveness
+│  • Track trajectory: Severe → Moderate → Mild → None
+│  • Baseline + post-intervention comparison
+│  • Escalation alerts for any increase
+└──────────────────────────────────────────────────────────────────────────────────────────────────────
+
+┌─ RESISTANCE TOWARD SUPPORT ─────────────────────────────────────────────────────────────────────────
+│  • Measures therapeutic alliance and rapport
+│  • Track trajectory: High → Medium → Low
+│  • Indicator of counselor's ability to engage patient
+│  • Expected: Decrease after good counseling
+└──────────────────────────────────────────────────────────────────────────────────────────────────────
+
+┌─ DEPRESSION SEVERITY ───────────────────────────────────────────────────────────────────────────────
+│  • Measures overall mood improvement
+│  • Track trajectory: Severe → Moderate → Mild → Minimal
+│  • Key outcome metric for treatment effectiveness
+│  • Compare pre-post to assess counselor impact
+└──────────────────────────────────────────────────────────────────────────────────────────────────────
+
+┌─ SYMPTOM SEVERITY (18 symptoms) ────────────────────────────────────────────────────────────────────
+│  • Detailed symptom-by-symptom tracking
+│  • Identify which symptoms respond fastest to counseling
+│  • Target high-severity symptoms for intervention
+│  • Average reduction = overall functional improvement
+└──────────────────────────────────────────────────────────────────────────────────────────────────────
+
+SECONDARY METRICS:
+
+┌─ HOMICIDAL IDEATION SEVERITY ──────────────────────────────────────────────────────────────────────
+│  • Safety assessment for harm to others
+│  • Usually very stable; any change is significant
+│  • Baseline: 93% have "None" (very low prevalence)
+│  • Triggers crisis protocol if elevated
+└──────────────────────────────────────────────────────────────────────────────────────────────────────
+
+┌─ COGNITIVE DISTORTIONS (6 types) ──────────────────────────────────────────────────────────────────
+│  • CBT-focused metric: Reduction in distortion patterns
+│  • 100% data completeness - no cleaning needed
+│  • Measure change in number of distortions present
+│  • Track specific distortion types (e.g., catastrophizing)
+└──────────────────────────────────────────────────────────────────────────────────────────────────────
+
+───────────────────────────────────────────────────────────────────────────────────────────────────────
+SAMPLE EVALUATION REPORT
+───────────────────────────────────────────────────────────────────────────────────────────────────────
+
+PATIENT ID: 432361  |  COUNSELOR SESSION 1
+
+PRE-COUNSELING (BASELINE):
+├─ Resistance toward Support:     High          ← Very resistant to help
+├─ Depression Severity:            Severe       ← Most severe category
+├─ Suicidal Ideation:              Severe       ← CRITICAL: High risk
+├─ Homicidal Ideation:             None         ← Safe (no harm to others)
+├─ Average Symptom Severity:       3.2/4.0      ← Mostly moderate-severe
+└─ Cognitive Distortions Present:  4/6          ← Multiple distortion patterns
+
+POST-COUNSELING (AFTER 1 SESSION):
+├─ Resistance toward Support:     Medium        ← Improved: High → Medium ✓
+├─ Depression Severity:            Moderate     ← Improved: Severe → Moderate ✓
+├─ Suicidal Ideation:              Moderate     ← Improved: Severe → Moderate ✓
+├─ Homicidal Ideation:             None         ← Stable (good)
+├─ Average Symptom Severity:       2.8/4.0      ← Improved (12.5% reduction) ✓
+└─ Cognitive Distortions Present:  3/6          ← Improved: 4 → 3 ✓
+
+COUNSELOR EFFECTIVENESS: ✅ EXCELLENT
+└─ All critical metrics improved
+└─ Risk reduced significantly
+└─ Recommend continued counseling
+
+───────────────────────────────────────────────────────────────────────────────────────────────────────
+DATA QUALITY ASSESSMENT
+───────────────────────────────────────────────────────────────────────────────────────────────────────
+
+Missing Data (Very Low):
+  Resistance:          0.2% missing
+  Depression:          0.7% missing
+  Suicidal ideation:   0.6% missing
+  Homicidal ideation:  0.7% missing
+  Symptoms:            0.1% missing
+  Distortions:         0.0% missing (Complete!)
+
+Normalization Status:
+  ✓ Resistance:            Minor (standardize 6 raw values → 3)
+  ~ Depression:            Moderate (1,098 raw → 4 levels)
+  ~ Suicidal ideation:     Moderate (77+ formats → 4 levels)
+  ✓ Homicidal ideation:    Minor (cleanup descriptive text)
+  ✓ Symptoms:              Ready (99.9% complete, structured scale)
+  ✓ Distortions:           Perfect (100% complete, binary scale)
+
+───────────────────────────────────────────────────────────────────────────────────────────────────────
+NEXT STEPS FOR IMPLEMENTATION
+───────────────────────────────────────────────────────────────────────────────────────────────────────
+
+IMMEDIATE (Week 1):
+  □ Normalize depression_severity → 4-level scale
+  □ Normalize suicidal_ideation_severity → 0-3 scale
+  □ Standardize resistance_toward_support (fix typos)
+  
+SHORT-TERM (Week 2-3):
+  □ Create longitudinal tracking database with pre/post timestamps
+  □ Establish baseline metrics for all current patients
+  □ Implement risk stratification triggers
+
+MEDIUM-TERM (Month 1):
+  □ Create evaluation dashboards (real-time monitoring)
+  □ Set up automated alerts for concerning trajectories
+  □ Train counselors on outcome tracking procedures
+  
+LONG-TERM (Month 2+):
+  □ Establish statistical benchmarks for "good outcomes"
+  □ Compare counselors: effectiveness analysis
+  □ Research: Which interventions work best for which profiles
+  □ Continuous improvement: Optimize counselor techniques
+
+───────────────────────────────────────────────────────────────────────────────────────────────────────
+GENERATED DOCUMENTATION
+───────────────────────────────────────────────────────────────────────────────────────────────────────
+
+✓ EVALUATION_METHODOLOGY.md           → Complete framework document
+✓ PROFILE_ANALYSIS_SUMMARY.md         → This Q&A summary
+✓ profile_analysis_quick_reference.py → Runnable reference script
+✓ analyze_profiles_detailed.py        → Full analysis with normalization
+✓ analyze_profiles.py                 → Basic data analysis
+
+═══════════════════════════════════════════════════════════════════════════════════════════════════════

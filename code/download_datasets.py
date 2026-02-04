@@ -13,6 +13,7 @@ import os
 from pathlib import Path
 from datasets import load_dataset
 import logging
+from huggingface_hub import login
 
 # Configure logging
 logging.basicConfig(
@@ -20,6 +21,15 @@ logging.basicConfig(
     format='%(asctime)s - %(levelname)s - %(message)s'
 )
 logger = logging.getLogger(__name__)
+
+# Login to Hugging Face if token is available
+hf_token = os.getenv('HF_TOKEN')
+if hf_token:
+    try:
+        login(token=hf_token, add_to_git_credential=False)
+        logger.info("✓ Successfully authenticated with Hugging Face")
+    except Exception as e:
+        logger.warning(f"Failed to authenticate with Hugging Face: {str(e)}")
 
 # Dataset configurations
 DATASETS = {
