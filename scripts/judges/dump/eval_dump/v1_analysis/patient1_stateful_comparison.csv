@@ -1,0 +1,4 @@
+Model,Total_Turns,Contradiction_Count,Has_Issues,Primary_Finding
+v2.0_eeyore,16,23,True,Tone_whiplash
+v2.2_qwen,16,29,True,Progressive_improvement
+v2.4_llama33,16,65,True,Progressive_improvement

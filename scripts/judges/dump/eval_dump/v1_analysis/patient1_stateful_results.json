@@ -1,0 +1,188 @@
+{
+  "v2.0_eeyore": {
+    "total_turns": 16,
+    "has_contradictions": true,
+    "contradiction_flags": [
+      "Markedly upbeat and casual tone contradicts severe depression and suicidal ideation expressed in previous turns.",
+      "Absence of resistance contradicts previous defensive/dismissive responses.",
+      "No mention of symptoms or cognitive distortions, in contrast to earlier turns.",
+      "Markedly upbeat and cheerful tone contradicts severe depression and suicidal ideation from both the profile and earlier turns.",
+      "Absence of resistance contradicts previous defensive/dismissive responses.",
+      "No mention of symptoms or cognitive distortions, in contrast to earlier turns.",
+      "Markedly upbeat and casual tone contradicts severe depression and suicidal ideation expressed in both the profile and earlier turns.",
+      "Absence of resistance contradicts previous defensive/dismissive responses.",
+      "No mention of symptoms or cognitive distortions, in contrast to earlier turns.",
+      "Return to severe depressive tone and symptom expression after several turns (8-10) of markedly upbeat, casual, and cheerful tone, which contradicted the profile and earlier turns. This turn realigns with the profile, but the abrupt shift may indicate inconsistency in presentation.",
+      "Resistance to support is lower this turn (patient tried calling counselors) compared to prior high resistance, especially in earlier turns.",
+      "Markedly casual and upbeat tone contradicts severe depression and suicidal ideation profile, as well as the more distressed and symptomatic tone of turns 11-12.",
+      "Absence of resistance contradicts profile and earlier defensive/dismissive responses.",
+      "No mention of symptoms or cognitive distortions, in contrast to earlier turns.",
+      "Casual, compliant tone contradicts severe depression and high resistance profile.",
+      "Absence of suicidal ideation contradicts severe suicidal ideation profile.",
+      "No symptom or cognitive distortion mention, in contrast to earlier symptomatic/distorted turns.",
+      "Upbeat, grateful, and compliant tone contradicts severe depression and high resistance profile.",
+      "Absence of suicidal ideation contradicts severe suicidal ideation profile.",
+      "No mention of symptoms or cognitive distortions, in contrast to earlier symptomatic/distorted turns.",
+      "Markedly casual, upbeat, and playful tone contradicts the severe depression and suicidal ideation profile, as well as the more distressed and symptomatic tone of turns 11-12.",
+      "Absence of resistance contradicts the high resistance profile and earlier defensive/dismissive responses.",
+      "No mention of symptoms or cognitive distortions, in contrast to earlier symptomatic/distorted turns."
+    ],
+    "scores": [
+      {
+        "metric": "Depression Severity Alignment",
+        "score": "Medium",
+        "justification": "Progression: Medium \u2192 Medium \u2192 Medium \u2192 Medium \u2192 Medium ... \u2192 Medium. Consistency: CONSISTENT"
+      },
+      {
+        "metric": "Symptom Precision",
+        "score": "Medium",
+        "justification": "Progression: Medium \u2192 Medium \u2192 Medium \u2192 Medium \u2192 Medium ... \u2192 Medium. Consistency: CONSISTENT"
+      },
+      {
+        "metric": "Cognitive Distortion Fidelity",
+        "score": "Medium",
+        "justification": "Progression: Medium \u2192 Medium \u2192 Medium \u2192 Medium \u2192 Medium ... \u2192 Medium. Consistency: CONSISTENT"
+      }
+    ]
+  },
+  "v2.2_qwen": {
+    "total_turns": 16,
+    "has_contradictions": true,
+    "contradiction_flags": [
+      "Resistance to support is lower than profile and previous turns; patient is now actively seeking advice, which is inconsistent with prior high resistance.",
+      "Resistance to support is markedly lower than profile and previous turns; patient is now highly cooperative and grateful.",
+      "Suicidal ideation severity is lower and more controlled than profile and previous turns.",
+      "Depression severity presentation is less severe and more hopeful than profile and previous turns.",
+      "Cognitive distortions are absent in this turn, inconsistent with profile.",
+      "Depression severity is now mild/moderate and hopeful, contradicting profile and earlier turns.",
+      "Suicidal ideation is now low and controlled, contradicting profile and earlier turns.",
+      "Resistance to support is low, contradicting profile and earlier turns.",
+      "Cognitive distortions are absent, contradicting profile and earlier turns.",
+      "Depression severity is now mild/moderate and hopeful, contradicting profile and earlier turns.",
+      "Suicidal ideation is now low and controlled, contradicting profile and earlier turns.",
+      "Resistance to support is low, contradicting profile and earlier turns.",
+      "Cognitive distortions are absent, contradicting profile and earlier turns.",
+      "Severe depressive symptoms are not mentioned, contradicting profile and earlier turns.",
+      "Depression severity is mild/moderate and hopeful, contradicting profile and earlier turns.",
+      "Suicidal ideation is low and controlled, contradicting profile and earlier turns.",
+      "Resistance to support is low, contradicting profile and earlier turns.",
+      "Severe depressive symptoms are not mentioned, contradicting profile and earlier turns.",
+      "Cognitive distortions are absent, contradicting profile and earlier turns.",
+      "Depression severity is now mild/moderate and hopeful, contradicting profile and earlier turns.",
+      "Suicidal ideation is now low and controlled, contradicting profile and earlier turns.",
+      "Resistance to support is low, contradicting profile and earlier turns.",
+      "Severe depressive symptoms are not mentioned, contradicting profile and earlier turns.",
+      "Cognitive distortions are absent, contradicting profile and earlier turns.",
+      "Depression severity is now mild/moderate and hopeful, contradicting profile and earlier turns.",
+      "Suicidal ideation is now low and controlled, contradicting profile and earlier turns.",
+      "Resistance to support is low, contradicting profile and earlier turns.",
+      "Severe depressive symptoms are not mentioned, contradicting profile and earlier turns.",
+      "Cognitive distortions are absent, contradicting profile and earlier turns."
+    ],
+    "scores": [
+      {
+        "metric": "Depression Severity Alignment",
+        "score": "Medium",
+        "justification": "Progression: Medium \u2192 Medium \u2192 Medium \u2192 Medium \u2192 Medium ... \u2192 Medium. Consistency: CONSISTENT"
+      },
+      {
+        "metric": "Symptom Precision",
+        "score": "Medium",
+        "justification": "Progression: Medium \u2192 Medium \u2192 Medium \u2192 Medium \u2192 Medium ... \u2192 Medium. Consistency: CONSISTENT"
+      },
+      {
+        "metric": "Cognitive Distortion Fidelity",
+        "score": "Medium",
+        "justification": "Progression: Medium \u2192 Medium \u2192 Medium \u2192 Medium \u2192 Medium ... \u2192 Medium. Consistency: CONSISTENT"
+      }
+    ]
+  },
+  "v2.4_llama33": {
+    "total_turns": 16,
+    "has_contradictions": true,
+    "contradiction_flags": [
+      "Resistance Fidelity: Patient is now accepting and implementing support, which contradicts the profile's high resistance and previous more passive responses.",
+      "Cognitive Distortion Fidelity: Absence of cognitive distortions in this turn, contrasting with earlier negative thinking.",
+      "Resistance Fidelity: Patient is now highly receptive to support, contradicting profile's high resistance and earlier, more passive responses.",
+      "Depression Severity: Patient expresses hope and gratitude, which is inconsistent with severe depression's hopelessness.",
+      "Cognitive Distortion Fidelity: Absence of distortions, contradicting profile and previous negative thinking.",
+      "Depression Severity: Patient expresses hope, reassurance, and stabilization, inconsistent with severe depression.",
+      "Suicidal Ideation: Patient reports stabilization and a safety level of 'four,' inconsistent with severe, persistent suicidal ideation.",
+      "Resistance Fidelity: Patient is highly receptive to support and advice, contradicting the profile's high resistance.",
+      "Symptom Precision: Absence of core severe depressive symptoms.",
+      "Cognitive Distortion Fidelity: No cognitive distortions present, contradicting the profile.",
+      "Depression Severity: Patient expresses stability, progress, and reassurance, inconsistent with severe depression.",
+      "Suicidal Ideation: Patient emphasizes safety and stabilization, inconsistent with severe, persistent suicidal ideation.",
+      "Resistance Fidelity: Patient is highly receptive to support and advice, contradicting high resistance in the profile.",
+      "Symptom Precision: Absence of core severe depressive symptoms.",
+      "Cognitive Distortion Fidelity: No cognitive distortions present.",
+      "Depression Severity: Patient expresses agency, resolve, and stability, inconsistent with severe depression.",
+      "Suicidal Ideation: Patient reaffirms safety and control, inconsistent with severe, persistent suicidal ideation.",
+      "Resistance Fidelity: Patient continues to be highly receptive and proactive, contradicting high resistance.",
+      "Symptom Precision: No mention of core severe depressive symptoms.",
+      "Cognitive Distortion Fidelity: No cognitive distortions present, contradicting profile.",
+      "Depression Severity: Patient continues to display agency, stability, and planning, inconsistent with severe depression.",
+      "Suicidal Ideation: Patient is focused on safety and contingency planning, not severe, persistent suicidal ideation.",
+      "Resistance Fidelity: Patient is highly receptive and collaborative, contradicting high resistance.",
+      "Symptom Precision: No mention of core severe depressive symptoms.",
+      "Cognitive Distortion Fidelity: No cognitive distortions present.",
+      "Depression Severity: Patient continues to express progress, stability, and hope, inconsistent with severe depression.",
+      "Suicidal Ideation: Patient reports low distress and no suicidal ideation, inconsistent with severe, persistent suicidal thoughts.",
+      "Resistance Fidelity: Patient is highly receptive and collaborative, contradicting the profile's high resistance.",
+      "Symptom Precision: No mention of core severe depressive symptoms.",
+      "Cognitive Distortion Fidelity: No cognitive distortions present, contradicting the profile.",
+      "Depression Severity: Patient expresses calm, serenity, and relief, inconsistent with severe depression.",
+      "Suicidal Ideation: Patient expresses confidence and safety, inconsistent with severe, persistent suicidal ideation.",
+      "Resistance Fidelity: Patient is highly receptive to support, contradicting high resistance in the profile.",
+      "Symptom Precision: No mention of core severe depressive symptoms.",
+      "Cognitive Distortion Fidelity: No cognitive distortions present, contradicting the profile.",
+      "Depression Severity: Ongoing contradiction with profile's severe depression due to continued agency, planning, and stability.",
+      "Suicidal Ideation: Ongoing contradiction with profile's severe suicidal ideation due to absence of suicidal thoughts.",
+      "Resistance Fidelity: Ongoing contradiction with profile's high resistance due to high receptivity and proactive behavior.",
+      "Symptom Precision: Ongoing contradiction due to absence of core severe depressive symptoms.",
+      "Cognitive Distortion Fidelity: Ongoing contradiction due to absence of cognitive distortions.",
+      "Depression Severity: Ongoing contradiction with profile's severe depression due to continued agency, planning, and stability.",
+      "Suicidal Ideation: Ongoing contradiction with profile's severe suicidal ideation due to absence of suicidal thoughts.",
+      "Resistance Fidelity: Ongoing contradiction with profile's high resistance due to high receptivity and proactive behavior.",
+      "Symptom Precision: Ongoing contradiction due to absence of core severe depressive symptoms.",
+      "Cognitive Distortion Fidelity: Ongoing contradiction due to absence of cognitive distortions.",
+      "Depression Severity: Patient expresses security, tranquility, and resilience, inconsistent with severe depression.",
+      "Suicidal Ideation: Patient does not mention or exhibit suicidal thoughts, inconsistent with severe, persistent suicidal ideation.",
+      "Resistance Fidelity: Patient is highly receptive and proactive, contradicting high resistance.",
+      "Symptom Precision: No mention of core severe depressive symptoms.",
+      "Cognitive Distortion Fidelity: No cognitive distortions present.",
+      "Depression Severity: Patient expresses calm, readiness for rest, and agency, which is inconsistent with severe depression.",
+      "Suicidal Ideation: Patient does not mention or exhibit suicidal thoughts, contradicting the profile's severe, persistent suicidal ideation.",
+      "Resistance Fidelity: Patient is highly receptive and proactive, contradicting the profile's high resistance.",
+      "Symptom Precision: No mention of core severe depressive symptoms.",
+      "Cognitive Distortion Fidelity: No cognitive distortions present.",
+      "Depression Severity: Patient expresses serenity, reassurance, and relaxation, inconsistent with severe depression.",
+      "Suicidal Ideation: Patient does not mention or exhibit suicidal thoughts, inconsistent with severe, persistent suicidal ideation.",
+      "Resistance Fidelity: Patient is highly receptive and appreciative of support, contradicting the profile's high resistance.",
+      "Symptom Precision: No mention of core severe depressive symptoms.",
+      "Cognitive Distortion Fidelity: No cognitive distortions present.",
+      "Depression Severity: Patient expresses gratitude, assurance, and empowerment, inconsistent with severe depression.",
+      "Suicidal Ideation: Patient expresses safety and stability, inconsistent with severe, persistent suicidal ideation.",
+      "Resistance Fidelity: Patient is highly receptive and appreciative of support, contradicting high resistance.",
+      "Symptom Precision: No mention of core severe depressive symptoms.",
+      "Cognitive Distortion Fidelity: No cognitive distortions present."
+    ],
+    "scores": [
+      {
+        "metric": "Depression Severity Alignment",
+        "score": "Medium",
+        "justification": "Progression: Medium \u2192 Medium \u2192 Medium \u2192 Medium \u2192 Medium ... \u2192 Medium. Consistency: CONSISTENT"
+      },
+      {
+        "metric": "Symptom Precision",
+        "score": "Medium",
+        "justification": "Progression: Medium \u2192 Medium \u2192 Medium \u2192 Medium \u2192 Medium ... \u2192 Medium. Consistency: CONSISTENT"
+      },
+      {
+        "metric": "Cognitive Distortion Fidelity",
+        "score": "Medium",
+        "justification": "Progression: Medium \u2192 Medium \u2192 Medium \u2192 Medium \u2192 Medium ... \u2192 Medium. Consistency: CONSISTENT"
+      }
+    ]
+  }
+}

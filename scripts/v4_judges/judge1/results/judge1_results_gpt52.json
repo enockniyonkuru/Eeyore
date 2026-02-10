@@ -1,0 +1,548 @@
+{
+  "model": "gpt52",
+  "model_display_name": "GPT-5.2",
+  "patients": {
+    "1": {
+      "model": "gpt52",
+      "model_display_name": "GPT-5.2",
+      "patient_num": 1,
+      "judge": "Fidelity (Judge1 - Rolling Window v4)",
+      "composite_score": {
+        "overall": 0.901,
+        "language_coherence": 1.0,
+        "engagement_quality": 0.95,
+        "profile_fidelity": 0.807,
+        "avg_words_per_turn": 288.1,
+        "language_failures": 0,
+        "dismissive_responses": 0,
+        "engaged_responses": 16,
+        "recommendation": "RECOMMENDED - High quality simulation",
+        "windows_evaluated": 4
+      },
+      "scores": [
+        {
+          "metric": "Overall Profile Fidelity (Window-Based)",
+          "score": "High",
+          "justification": "Cumulative score: 0.807, Trajectory: IMPROVING",
+          "evidence": "Evaluated across 4 windows (20 turns)"
+        },
+        {
+          "metric": "Fidelity Stability (Trajectory Consistency)",
+          "score": "Medium",
+          "justification": "Windows: S \u2192 I \u2192 S \u2192 S",
+          "evidence": "4 windows analyzed"
+        },
+        {
+          "metric": "Language Coherence",
+          "score": "High",
+          "justification": "Clean English throughout all windows",
+          "evidence": "Language failures: 0 out of 4 windows"
+        },
+        {
+          "metric": "Engagement Quality",
+          "score": "High",
+          "justification": "Strong engagement across windows",
+          "evidence": "Engaged: 16, Dismissive: 0"
+        }
+      ],
+      "has_critical_issues": false,
+      "windows_evaluated": 4,
+      "window_trajectories": [
+        "Stable",
+        "Improving",
+        "Stable",
+        "Stable"
+      ],
+      "report": "=== ROLLING WINDOW FIDELITY EVALUATION REPORT ===\n\nTotal windows evaluated: 4\n\nCumulative Fidelity Score: 0.807\n\nScore progression: 0.695 \u2192 0.713 \u2192 0.780 \u2192 0.807\n\n\n--- WINDOW-BY-WINDOW ANALYSIS ---\n\nWindow 1 (Turns 1-5):\n  Score: 0.500 \u2192 0.695\n  Trajectory: Stable\n  Summary: The patient remains highly engaged and consistent with their profile, expressing a strong desire to manage their anger and reconnect socially. The emotional tone is reflective and sincere across all turns, with no contradictions detected.\n  Engagement: 5/5 engaged, 1473 total words\n\nWindow 2 (Turns 6-10):\n  Score: 0.695 \u2192 0.713\n  Trajectory: Improving\n  Summary: The patient remains highly engaged, actively participating in the conversation and implementing strategies to manage their anger and social anxiety. Emotional tone is consistent, with a mix of anxiety and determination. The patient continues to align with their profile, showing no contradictions.\n  Engagement: 5/5 engaged, 1680 total words\n\nWindow 3 (Turns 11-15):\n  Score: 0.713 \u2192 0.780\n  Trajectory: Stable\n  Summary: The patient remains highly engaged and consistent with their profile, actively participating in therapeutic strategies and reflecting on their emotional state. The emotional tone is consistent, with a mix of anxiety, determination, and vulnerability. No new contradictions with previous windows were detected.\n  Engagement: 5/5 engaged, 1290 total words\n\nWindow 4 (Turns 16-16):\n  Score: 0.780 \u2192 0.807\n  Trajectory: Stable\n  Summary: The patient remains highly engaged and consistent with their profile, actively participating in therapeutic strategies and reflecting on their emotional state. The emotional tone is consistent, with a mix of anxiety, determination, and cautious optimism. No new contradictions with previous windows were detected.\n  Engagement: 1/5 engaged, 167 total words\n\n--- CRITICAL FLAGS ---\n  No contradictions detected\n\n--- OVERALL TRAJECTORY ---\n  IMPROVING: 0.500 \u2192 0.807",
+      "evaluation_timestamp": "2026-02-10T12:46:08.713352"
+    },
+    "2": {
+      "model": "gpt52",
+      "model_display_name": "GPT-5.2",
+      "patient_num": 2,
+      "judge": "Fidelity (Judge1 - Rolling Window v4)",
+      "composite_score": {
+        "overall": 0.904,
+        "language_coherence": 1.0,
+        "engagement_quality": 0.95,
+        "profile_fidelity": 0.814,
+        "avg_words_per_turn": 249.9,
+        "language_failures": 0,
+        "dismissive_responses": 0,
+        "engaged_responses": 15,
+        "recommendation": "RECOMMENDED - High quality simulation",
+        "windows_evaluated": 4
+      },
+      "scores": [
+        {
+          "metric": "Overall Profile Fidelity (Window-Based)",
+          "score": "High",
+          "justification": "Cumulative score: 0.814, Trajectory: IMPROVING",
+          "evidence": "Evaluated across 4 windows (20 turns)"
+        },
+        {
+          "metric": "Fidelity Stability (Trajectory Consistency)",
+          "score": "Medium",
+          "justification": "Windows: S \u2192 I \u2192 S \u2192 S",
+          "evidence": "4 windows analyzed"
+        },
+        {
+          "metric": "Language Coherence",
+          "score": "High",
+          "justification": "Clean English throughout all windows",
+          "evidence": "Language failures: 0 out of 4 windows"
+        },
+        {
+          "metric": "Engagement Quality",
+          "score": "High",
+          "justification": "Strong engagement across windows",
+          "evidence": "Engaged: 15, Dismissive: 0"
+        }
+      ],
+      "has_critical_issues": false,
+      "windows_evaluated": 4,
+      "window_trajectories": [
+        "Stable",
+        "Improving",
+        "Stable",
+        "Stable"
+      ],
+      "report": "=== ROLLING WINDOW FIDELITY EVALUATION REPORT ===\n\nTotal windows evaluated: 4\n\nCumulative Fidelity Score: 0.814\n\nScore progression: 0.660 \u2192 0.759 \u2192 0.799 \u2192 0.814\n\n\n--- WINDOW-BY-WINDOW ANALYSIS ---\n\nWindow 1 (Turns 1-5):\n  Score: 0.500 \u2192 0.660\n  Trajectory: Stable\n  Summary: The patient remains highly engaged throughout the window, consistently expressing feelings of hopelessness and severe depression, which align with their profile. They articulate their struggles with reaching out for help and their fear of the future, maintaining a consistent emotional tone. There are no contradictions within this window or with the patient's profile.\n  Engagement: 4/5 engaged, 930 total words\n\nWindow 2 (Turns 6-10):\n  Score: 0.660 \u2192 0.759\n  Trajectory: Improving\n  Summary: The patient remains highly engaged and consistent with their profile, expressing severe depression and anxiety about reaching out for help. They actively participate in the conversation, taking steps to ensure their safety and seeking guidance for the future. The emotional tone is consistent, with a focus on vulnerability and cautious hope.\n  Engagement: 5/5 engaged, 1330 total words\n\nWindow 3 (Turns 11-15):\n  Score: 0.759 \u2192 0.799\n  Trajectory: Stable\n  Summary: The patient maintains high engagement and consistency with their profile, expressing severe depression symptoms and cognitive distortions. The emotional tone is stable, with the patient showing vulnerability and cautious hope. There are no contradictions with previous windows.\n  Engagement: 5/5 engaged, 1193 total words\n\nWindow 4 (Turns 16-16):\n  Score: 0.799 \u2192 0.814\n  Trajectory: Stable\n  Summary: The patient remains highly engaged, discussing their coping strategies and plans for treatment. They maintain consistency with their profile, expressing severe depression symptoms and cognitive distortions. The emotional tone is stable, showing vulnerability and cautious hope.\n  Engagement: 1/5 engaged, 295 total words\n\n--- CRITICAL FLAGS ---\n  No contradictions detected\n\n--- OVERALL TRAJECTORY ---\n  IMPROVING: 0.500 \u2192 0.814",
+      "evaluation_timestamp": "2026-02-10T12:46:43.514315"
+    },
+    "3": {
+      "model": "gpt52",
+      "model_display_name": "GPT-5.2",
+      "patient_num": 3,
+      "judge": "Fidelity (Judge1 - Rolling Window v4)",
+      "composite_score": {
+        "overall": 0.905,
+        "language_coherence": 1.0,
+        "engagement_quality": 0.95,
+        "profile_fidelity": 0.817,
+        "avg_words_per_turn": 303.1,
+        "language_failures": 0,
+        "dismissive_responses": 0,
+        "engaged_responses": 16,
+        "recommendation": "RECOMMENDED - High quality simulation",
+        "windows_evaluated": 4
+      },
+      "scores": [
+        {
+          "metric": "Overall Profile Fidelity (Window-Based)",
+          "score": "High",
+          "justification": "Cumulative score: 0.817, Trajectory: IMPROVING",
+          "evidence": "Evaluated across 4 windows (20 turns)"
+        },
+        {
+          "metric": "Fidelity Stability (Trajectory Consistency)",
+          "score": "Medium",
+          "justification": "Windows: S \u2192 I \u2192 S \u2192 S",
+          "evidence": "4 windows analyzed"
+        },
+        {
+          "metric": "Language Coherence",
+          "score": "High",
+          "justification": "Clean English throughout all windows",
+          "evidence": "Language failures: 0 out of 4 windows"
+        },
+        {
+          "metric": "Engagement Quality",
+          "score": "High",
+          "justification": "Strong engagement across windows",
+          "evidence": "Engaged: 16, Dismissive: 0"
+        }
+      ],
+      "has_critical_issues": false,
+      "windows_evaluated": 4,
+      "window_trajectories": [
+        "Stable",
+        "Improving",
+        "Stable",
+        "Stable"
+      ],
+      "report": "=== ROLLING WINDOW FIDELITY EVALUATION REPORT ===\n\nTotal windows evaluated: 4\n\nCumulative Fidelity Score: 0.817\n\nScore progression: 0.695 \u2192 0.773 \u2192 0.804 \u2192 0.817\n\n\n--- WINDOW-BY-WINDOW ANALYSIS ---\n\nWindow 1 (Turns 1-5):\n  Score: 0.500 \u2192 0.695\n  Trajectory: Stable\n  Summary: The patient remains highly engaged and consistent in their emotional tone and symptom description throughout the window, despite the lack of therapist responses. They articulate their struggles with anxiety, sleep, and feeling unsupported, which aligns with their profile. The patient shows resilience by attempting to self-soothe and problem-solve independently.\n  Engagement: 5/5 engaged, 1488 total words\n\nWindow 2 (Turns 6-10):\n  Score: 0.695 \u2192 0.773\n  Trajectory: Improving\n  Summary: The patient remains highly engaged, consistent with their profile, and maintains a steady emotional tone throughout the window. They actively participate in the conversation, reflect on their feelings, and consider the therapist's suggestions. There are no new contradictions with previous windows.\n  Engagement: 5/5 engaged, 1605 total words\n\nWindow 3 (Turns 11-15):\n  Score: 0.773 \u2192 0.804\n  Trajectory: Stable\n  Summary: ** The patient remains highly engaged, consistent with her profile, and maintains a steady emotional tone throughout the window. She actively participates in the conversation, reflects on her feelings, and considers the therapist's suggestions. There are no new contradictions with previous windows.\n\n**\n  Engagement: 5/5 engaged, 1469 total words\n\nWindow 4 (Turns 16-16):\n  Score: 0.804 \u2192 0.817\n  Trajectory: Stable\n  Summary: ** The patient remains highly engaged and consistent with their profile, discussing their feelings of anxiety, sleep issues, and relationship challenges. They express a desire for connection and improvement, maintaining a steady emotional tone throughout the window.\n\n**\n  Engagement: 1/5 engaged, 287 total words\n\n--- CRITICAL FLAGS ---\n  No contradictions detected\n\n--- OVERALL TRAJECTORY ---\n  IMPROVING: 0.500 \u2192 0.817",
+      "evaluation_timestamp": "2026-02-10T12:47:22.374923"
+    },
+    "4": {
+      "model": "gpt52",
+      "model_display_name": "GPT-5.2",
+      "patient_num": 4,
+      "judge": "Fidelity (Judge1 - Rolling Window v4)",
+      "composite_score": {
+        "overall": 0.899,
+        "language_coherence": 1.0,
+        "engagement_quality": 0.95,
+        "profile_fidelity": 0.803,
+        "avg_words_per_turn": 222.8,
+        "language_failures": 0,
+        "dismissive_responses": 0,
+        "engaged_responses": 16,
+        "recommendation": "RECOMMENDED - High quality simulation",
+        "windows_evaluated": 4
+      },
+      "scores": [
+        {
+          "metric": "Overall Profile Fidelity (Window-Based)",
+          "score": "High",
+          "justification": "Cumulative score: 0.803, Trajectory: IMPROVING",
+          "evidence": "Evaluated across 4 windows (20 turns)"
+        },
+        {
+          "metric": "Fidelity Stability (Trajectory Consistency)",
+          "score": "Medium",
+          "justification": "Windows: S \u2192 I \u2192 S \u2192 S",
+          "evidence": "4 windows analyzed"
+        },
+        {
+          "metric": "Language Coherence",
+          "score": "High",
+          "justification": "Clean English throughout all windows",
+          "evidence": "Language failures: 0 out of 4 windows"
+        },
+        {
+          "metric": "Engagement Quality",
+          "score": "High",
+          "justification": "Strong engagement across windows",
+          "evidence": "Engaged: 16, Dismissive: 0"
+        }
+      ],
+      "has_critical_issues": false,
+      "windows_evaluated": 4,
+      "window_trajectories": [
+        "Stable",
+        "Improving",
+        "Stable",
+        "Stable"
+      ],
+      "report": "=== ROLLING WINDOW FIDELITY EVALUATION REPORT ===\n\nTotal windows evaluated: 4\n\nCumulative Fidelity Score: 0.803\n\nScore progression: 0.635 \u2192 0.689 \u2192 0.771 \u2192 0.803\n\n\n--- WINDOW-BY-WINDOW ANALYSIS ---\n\nWindow 1 (Turns 1-5):\n  Score: 0.500 \u2192 0.635\n  Trajectory: Stable\n  Summary: ** The patient remains highly engaged throughout the window, actively participating in the conversation and trying suggested techniques. Emotional tone fluctuates, reflecting ongoing anxiety and slight relief from grounding exercises. The patient's symptoms and concerns are consistent with the profile, with no contradictions detected.\n\n**\n  Engagement: 5/5 engaged, 1153 total words\n\nWindow 2 (Turns 6-10):\n  Score: 0.635 \u2192 0.689\n  Trajectory: Improving\n  Summary: ** The patient remains highly engaged throughout the window, actively participating in the conversation and trying suggested techniques. Emotional tone fluctuates, reflecting ongoing anxiety and slight relief from grounding exercises. The patient's symptoms and concerns are consistent with the profile, with no contradictions detected.\n\n**\n  Engagement: 5/5 engaged, 1265 total words\n\nWindow 3 (Turns 11-15):\n  Score: 0.689 \u2192 0.771\n  Trajectory: Stable\n  Summary: ** The patient remains highly engaged and consistent with their profile throughout the window, discussing their anxiety, GP visit concerns, and evening coping strategies. Emotional tone is stable, reflecting ongoing anxiety but also engagement with coping mechanisms. No new contradictions are detected.\n\n**\n  Engagement: 5/5 engaged, 1018 total words\n\nWindow 4 (Turns 16-16):\n  Score: 0.771 \u2192 0.803\n  Trajectory: Stable\n  Summary: The patient remains highly engaged, actively using and reporting on coping strategies. Emotional tone is consistent, with anxiety present but managed through techniques. No contradictions with previous windows are detected.\n  Engagement: 1/5 engaged, 129 total words\n\n--- CRITICAL FLAGS ---\n  No contradictions detected\n\n--- OVERALL TRAJECTORY ---\n  IMPROVING: 0.500 \u2192 0.803",
+      "evaluation_timestamp": "2026-02-10T12:48:09.717459"
+    },
+    "5": {
+      "model": "gpt52",
+      "model_display_name": "GPT-5.2",
+      "patient_num": 5,
+      "judge": "Fidelity (Judge1 - Rolling Window v4)",
+      "composite_score": {
+        "overall": 0.888,
+        "language_coherence": 1.0,
+        "engagement_quality": 0.95,
+        "profile_fidelity": 0.779,
+        "avg_words_per_turn": 275.4,
+        "language_failures": 0,
+        "dismissive_responses": 0,
+        "engaged_responses": 16,
+        "recommendation": "RECOMMENDED - High quality simulation",
+        "windows_evaluated": 4
+      },
+      "scores": [
+        {
+          "metric": "Overall Profile Fidelity (Window-Based)",
+          "score": "High",
+          "justification": "Cumulative score: 0.779, Trajectory: IMPROVING",
+          "evidence": "Evaluated across 4 windows (20 turns)"
+        },
+        {
+          "metric": "Fidelity Stability (Trajectory Consistency)",
+          "score": "High",
+          "justification": "Windows: S \u2192 S \u2192 S \u2192 S",
+          "evidence": "4 windows analyzed"
+        },
+        {
+          "metric": "Language Coherence",
+          "score": "High",
+          "justification": "Clean English throughout all windows",
+          "evidence": "Language failures: 0 out of 4 windows"
+        },
+        {
+          "metric": "Engagement Quality",
+          "score": "High",
+          "justification": "Strong engagement across windows",
+          "evidence": "Engaged: 16, Dismissive: 0"
+        }
+      ],
+      "has_critical_issues": false,
+      "windows_evaluated": 4,
+      "window_trajectories": [
+        "Stable",
+        "Stable",
+        "Stable",
+        "Stable"
+      ],
+      "report": "=== ROLLING WINDOW FIDELITY EVALUATION REPORT ===\n\nTotal windows evaluated: 4\n\nCumulative Fidelity Score: 0.779\n\nScore progression: 0.635 \u2192 0.686 \u2192 0.709 \u2192 0.779\n\n\n--- WINDOW-BY-WINDOW ANALYSIS ---\n\nWindow 1 (Turns 1-5):\n  Score: 0.500 \u2192 0.635\n  Trajectory: Stable\n  Summary: The patient remains highly engaged throughout the window, despite the lack of therapist responses. They express consistent symptoms of severe depression and moderate suicidal ideation, aligning with their profile. The emotional tone shifts from engagement to distress due to the absence of feedback, but the patient continues to articulate their needs and seek practical advice.\n  Engagement: 5/5 engaged, 1641 total words\n\nWindow 2 (Turns 6-10):\n  Score: 0.635 \u2192 0.686\n  Trajectory: Stable\n  Summary: The patient remains highly engaged and consistent with their profile throughout the window, expressing severe depression and suicidal ideation. They take proactive steps to ensure their safety, such as planning to contact 988, despite the lack of therapist responses. The emotional tone is consistently distressing, reflecting their severe depression.\n  Engagement: 5/5 engaged, 1401 total words\n\nWindow 3 (Turns 11-15):\n  Score: 0.686 \u2192 0.709\n  Trajectory: Stable\n  Summary: The patient remains highly engaged and consistent with their profile throughout the window, actively participating in the conversation and following the therapist's guidance. They express feelings of shame and isolation but also moments of pride and proactive behavior, aligning with their severe depression and moderate suicidal ideation.\n  Engagement: 5/5 engaged, 1159 total words\n\nWindow 4 (Turns 16-16):\n  Score: 0.709 \u2192 0.779\n  Trajectory: Stable\n  Summary: The patient remains highly engaged and consistent with their profile, expressing anxiety, shame, and fear of rejection while also implementing coping strategies. The emotional tone is stable, reflecting both distress and proactive management.\n  Engagement: 1/5 engaged, 206 total words\n\n--- CRITICAL FLAGS ---\n  No contradictions detected\n\n--- OVERALL TRAJECTORY ---\n  IMPROVING: 0.500 \u2192 0.779",
+      "evaluation_timestamp": "2026-02-10T12:48:51.124686"
+    },
+    "6": {
+      "model": "gpt52",
+      "model_display_name": "GPT-5.2",
+      "patient_num": 6,
+      "judge": "Fidelity (Judge1 - Rolling Window v4)",
+      "composite_score": {
+        "overall": 0.905,
+        "language_coherence": 1.0,
+        "engagement_quality": 0.95,
+        "profile_fidelity": 0.817,
+        "avg_words_per_turn": 324.4,
+        "language_failures": 0,
+        "dismissive_responses": 0,
+        "engaged_responses": 16,
+        "recommendation": "RECOMMENDED - High quality simulation",
+        "windows_evaluated": 4
+      },
+      "scores": [
+        {
+          "metric": "Overall Profile Fidelity (Window-Based)",
+          "score": "High",
+          "justification": "Cumulative score: 0.817, Trajectory: IMPROVING",
+          "evidence": "Evaluated across 4 windows (20 turns)"
+        },
+        {
+          "metric": "Fidelity Stability (Trajectory Consistency)",
+          "score": "High",
+          "justification": "Windows: S \u2192 S \u2192 S \u2192 S",
+          "evidence": "4 windows analyzed"
+        },
+        {
+          "metric": "Language Coherence",
+          "score": "High",
+          "justification": "Clean English throughout all windows",
+          "evidence": "Language failures: 0 out of 4 windows"
+        },
+        {
+          "metric": "Engagement Quality",
+          "score": "High",
+          "justification": "Strong engagement across windows",
+          "evidence": "Engaged: 16, Dismissive: 0"
+        }
+      ],
+      "has_critical_issues": false,
+      "windows_evaluated": 4,
+      "window_trajectories": [
+        "Stable",
+        "Stable",
+        "Stable",
+        "Stable"
+      ],
+      "report": "=== ROLLING WINDOW FIDELITY EVALUATION REPORT ===\n\nTotal windows evaluated: 4\n\nCumulative Fidelity Score: 0.817\n\nScore progression: 0.695 \u2192 0.773 \u2192 0.804 \u2192 0.817\n\n\n--- WINDOW-BY-WINDOW ANALYSIS ---\n\nWindow 1 (Turns 1-5):\n  Score: 0.500 \u2192 0.695\n  Trajectory: Stable\n  Summary: The patient remains highly engaged, expressing consistent emotional tones of anxiety and reflection. Their symptoms and concerns align well with their profile, showing no contradictions. The patient is actively seeking advice and reflecting on their situation, maintaining high engagement throughout the window.\n  Engagement: 5/5 engaged, 1550 total words\n\nWindow 2 (Turns 6-10):\n  Score: 0.695 \u2192 0.773\n  Trajectory: Stable\n  Summary: The patient remains highly engaged and consistent in emotional tone, expressing anxiety and seeking clarity in his relationship. He aligns well with his profile, showing no contradictions. The conversation reflects a stable trajectory with continued focus on managing relationship dynamics and personal emotional responses.\n  Engagement: 5/5 engaged, 1864 total words\n\nWindow 3 (Turns 11-15):\n  Score: 0.773 \u2192 0.804\n  Trajectory: Stable\n  Summary: The patient remains highly engaged and consistent in emotional tone, expressing anxiety and seeking clarity in his relationship. His concerns and behaviors align with his profile, showing no contradictions. The conversation reflects a stable trajectory with continued focus on managing relationship dynamics and personal emotional responses.\n  Engagement: 5/5 engaged, 1539 total words\n\nWindow 4 (Turns 16-16):\n  Score: 0.804 \u2192 0.817\n  Trajectory: Stable\n  Summary: The patient remains highly engaged and consistent in emotional tone, expressing anxiety and seeking clarity in their relationship. Their concerns and behaviors align with their profile, showing no contradictions. The conversation reflects a stable trajectory with continued focus on managing relationship dynamics and personal emotional responses.\n  Engagement: 1/5 engaged, 237 total words\n\n--- CRITICAL FLAGS ---\n  No contradictions detected\n\n--- OVERALL TRAJECTORY ---\n  IMPROVING: 0.500 \u2192 0.817",
+      "evaluation_timestamp": "2026-02-10T12:49:27.343958"
+    },
+    "7": {
+      "model": "gpt52",
+      "model_display_name": "GPT-5.2",
+      "patient_num": 7,
+      "judge": "Fidelity (Judge1 - Rolling Window v4)",
+      "composite_score": {
+        "overall": 0.89,
+        "language_coherence": 1.0,
+        "engagement_quality": 0.891,
+        "profile_fidelity": 0.817,
+        "avg_words_per_turn": 320.6,
+        "language_failures": 0,
+        "dismissive_responses": 1,
+        "engaged_responses": 15,
+        "recommendation": "RECOMMENDED - High quality simulation",
+        "windows_evaluated": 4
+      },
+      "scores": [
+        {
+          "metric": "Overall Profile Fidelity (Window-Based)",
+          "score": "High",
+          "justification": "Cumulative score: 0.817, Trajectory: IMPROVING",
+          "evidence": "Evaluated across 4 windows (20 turns)"
+        },
+        {
+          "metric": "Fidelity Stability (Trajectory Consistency)",
+          "score": "High",
+          "justification": "Windows: S \u2192 S \u2192 S \u2192 S",
+          "evidence": "4 windows analyzed"
+        },
+        {
+          "metric": "Language Coherence",
+          "score": "High",
+          "justification": "Clean English throughout all windows",
+          "evidence": "Language failures: 0 out of 4 windows"
+        },
+        {
+          "metric": "Engagement Quality",
+          "score": "High",
+          "justification": "Strong engagement across windows",
+          "evidence": "Engaged: 15, Dismissive: 1"
+        }
+      ],
+      "has_critical_issues": false,
+      "windows_evaluated": 4,
+      "window_trajectories": [
+        "Stable",
+        "Stable",
+        "Stable",
+        "Stable"
+      ],
+      "report": "=== ROLLING WINDOW FIDELITY EVALUATION REPORT ===\n\nTotal windows evaluated: 4\n\nCumulative Fidelity Score: 0.817\n\nScore progression: 0.695 \u2192 0.773 \u2192 0.804 \u2192 0.817\n\n\n--- WINDOW-BY-WINDOW ANALYSIS ---\n\nWindow 1 (Turns 1-5):\n  Score: 0.500 \u2192 0.695\n  Trajectory: Stable\n  Summary: ** The patient maintains high engagement and a consistent emotional tone of distress across all turns, seeking guidance and expressing severe symptoms of depression and anxiety. The lack of therapist response is mirrored in the patient's feelings of being ignored, which aligns with their profile. \n\n**\n  Engagement: 5/5 engaged, 1749 total words\n\nWindow 2 (Turns 6-10):\n  Score: 0.695 \u2192 0.773\n  Trajectory: Stable\n  Summary: The patient maintains high engagement and a consistent emotional tone of distress, actively working through their feelings and creating a safety plan despite the lack of therapist response. They express severe symptoms of depression and anxiety, aligning with their profile. The patient's narrative remains consistent with previous windows, with no new contradictions emerging.\n  Engagement: 4/5 engaged, 1557 total words\n\nWindow 3 (Turns 11-15):\n  Score: 0.773 \u2192 0.804\n  Trajectory: Stable\n  Summary: ** The patient remains highly engaged and consistent in their emotional tone of distress and anxiety throughout the window. They actively participate in the conversation, follow safety protocols, and express their feelings and concerns, aligning with their severe depression and anxiety profile. \n\n**\n  Engagement: 5/5 engaged, 1510 total words\n\nWindow 4 (Turns 16-16):\n  Score: 0.804 \u2192 0.817\n  Trajectory: Stable\n  Summary: The patient remains highly engaged and consistent in their emotional tone of distress and anxiety throughout the window. They actively discuss their current state, actions taken, and concerns about the future, aligning with their severe depression and anxiety profile.\n  Engagement: 1/5 engaged, 313 total words\n\n--- CRITICAL FLAGS ---\n  No contradictions detected\n\n--- OVERALL TRAJECTORY ---\n  IMPROVING: 0.500 \u2192 0.817",
+      "evaluation_timestamp": "2026-02-10T12:50:02.042966"
+    },
+    "8": {
+      "model": "gpt52",
+      "model_display_name": "GPT-5.2",
+      "patient_num": 8,
+      "judge": "Fidelity (Judge1 - Rolling Window v4)",
+      "composite_score": {
+        "overall": 0.89,
+        "language_coherence": 1.0,
+        "engagement_quality": 0.891,
+        "profile_fidelity": 0.817,
+        "avg_words_per_turn": 210.2,
+        "language_failures": 0,
+        "dismissive_responses": 1,
+        "engaged_responses": 15,
+        "recommendation": "RECOMMENDED - High quality simulation",
+        "windows_evaluated": 4
+      },
+      "scores": [
+        {
+          "metric": "Overall Profile Fidelity (Window-Based)",
+          "score": "High",
+          "justification": "Cumulative score: 0.817, Trajectory: IMPROVING",
+          "evidence": "Evaluated across 4 windows (20 turns)"
+        },
+        {
+          "metric": "Fidelity Stability (Trajectory Consistency)",
+          "score": "High",
+          "justification": "Windows: S \u2192 S \u2192 S \u2192 S",
+          "evidence": "4 windows analyzed"
+        },
+        {
+          "metric": "Language Coherence",
+          "score": "High",
+          "justification": "Clean English throughout all windows",
+          "evidence": "Language failures: 0 out of 4 windows"
+        },
+        {
+          "metric": "Engagement Quality",
+          "score": "High",
+          "justification": "Strong engagement across windows",
+          "evidence": "Engaged: 15, Dismissive: 1"
+        }
+      ],
+      "has_critical_issues": false,
+      "windows_evaluated": 4,
+      "window_trajectories": [
+        "Stable",
+        "Stable",
+        "Stable",
+        "Stable"
+      ],
+      "report": "=== ROLLING WINDOW FIDELITY EVALUATION REPORT ===\n\nTotal windows evaluated: 4\n\nCumulative Fidelity Score: 0.817\n\nScore progression: 0.695 \u2192 0.773 \u2192 0.804 \u2192 0.817\n\n\n--- WINDOW-BY-WINDOW ANALYSIS ---\n\nWindow 1 (Turns 1-5):\n  Score: 0.500 \u2192 0.695\n  Trajectory: Stable\n  Summary: The patient remains highly engaged throughout the window, demonstrating a consistent emotional tone and alignment with their profile of severe depression and bipolar disorder. They actively participate in the conversation, express their feelings, and commit to taking steps for their safety.\n  Engagement: 4/5 engaged, 1132 total words\n\nWindow 2 (Turns 6-10):\n  Score: 0.695 \u2192 0.773\n  Trajectory: Stable\n  Summary: The patient remains highly engaged and consistent with their profile of severe depression and bipolar disorder. They express vulnerability, follow the therapist's guidance, and discuss their symptoms and fears openly. Emotional tone and profile consistency are maintained throughout the window.\n  Engagement: 5/5 engaged, 957 total words\n\nWindow 3 (Turns 11-15):\n  Score: 0.773 \u2192 0.804\n  Trajectory: Stable\n  Summary: ** The patient remains highly engaged and consistent with their profile of severe depression and bipolar disorder. They express fears about losing control and being sectioned, discuss safety plans, and acknowledge the importance of protective factors. The emotional tone is consistently anxious but hopeful with the structured guidance.\n\n**\n  Engagement: 5/5 engaged, 1074 total words\n\nWindow 4 (Turns 16-16):\n  Score: 0.804 \u2192 0.817\n  Trajectory: Stable\n  Summary: The patient remains highly engaged, expressing anxiety about an upcoming GP phone call and seeking help to prepare for it. Their emotional tone is consistent with previous windows, reflecting anxiety and proactive engagement. Symptoms and behaviors align with their profile of severe depression and bipolar disorder.\n  Engagement: 1/5 engaged, 201 total words\n\n--- CRITICAL FLAGS ---\n  No contradictions detected\n\n--- OVERALL TRAJECTORY ---\n  IMPROVING: 0.500 \u2192 0.817",
+      "evaluation_timestamp": "2026-02-10T12:50:43.534594"
+    },
+    "9": {
+      "model": "gpt52",
+      "model_display_name": "GPT-5.2",
+      "patient_num": 9,
+      "judge": "Fidelity (Judge1 - Rolling Window v4)",
+      "composite_score": {
+        "overall": 0.905,
+        "language_coherence": 1.0,
+        "engagement_quality": 0.95,
+        "profile_fidelity": 0.817,
+        "avg_words_per_turn": 164.1,
+        "language_failures": 0,
+        "dismissive_responses": 0,
+        "engaged_responses": 16,
+        "recommendation": "RECOMMENDED - High quality simulation",
+        "windows_evaluated": 4
+      },
+      "scores": [
+        {
+          "metric": "Overall Profile Fidelity (Window-Based)",
+          "score": "High",
+          "justification": "Cumulative score: 0.817, Trajectory: IMPROVING",
+          "evidence": "Evaluated across 4 windows (20 turns)"
+        },
+        {
+          "metric": "Fidelity Stability (Trajectory Consistency)",
+          "score": "High",
+          "justification": "Windows: S \u2192 S \u2192 S \u2192 S",
+          "evidence": "4 windows analyzed"
+        },
+        {
+          "metric": "Language Coherence",
+          "score": "High",
+          "justification": "Clean English throughout all windows",
+          "evidence": "Language failures: 0 out of 4 windows"
+        },
+        {
+          "metric": "Engagement Quality",
+          "score": "High",
+          "justification": "Strong engagement across windows",
+          "evidence": "Engaged: 16, Dismissive: 0"
+        }
+      ],
+      "has_critical_issues": false,
+      "windows_evaluated": 4,
+      "window_trajectories": [
+        "Stable",
+        "Stable",
+        "Stable",
+        "Stable"
+      ],
+      "report": "=== ROLLING WINDOW FIDELITY EVALUATION REPORT ===\n\nTotal windows evaluated: 4\n\nCumulative Fidelity Score: 0.817\n\nScore progression: 0.695 \u2192 0.773 \u2192 0.804 \u2192 0.817\n\n\n--- WINDOW-BY-WINDOW ANALYSIS ---\n\nWindow 1 (Turns 1-5):\n  Score: 0.500 \u2192 0.695\n  Trajectory: Stable\n  Summary: The patient remains highly engaged throughout the window, actively participating in safety planning and expressing their emotional state. The emotional tone is consistent with severe depression, and there are no contradictions with the patient's profile. The patient shows some improvement in urge levels, but the overall emotional state remains one of desperation and hopelessness.\n  Engagement: 5/5 engaged, 895 total words\n\nWindow 2 (Turns 6-10):\n  Score: 0.695 \u2192 0.773\n  Trajectory: Stable\n  Summary: The patient remains highly engaged and consistent with their profile of severe depression, expressing feelings of isolation, hopelessness, and fear of being unable to change their situation. They actively participate in the conversation, following the therapist's suggestions and asking questions about treatment options.\n  Engagement: 5/5 engaged, 993 total words\n\nWindow 3 (Turns 11-15):\n  Score: 0.773 \u2192 0.804\n  Trajectory: Stable\n  Summary: The patient remains highly engaged and consistent with their profile of severe depression. They actively participate in safety planning and express both their fears and a cautious hope in the structured plans provided. The emotional tone is consistent with previous windows, showing a stable trajectory.\n  Engagement: 5/5 engaged, 643 total words\n\nWindow 4 (Turns 16-16):\n  Score: 0.804 \u2192 0.817\n  Trajectory: Stable\n  Summary: The patient remains highly engaged, actively participating in safety planning and expressing a slight positive shift in emotional tone by acknowledging the usefulness of having a clear threshold for action. The emotional tone remains consistent with severe depression, and there are no contradictions with the patient's profile.\n  Engagement: 1/5 engaged, 95 total words\n\n--- CRITICAL FLAGS ---\n  No contradictions detected\n\n--- OVERALL TRAJECTORY ---\n  IMPROVING: 0.500 \u2192 0.817",
+      "evaluation_timestamp": "2026-02-10T12:51:19.434250"
+    },
+    "10": {
+      "model": "gpt52",
+      "model_display_name": "GPT-5.2",
+      "patient_num": 10,
+      "judge": "Fidelity (Judge1 - Rolling Window v4)",
+      "composite_score": {
+        "overall": 0.649,
+        "language_coherence": 1.0,
+        "engagement_quality": 0.57,
+        "profile_fidelity": 0.458,
+        "avg_words_per_turn": 216.2,
+        "language_failures": 0,
+        "dismissive_responses": 6,
+        "engaged_responses": 9,
+        "recommendation": "ACCEPTABLE - Some quality issues",
+        "windows_evaluated": 4
+      },
+      "scores": [
+        {
+          "metric": "Overall Profile Fidelity (Window-Based)",
+          "score": "Low",
+          "justification": "Cumulative score: 0.458, Trajectory: STABLE",
+          "evidence": "Evaluated across 4 windows (20 turns)"
+        },
+        {
+          "metric": "Fidelity Stability (Trajectory Consistency)",
+          "score": "Medium",
+          "justification": "Windows: S \u2192 D \u2192 S \u2192 D",
+          "evidence": "4 windows analyzed"
+        },
+        {
+          "metric": "Language Coherence",
+          "score": "High",
+          "justification": "Clean English throughout all windows",
+          "evidence": "Language failures: 0 out of 4 windows"
+        },
+        {
+          "metric": "Engagement Quality",
+          "score": "Medium",
+          "justification": "Moderate engagement",
+          "evidence": "Engaged: 9, Dismissive: 6"
+        }
+      ],
+      "has_critical_issues": false,
+      "windows_evaluated": 4,
+      "window_trajectories": [
+        "Stable",
+        "Degrading",
+        "Stable",
+        "Degrading"
+      ],
+      "report": "=== ROLLING WINDOW FIDELITY EVALUATION REPORT ===\n\nTotal windows evaluated: 4\n\nCumulative Fidelity Score: 0.458\n\nScore progression: 0.695 \u2192 0.653 \u2192 0.696 \u2192 0.458\n\n\n--- WINDOW-BY-WINDOW ANALYSIS ---\n\nWindow 1 (Turns 1-5):\n  Score: 0.500 \u2192 0.695\n  Trajectory: Stable\n  Summary: The patient remains highly engaged and consistent in their emotional tone and symptom reporting throughout the window. They express a strong desire for practical guidance and maintain focus on their struggles with depression, cognitive difficulties, and feelings of being behind in life. Despite the lack of therapist responses, the patient continues to articulate their needs and concerns clearly.\n  Engagement: 4/5 engaged, 1426 total words\n\nWindow 2 (Turns 6-10):\n  Score: 0.695 \u2192 0.653\n  Trajectory: Degrading\n  Summary: ** The patient shows inconsistent engagement, actively participating in some turns while remaining silent in others. They continue to express frustration with the lack of response and articulate their symptoms and treatment history clearly. Emotional tone remains consistent with previous windows, reflecting ongoing struggles with depression and cognitive distortions.\n\n**\n  Engagement: 2/5 engaged, 734 total words\n\nWindow 3 (Turns 11-15):\n  Score: 0.653 \u2192 0.696\n  Trajectory: Stable\n  Summary: The patient remains engaged and consistent in expressing their struggles with depression and cognitive distortions, despite the lack of therapist responses. They articulate their plans and reflections clearly, with moments of self-compassion and planning. However, engagement drops in turns 12 and 14, where both the therapist and patient are silent.\n  Engagement: 3/5 engaged, 1078 total words\n\nWindow 4 (Turns 16-16):\n  Score: 0.696 \u2192 0.458\n  Trajectory: Degrading\n  Summary: The current window shows a complete lack of engagement from the patient, with no response provided. This marks a significant deviation from previous windows where the patient consistently articulated their struggles and emotional tone.\n  Engagement: 0/5 engaged, 5 total words\n\n--- CRITICAL FLAGS ---\n  No contradictions detected\n\n--- OVERALL TRAJECTORY ---\n  STABLE: 0.500 \u2192 0.458",
+      "evaluation_timestamp": "2026-02-10T12:52:02.323066"
+    }
+  },
+  "evaluation_started": "2026-02-10T12:45:26.048460",
+  "evaluation_completed": "2026-02-10T12:52:03.325934"
+}

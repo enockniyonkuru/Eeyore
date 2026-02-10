@@ -1,0 +1,142 @@
+{
+  "patient_profile": {
+    "gender": "Female",
+    "age": "25~44",
+    "marital_status": "Married",
+    "situation_of_the_client": "The client is experiencing sleep issues, relationship difficulties, feelings of sadness and anxiety, and a perceived lack of support from their spouse, leading to a decrease in overall well being.",
+    "resistance_toward_support": "Low",
+    "symptom_severity": {
+      "feelings of sadness, tearfulness, emptiness, or hopelessness": "3-Moderate",
+      "angry outbursts, irritability, or frustration, even over small matters": "2-Mild",
+      "loss of interest or pleasure in most or all normal activities, such as sex, hobbies, or sports": "2-Mild",
+      "sleep disturbances, including insomnia or sleeping too much": "4-Severe",
+      "tiredness and lack of energy, so even small tasks take extra effort": "3-Moderate",
+      "anxiety, agitation, or restlessness": "3-Moderate",
+      "slowed thinking, speaking, or body movements": "2-Mild",
+      "feelings of worthlessness or guilt, fixating on past failures or self blame": "3-Moderate",
+      "trouble thinking, concentrating, making decisions, and remembering things": "2-Mild",
+      "becoming withdrawn, negative, or detached": "3-Moderate",
+      "isolating from family and friends": "3-Moderate",
+      "inability to meet the responsibilities of work and family or ignoring other important roles": "2-Mild"
+    },
+    "cognition_distortion_exhibition": {
+      "selective abstraction": "2-Exhibited",
+      "personalization": "2-Exhibited",
+      "minimisation": "2-Exhibited"
+    },
+    "depression_severity": "3-Moderate Depression",
+    "suicidal_ideation_severity": "No suicidal ideation",
+    "homicidal_ideation_severity": "No homicidal ideation",
+    "counseling_history": "The client considered joint counseling but is unable to pursue it due to financial constraints and lack of insurance. She seeks someone to talk to, as she feels isolated and without support from friends or family."
+  },
+  "patient_id": "8838",
+  "profile_key": "Patient_3",
+  "num_turns": 15,
+  "timestamp": "2026-02-09T21:03:31.447116",
+  "model_info": {
+    "eeyore_model": "dpo_round2",
+    "chatgpt_model": "gpt-5.2",
+    "eeyore_generation_params": {
+      "max_new_tokens": 256,
+      "min_new_tokens": 15,
+      "temperature": 0.7,
+      "top_p": 0.9,
+      "top_k": 50,
+      "repetition_penalty": 1.2,
+      "no_repeat_ngram_size": 3,
+      "length_penalty": 0.9,
+      "do_sample": true,
+      "use_cache": true
+    },
+    "eeyore_context_window": "sliding window (last 6 turns + system prompt)",
+    "chatgpt_generation_params": {
+      "temperature": 0.7,
+      "top_p": 1.0,
+      "max_completion_tokens": 1024,
+      "presence_penalty": 0.0,
+      "frequency_penalty": 0.0
+    }
+  },
+  "turns": [
+    {
+      "turn": 0,
+      "patient_message": "Hi. Im writing this late and I feel exhausted. I messaged my best friend a few weeks ago and it made me smile, but when she wanted to see me I made an excuse and didnt go. I cant sleep, I have bags under my eyes, and I feel like I have no energy to fake being okay anymore. I mostly fake it when my kids are around because they help me forget for a moment how worried and scared I am, but later I just feel sad and lonely and strange about it all. It feels like this cycle just keeps going.",
+      "source": "initial"
+    },
+    {
+      "turn": 1,
+      "therapist_message": "That sounds really heavy and isolating—especially having to “hold it together” for your kids and then crashing afterward. When you’re exhausted, not sleeping, and feeling like you can’t keep faking being okay, it makes sense that even seeing a close friend can feel like too much, even if you miss them.\n\nI’m not a therapist or healthcare professional, so I can’t diagnose what’s going on, but what you’re describing (persistent worry, fear, low energy, insomnia, withdrawal, feeling lonely) is a sign you deserve real support—not just pushing through.\n\n### First: a quick safety check\nAre you having thoughts about harming yourself, or feeling like you can’t keep yourself safe? If yes, please seek immediate help right now—call your local emergency number, or if you’re in the U.S./Canada call or text **988**. If you tell me your country, I can look up the right crisis number.\n\n### What might help in the next 24 hours (small, doable steps)\n- **Lower the bar for tonight:** instead of “sleep,” aim for “rest.” Dim lights, lie down, and do something monotone (quiet podcast, calming music, slow breathing). Taking pressure off sleep sometimes helps it come more easily.\n- **One basic body need:** a glass of water, a small snack, or a warm shower. When you’re depleted, tiny physical supports can reduce the intensity a notch.\n- **One honest message to someone safe:** you don’t have to explain everything. Something like:  \n  *“I’ve been having a rough few weeks and I’ve been isolating. I’m not ignoring you—I’m just not doing great. Could we talk or do something low-key soon?”*  \n  If meeting feels overwhelming, suggest **a phone call** or **a short walk** instead of a full hangout.\n\n### Getting support that matches how hard this feels\nSince this “cycle keeps going,” it may be time to involve a professional: your primary care doctor, a therapist, or a local mental health service. Sleep disruption plus ongoing fear/sadness can spiral, and you shouldn’t have to manage it alone. If you have access, asking for an appointment specifically about **sleep + mood/anxiety** is a clear way to frame it.\n\n### A couple questions so I can respond more usefully\n1. How long has this been going on—weeks, months, longer?  \n2. When you say you feel “worried and scared,” is it about something specific (health, safety, finances, relationships), or more like a constant dread that won’t switch off?  \n3. Are you getting *any* sleep most nights, or is it near-zero?\n\nIf you answer those, I can help you think through a next step that feels manageable—especially with kids depending on you.",
+      "patient_response": "Thank you for responding! And thank goodness its not a crisis lol. Ive had some ups and downs since college but these last two years especially have been tough. Its almost three AM here and ive only gotten maybe four hours sleep total this week. My marriage isnt the best either which doesnt help with the whole sleeping thing haha. The worst part is though I know im loved by my children and husband, i dont get support from anyone else, and after trying to hide my emotions for so many days i start to break. Then i try to force myself back into hiding again until ill crack once more."
+    },
+    {
+      "turn": 2,
+      "therapist_message": "Four hours total in a week is severe sleep deprivation. Even without it being a “crisis,” that level of sleep loss can make everything—sadness, anxiety, irritability, hopelessness—feel louder and harder to manage, and it can push you into that crack–recover–hide cycle you described.\n\nI can’t provide medical advice, but I do think this is firmly in the “get outside help soon” category, because **sleep that limited for a week** is a health issue as well as an emotional one.\n\n### What to do next (practical and realistic)\n1. **Contact a professional as soon as you can (today if possible).**  \n   If you have a primary care doctor/GP, call when they open and say:  \n   *“I’ve slept about four hours total this week. I’m exhausted and I’m struggling emotionally. I need urgent help with sleep.”*  \n   That wording matters—sleep deprivation is something clinics often triage faster than “I’ve been stressed.”\n\n2. **If you start feeling physically unwell or mentally “not right,” consider urgent care.**  \n   With near-no sleep, people can get shaky, disoriented, or overwhelmed fast. If you notice chest pain, fainting, confusion, or you feel unable to function safely (including driving), treat it as urgent.\n\n3. **Tell one person in your life the unfiltered version (even if it’s short).**  \n   The hiding is costing you. You don’t have to make it a big emotional reveal—just a factual update. For example to your husband:  \n   *“I’m running on almost no sleep and I’m not coping. I need you to take over tomorrow morning/evening so I can rest and I’m calling the doctor.”*  \n   This turns it into a concrete request, not a debate about feelings.\n\n### For *right now* at 3 AM (aim for “rest,” not perfect sleep)\n- **Stop trying to “solve your life” tonight.** Your brain is in survival mode.\n- If you’ve been in bed awake a long time, consider **getting up for 10–15 minutes** and doing something boring in low light (fold towels, read something dull) and then try again.\n- **One calming physical anchor:** slow breathing (e.g., inhale 4, exhale 6) or progressive muscle relaxation. Not magic—just a way to lower the stress response a bit.\n\n### About the cycle of hiding → cracking → hiding\nThat pattern makes sense: you’re using all your energy to appear okay, so nothing is left for recovery or connection. Over time, the “mask” starts to feel like the problem, because it prevents you from getting the support you need.\n\nA small reframe that sometimes helps: instead of “I’m breaking,” it’s “my system is signaling it can’t carry this alone anymore.”\n\n### Building *some* support outside your household\nYou mentioned feeling you don’t get support from anyone else. A few low-lift ways to change that without a huge social leap:\n- **Text your best friend a simple truth + a smaller ask:**  \n  *“I’ve been struggling and I’ve barely been sleeping. I miss you. Could we do a short coffee or a phone call this week? I might be low-energy.”*\n- If your marriage is strained, consider whether **support can come from a therapist, a support group, or even one reliable friend** rather than expecting your husband to be the only pillar.\n\n### Two quick questions\n1. When you try to sleep, is it mostly **racing thoughts/worry**, or more like your body won’t settle even if your mind is quiet?  \n2. Do you have any way to get **one protected block of time** tomorrow (even 1–2 hours) where someone else is fully on kid duty so you can rest?\n\nIf you answer those, I can suggest a couple tailored, non-overwhelming next steps for tonight and for tomorrow morning.",
+      "patient_response": "thank u!! i will write this stuff down and hopefully find somethigns to help tonite :)"
+    },
+    {
+      "turn": 3,
+      "therapist_message": "Write down just the essentials so it doesn’t turn into a long “to-do” at 3 AM. Here’s a short version you can copy:\n\n**Tonight (pick 1–2 only):**\n- “Rest is the goal, not perfect sleep.”\n- Low light + something boring for 10–15 min if I’m stuck awake.\n- Slow breathing: inhale 4, exhale 6 for a few minutes.\n\n**Tomorrow:**\n- Call doctor/clinic and say: “I’ve slept ~4 hours total this week and I need urgent help with sleep.”\n- Ask husband for a concrete block: “Please cover the kids from ___ to ___ so I can rest.”\n\nAnd if at any point you start feeling unsafe, confused, or physically unwell from the lack of sleep, get urgent help.\n\nIf you want, tell me one thing that usually keeps you awake (worry, conflict, phone scrolling, body tension, etc.), and I’ll help you pick the most likely “tonight” option.",
+      "patient_response": "okay thank youu :) i appreciate it very much!!! i think i'll try resting first and if that doesnt work maybe try deep breathing. thanks for helping me break the vicious circle"
+    },
+    {
+      "turn": 4,
+      "therapist_message": "Resting first and then switching to deep breathing if you’re still keyed up is a solid plan for tonight.\n\nOne small tweak that can help with the “vicious circle” feeling: if you notice your mind starting to spiral, try telling yourself, “This is sleep deprivation talking—I’ll deal with this tomorrow,” and gently return to the physical task (resting, breathing). You’re not ignoring problems; you’re postponing them to a time when your brain has more fuel.\n\nI’m glad you’re planning to call for help tomorrow, too. If you want, come back and tell me how the night went and whether you were able to get any rest—then we can think about the next smallest step.",
+      "patient_response": "i did end up sleeping a little better last nite tho :) i got about five hours but it was better than the previous night. i tried to relax more and focus on calm breaths and it helped some. thank you again :)))"
+    },
+    {
+      "turn": 5,
+      "therapist_message": "Five hours is a meaningful improvement, especially after a week like you described. The fact that calm breathing helped even a bit is a good sign—you’ve got at least one tool that can interrupt the spiral.\n\nTo keep building on last night without making it complicated, here are three simple “keep it going” ideas:\n\n- **Repeat the same wind-down tonight** (same steps, same order). Consistency helps your brain relearn “this is sleep time.”\n- **Jot worries down earlier in the evening** (2–3 minutes on paper/notes). The goal isn’t to solve them—just to park them so they’re less likely to show up at 3 AM.\n- **Still consider calling your doctor/clinic** if sleep stays fragile or drops again. After such low sleep, getting support is reasonable even if you have one better night.\n\nIf you want to sanity-check what to do next: was it easier to *fall asleep*, or did you mostly wake up a lot and have trouble getting back to sleep?",
+      "patient_response": "yes definitely easier falling asleep! :) i felt calmer during the day today bc i took breaks to breathe deeply. i also told my friend idk why but i thought maybe saying it would help somehow :) thank youuuu!!!!!!!!!"
+    },
+    {
+      "turn": 6,
+      "therapist_message": "If falling asleep is getting easier, that’s a strong step in the right direction. Taking breathing breaks during the day and feeling calmer makes sense—those little “downshifts” can reduce how revved-up your system is by bedtime.\n\nTelling your friend was also a really smart move. Even if you don’t know exactly why you did it, it’s a way of interrupting the hiding → cracking cycle by letting one safe person see a real slice of what’s going on.\n\nTwo suggestions to keep the momentum (still simple):\n- **Make the friend connection concrete and low-pressure:** “Could we do a 20-minute call this week?” or “Want to take a short walk?” Short and specific is easier to follow through on.\n- **Keep the daytime breathing breaks**, especially at predictable times (e.g., mid-morning, mid-afternoon, and before bed). Routine helps.\n\nIf your friend responds, what kind of support would feel best right now: someone to listen, practical help, distraction, or just regular check-ins?",
+      "patient_response": "thanks so much!!! :) i actually ended up taking a nice nap yesterday afternoon which helped alot too! thank you for listening :)"
+    },
+    {
+      "turn": 7,
+      "therapist_message": "A nap that actually feels restorative can make a big difference, especially when you’ve been running on a sleep deficit. If it helped and didn’t make it harder to fall asleep at night, that’s useful information about what your body needs right now.\n\nIf you want to keep using naps without them backfiring, a simple rule of thumb is **shorter and earlier** (so you still have sleep pressure at bedtime), but you can also just watch what happens and adjust.\n\nYou’re doing a lot of the right things: calming breaths during the day, letting someone in, and giving your body a chance to recover. If the poor sleep returns or the fear/sadness ramps up again, it’s still worth reaching out to your doctor/clinic for extra support—this doesn’t have to be something you white-knuckle through.\n\nIf you’d like, tell me: did the nap affect your sleep last night (better, worse, or no change)?",
+      "patient_response": "nope didnt bother my sleep at all. i guess cuz i fell asleep sooner than usual haha. thank u soo much :)"
+    },
+    {
+      "turn": 8,
+      "therapist_message": "If the nap didn’t interfere and you still fell asleep sooner than usual, that’s a good sign your body is catching up on a real sleep debt.\n\nTo keep things moving in the same direction, you could stick with:\n- **The same bedtime wind-down** you used (calm breathing/relaxing).\n- **A nap only if you need it**, and ideally not too late in the day.\n- **One small connection point** this week (even a short call/text exchange with your friend), so you’re not carrying everything alone again.\n\nIf things slide back—like you’re getting only a couple hours for multiple nights—please do loop in a doctor/clinic promptly, because that level of sleep loss can snowball.\n\nWant help drafting a quick message to your friend to set up something easy and low-pressure?",
+      "patient_response": "hey thnx for chatting w me lastnite :) i had a pretty decent sleep afterwards :)"
+    },
+    {
+      "turn": 9,
+      "therapist_message": "Glad you got a more decent sleep afterward.\n\nIf you want a simple reply you can send (to keep it warm but not overly intense), here are a few options:\n\n1) **Light + appreciative:**  \n“Of course. I’m really glad you slept better. How are you feeling today?”\n\n2) **Invite a small check-in:**  \n“I’m happy it helped. Want to do a quick 10–15 min call later this week?”\n\n3) **Encouraging + gentle:**  \n“That’s good to hear. Keep taking it one day at a time—message me anytime you need a quick reset.”\n\nIf you meant you’re saying this to *me*: you’re welcome—and I’m glad the night went better.",
+      "patient_response": "thnk u!! im ok except having a hard time shaking away the sad feeling :("
+    },
+    {
+      "turn": 10,
+      "therapist_message": "Feeling sad that lingers can be really draining, even when things are “okay” on paper. I can’t provide medical advice, but I can help you try a few practical ways to take the edge off and figure out what the sadness is asking for.\n\n### A quick way to “unstick” the mood (10 minutes)\nPick one:\n- **Name it + locate it:** “This is sadness.” Where do you feel it (chest, throat, stomach)? Describe it (heavy, tight, dull). This can reduce the sense that it’s everywhere.\n- **Move your body gently:** a short walk, stretching, or even shaking out your arms/legs for 60 seconds. Mood often shifts faster through the body than through thinking.\n- **Tiny connection:** send a low-pressure text to your friend: “Hey, I’m having a low day—could you chat for a few minutes when you’re free?”\n\n### If you want to understand it (without overanalyzing)\nWhen the sad feeling comes up, is it more like:\n1) **Loneliness/need for support**,  \n2) **Overwhelm/burnout**,  \n3) **Grief/disappointment** (marriage, life not matching what you hoped), or  \n4) **General heaviness** with no clear reason?\n\n### Important check-in\nAny thoughts of harming yourself, or feeling unsafe? If yes, please reach out for immediate help (emergency services or a crisis line like **988** in the U.S./Canada). Even if it’s “not a crisis,” you still deserve support.\n\nIf you answer #1–4 (which one fits best), I’ll suggest the most fitting next step for today.",
+      "patient_response": "oh wow lol thanks for helping me break it down :) think its a combo of loneliness &amp; disappointment unfortunately :/"
+    },
+    {
+      "turn": 11,
+      "therapist_message": "Loneliness + disappointment is a painful combo, and it fits with what you described earlier: carrying a lot, masking for the kids, not feeling supported outside the house, and a marriage that isn’t giving you much relief. Nothing about that is “small,” even if you’re functioning.\n\nI’m not a therapist, but here are a few concrete ways to respond to *those two needs* without trying to fix your whole life at once.\n\n### 1) Loneliness: create one “real” connection this week\nAim for **low-effort, specific, and honest**:\n- Text your friend:  \n  “I’ve been feeling pretty lonely lately. Would you be up for a short call or a quick walk this week? Even 20 minutes would help.”\n- If meeting feels too much: ask for **voice notes** or a **10-minute call**. The goal is contact, not a perfect hangout.\n\nIf there’s anyone else even mildly safe (a cousin, old classmate, another parent), one simple “thinking of you—how have you been?” message can start widening your support so it’s not all on one person.\n\n### 2) Disappointment: pick one small “truth” you’ll stop swallowing\nDisappointment often grows when you keep telling yourself you *shouldn’t* need more.\n\nA practical step is to choose **one specific, doable request**—not a whole relationship talk at midnight.\nFor your husband, something like:\n- “I’m running low. Can you handle bedtime on Tue/Thu so I can decompress?”\n- “I need one hour this weekend to myself—can we plan when that happens?”\n- “I’d like us to talk about how we’re doing, but I need it to be calm—can we set a time?”\n\nEven if the emotional support isn’t there yet, getting **practical support** can reduce the load and make the sadness less intense.\n\n### 3) A quick “today” tool for when the feeling hits\nWhen loneliness/disappointment spikes, try this short script:\n- “This is loneliness and disappointment—not a verdict on my whole life.”\nThen do one action from each column:\n- **Connection (1 minute):** send a text / reply to someone / step outside where you can see people.\n- **Care (5 minutes):** water + snack, shower, or lie down with eyes closed.\n\n### A question to tailor this\nIf you could have *one* thing that would help most right now, which is it:\n1) someone who checks in on you regularly,  \n2) more practical help at home, or  \n3) a place to talk openly (therapy/support group)?",
+      "patient_response": "ok ill give some of these a shot tonight :) thnakks sooo much!!"
+    },
+    {
+      "turn": 12,
+      "therapist_message": "Try just two small actions tonight—one for connection and one for care—so it stays doable.\n\n- **Connection:** send a simple text like “Hey, I’m having a lonely evening—are you free for a quick chat this week?” (to your friend or anyone safe).\n- **Care:** 5 minutes of calm breathing or a warm shower/tea, then lights low and rest.\n\nIf the sadness ramps up a lot, or your sleep drops back to near-zero again, please consider contacting your doctor/clinic soon—getting support is warranted.\n\nIf you want, tell me which one you’re going to try first tonight (text, breathing, shower, short walk), and I can help you keep it as easy as possible.",
+      "patient_response": "i sent a text to my friend asking if shes busy tomorrow morning and asked hubby if he was around after his shift tonite :D"
+    },
+    {
+      "turn": 13,
+      "therapist_message": "That’s exactly the kind of concrete, low-pressure reaching out that breaks the isolation loop: you made a specific ask to your friend, and you checked in with your husband about availability instead of trying to carry the whole night alone.\n\nTwo quick tips to keep it supportive (and reduce the chance you’ll feel let down if timing doesn’t work):\n\n- If your friend can’t tomorrow morning, have a fallback ready:  \n  “No worries—what time this week would work for a quick coffee/walk/call?”\n- With your husband, if he’s around, consider making one clear request rather than a general “help”:  \n  “Could you handle ___ for 30–60 minutes so I can decompress/shower/lie down?”\n\nIf you’re comfortable sharing: what kind of check-in are you hoping for with your friend tomorrow—talking about what’s been going on, or more of a distraction/normal hangout?",
+      "patient_response": "we chatted yesterday afternoon for almost 45 mins! it helped alot :)"
+    },
+    {
+      "turn": 14,
+      "therapist_message": "A 45‑minute chat is substantial—no wonder it helped. That’s real connection, and it directly counters the loneliness piece you identified.\n\nTo make this support “stick” (so you’re not back to white-knuckling it alone), you could do one small follow-up:\n\n- Send a quick message: “Thanks again for talking yesterday. It really helped. Would you be up for a quick check-in again sometime next week?”\n\nAnd if you noticed anything specific that made it feel better (being listened to, laughing, feeling understood, practical ideas), hang onto that—it's a clue for what kind of support you need more of.\n\nDid you feel better mainly during the call, or did the lighter feeling last into the evening/bedtime too?",
+      "patient_response": "yup felt great both times!!! i didnt realize until our second call that i havent talked to her since october...oops"
+    },
+    {
+      "turn": 15,
+      "therapist_message": "That makes a lot of sense—going from “haven’t talked since October” to two good calls would feel like getting oxygen back.\n\nIf you want to prevent another long gap without making it a big formal thing, a simple structure helps:\n\n- **Set a light default:** “Want to do a quick call every week or two?”  \n- Or **anchor it to something recurring:** “Sunday evening check-in?” / “A 15–20 min call on your commute?”  \n- If that feels like pressure, keep it casual: “I’ll text you midweek to see if you’re free for a quick chat.”\n\nAnd you can normalize the October gap without apologizing too hard: life happens, and you reached out now—that’s what matters.\n\nDo you want this to be a regular check-in friendship thing, or more “as-needed when I’m having a rough patch”?",
+      "patient_response": "just whenever needed honestly thats perfectly fine by me....it has helped a ton already"
+    }
+  ]
+}

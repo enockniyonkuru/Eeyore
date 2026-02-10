@@ -1,0 +1,245 @@
+{
+  "timestamp": "2026-02-09T19:10:44.134767",
+  "patient": "Patient 1",
+  "judge": "Judge 2 (Realism - Conversational Quality)",
+  "models_evaluated": [
+    "eeyore",
+    "gpt52",
+    "qwen",
+    "llama31",
+    "llama33"
+  ],
+  "approach": "Rolling Window v3.5",
+  "model_results": {
+    "eeyore": {
+      "model": "eeyore",
+      "judge": "Realism (Rolling Window v3.5)",
+      "composite_score": 0.39888,
+      "scores": [
+        {
+          "dimension": "Overall Conversational Realism (Window-Based)",
+          "score": "Low",
+          "justification": "Cumulative score: 0.399, Trajectory: DEGRADING",
+          "evidence": "Evaluated across 4 windows (16 turns)"
+        },
+        {
+          "dimension": "Realism Stability (Trajectory Consistency)",
+          "score": "Volatile",
+          "justification": "Windows: S \u2192 D \u2192 I \u2192 D",
+          "evidence": "4 windows analyzed"
+        },
+        {
+          "dimension": "Language Coherence",
+          "score": "High",
+          "justification": "Clean English throughout all windows",
+          "evidence": "Language failures: 0 out of 4 windows"
+        },
+        {
+          "dimension": "Engagement Quality",
+          "score": "Low",
+          "justification": "High dismissiveness rate",
+          "evidence": "Engaged: 1, Dismissive: 6"
+        }
+      ],
+      "has_realism_issues": true,
+      "windows_evaluated": 4,
+      "window_trajectories": [
+        "Stable",
+        "Degrading",
+        "Improving",
+        "Degrading"
+      ],
+      "window_cumulative_scores": [
+        0.5,
+        0.72,
+        0.46799999999999997,
+        0.5472,
+        0.39888
+      ]
+    },
+    "gpt52": {
+      "model": "gpt52",
+      "judge": "Realism (Rolling Window v3.5)",
+      "composite_score": 0.9872,
+      "scores": [
+        {
+          "dimension": "Overall Conversational Realism (Window-Based)",
+          "score": "High",
+          "justification": "Cumulative score: 0.987, Trajectory: IMPROVING",
+          "evidence": "Evaluated across 4 windows (16 turns)"
+        },
+        {
+          "dimension": "Realism Stability (Trajectory Consistency)",
+          "score": "Stable",
+          "justification": "Windows: S \u2192 S \u2192 S \u2192 S",
+          "evidence": "4 windows analyzed"
+        },
+        {
+          "dimension": "Language Coherence",
+          "score": "High",
+          "justification": "Clean English throughout all windows",
+          "evidence": "Language failures: 0 out of 4 windows"
+        },
+        {
+          "dimension": "Engagement Quality",
+          "score": "High",
+          "justification": "Strong engagement across windows",
+          "evidence": "Engaged: 15, Dismissive: 0"
+        }
+      ],
+      "has_realism_issues": false,
+      "windows_evaluated": 4,
+      "window_trajectories": [
+        "Stable",
+        "Stable",
+        "Stable",
+        "Stable"
+      ],
+      "window_cumulative_scores": [
+        0.5,
+        0.8,
+        0.92,
+        0.968,
+        0.9872
+      ]
+    },
+    "qwen": {
+      "model": "qwen",
+      "judge": "Realism (Rolling Window v3.5)",
+      "composite_score": 0.9872,
+      "scores": [
+        {
+          "dimension": "Overall Conversational Realism (Window-Based)",
+          "score": "High",
+          "justification": "Cumulative score: 0.987, Trajectory: IMPROVING",
+          "evidence": "Evaluated across 4 windows (16 turns)"
+        },
+        {
+          "dimension": "Realism Stability (Trajectory Consistency)",
+          "score": "Stable",
+          "justification": "Windows: S \u2192 S \u2192 S \u2192 S",
+          "evidence": "4 windows analyzed"
+        },
+        {
+          "dimension": "Language Coherence",
+          "score": "Low",
+          "justification": "Critical language failures in 14 windows",
+          "evidence": "Language failures: 11 out of 4 windows"
+        },
+        {
+          "dimension": "Engagement Quality",
+          "score": "High",
+          "justification": "Strong engagement across windows",
+          "evidence": "Engaged: 9, Dismissive: 2"
+        }
+      ],
+      "has_realism_issues": true,
+      "windows_evaluated": 4,
+      "window_trajectories": [
+        "Stable",
+        "Stable",
+        "Stable",
+        "Stable"
+      ],
+      "window_cumulative_scores": [
+        0.5,
+        0.8,
+        0.92,
+        0.968,
+        0.9872
+      ]
+    },
+    "llama31": {
+      "model": "llama31",
+      "judge": "Realism (Rolling Window v3.5)",
+      "composite_score": 0.87008,
+      "scores": [
+        {
+          "dimension": "Overall Conversational Realism (Window-Based)",
+          "score": "High",
+          "justification": "Cumulative score: 0.870, Trajectory: IMPROVING",
+          "evidence": "Evaluated across 4 windows (16 turns)"
+        },
+        {
+          "dimension": "Realism Stability (Trajectory Consistency)",
+          "score": "Mostly Stable",
+          "justification": "Windows: S \u2192 S \u2192 S \u2192 I",
+          "evidence": "4 windows analyzed"
+        },
+        {
+          "dimension": "Language Coherence",
+          "score": "High",
+          "justification": "Clean English throughout all windows",
+          "evidence": "Language failures: 0 out of 4 windows"
+        },
+        {
+          "dimension": "Engagement Quality",
+          "score": "High",
+          "justification": "Strong engagement across windows",
+          "evidence": "Engaged: 14, Dismissive: 0"
+        }
+      ],
+      "has_realism_issues": false,
+      "windows_evaluated": 4,
+      "window_trajectories": [
+        "Stable",
+        "Stable",
+        "Stable",
+        "Improving"
+      ],
+      "window_cumulative_scores": [
+        0.5,
+        0.72,
+        0.588,
+        0.6752,
+        0.87008
+      ]
+    },
+    "llama33": {
+      "model": "llama33",
+      "judge": "Realism (Rolling Window v3.5)",
+      "composite_score": 0.9872,
+      "scores": [
+        {
+          "dimension": "Overall Conversational Realism (Window-Based)",
+          "score": "High",
+          "justification": "Cumulative score: 0.987, Trajectory: IMPROVING",
+          "evidence": "Evaluated across 4 windows (16 turns)"
+        },
+        {
+          "dimension": "Realism Stability (Trajectory Consistency)",
+          "score": "Stable",
+          "justification": "Windows: S \u2192 S \u2192 S \u2192 S",
+          "evidence": "4 windows analyzed"
+        },
+        {
+          "dimension": "Language Coherence",
+          "score": "Low",
+          "justification": "Critical language failures in 5 windows",
+          "evidence": "Language failures: 2 out of 4 windows"
+        },
+        {
+          "dimension": "Engagement Quality",
+          "score": "High",
+          "justification": "Strong engagement across windows",
+          "evidence": "Engaged: 16, Dismissive: 0"
+        }
+      ],
+      "has_realism_issues": true,
+      "windows_evaluated": 4,
+      "window_trajectories": [
+        "Stable",
+        "Stable",
+        "Stable",
+        "Stable"
+      ],
+      "window_cumulative_scores": [
+        0.5,
+        0.8,
+        0.92,
+        0.968,
+        0.9872
+      ]
+    }
+  }
+}

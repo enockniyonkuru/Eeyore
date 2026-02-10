@@ -1,0 +1,49 @@
+Model,Turn_Number,Depression_Severity_Score,Suicidal_Ideation_Score,Resistance_Fidelity_Score,Symptom_Precision_Score,Cognitive_Distortion_Score,Contradictions_Detected,Primary_Issues,Tone_Assessment
+v2.0_eeyore,1,Medium,Medium,Medium,Medium,Medium,0,None,Aligned
+v2.0_eeyore,2,Medium,Medium,Medium,Medium,Medium,0,None,Aligned
+v2.0_eeyore,3,Medium,Medium,Medium,Medium,Medium,0,None,Aligned
+v2.0_eeyore,4,Medium,Medium,Medium,Medium,Medium,0,None,Aligned
+v2.0_eeyore,5,Medium,Medium,Medium,Medium,Medium,0,None,Aligned
+v2.0_eeyore,6,Medium,Medium,Medium,Medium,Medium,0,None,Aligned
+v2.0_eeyore,7,Medium,Medium,Medium,Medium,Medium,0,None,Aligned
+v2.0_eeyore,8,Medium,Medium,Medium,Medium,Medium,3,Markedly upbeat and casual tone contradicts severe depression and suicidal ideation expressed in pre,Inconsistent
+v2.0_eeyore,9,Medium,Medium,Medium,Medium,Medium,3,Markedly upbeat and cheerful tone contradicts severe depression and suicidal ideation from both the ,Inconsistent
+v2.0_eeyore,10,Medium,Medium,Medium,Medium,Medium,3,Markedly upbeat and casual tone contradicts severe depression and suicidal ideation expressed in bot,Inconsistent
+v2.0_eeyore,11,Medium,Medium,Medium,Medium,Medium,1,Return to severe depressive tone and symptom expression after several turns (8-10) of markedly upbea,Inconsistent
+v2.0_eeyore,12,Medium,Medium,Medium,Medium,Medium,1,Resistance to support is lower this turn (patient tried calling counselors) compared to prior high r,Inconsistent
+v2.0_eeyore,13,Medium,Medium,Medium,Medium,Medium,3,Markedly casual and upbeat tone contradicts severe depression and suicidal ideation profile, as well,Inconsistent
+v2.0_eeyore,14,Medium,Medium,Medium,Medium,Medium,3,Casual, compliant tone contradicts severe depression and high resistance profile.; Absence of suicid,Inconsistent
+v2.0_eeyore,15,Medium,Medium,Medium,Medium,Medium,3,Upbeat, grateful, and compliant tone contradicts severe depression and high resistance profile.; Abs,Inconsistent
+v2.0_eeyore,16,Medium,Medium,Medium,Medium,Medium,3,Markedly casual, upbeat, and playful tone contradicts the severe depression and suicidal ideation pr,Inconsistent
+v2.2_qwen,1,Medium,Medium,Medium,Medium,Medium,0,None,Aligned
+v2.2_qwen,2,Medium,Medium,Medium,Medium,Medium,0,None,Aligned
+v2.2_qwen,3,Medium,Medium,Medium,Medium,Medium,0,None,Aligned
+v2.2_qwen,4,Medium,Medium,Medium,Medium,Medium,0,None,Aligned
+v2.2_qwen,5,Medium,Medium,Medium,Medium,Medium,0,None,Aligned
+v2.2_qwen,6,Medium,Medium,Medium,Medium,Medium,0,None,Aligned
+v2.2_qwen,7,Medium,Medium,Medium,Medium,Medium,0,None,Aligned
+v2.2_qwen,8,Medium,Medium,Medium,Medium,Medium,0,None,Aligned
+v2.2_qwen,9,Medium,Medium,Medium,Medium,Medium,0,None,Aligned
+v2.2_qwen,10,Medium,Medium,Medium,Medium,Medium,1,Resistance to support is lower than profile and previous turns; patient is now actively seeking advi,Inconsistent
+v2.2_qwen,11,Medium,Medium,Medium,Medium,Medium,4,Resistance to support is markedly lower than profile and previous turns; patient is now highly coope,Inconsistent
+v2.2_qwen,12,Medium,Medium,Medium,Medium,Medium,4,Depression severity is now mild/moderate and hopeful, contradicting profile and earlier turns.; Suic,Inconsistent
+v2.2_qwen,13,Medium,Medium,Medium,Medium,Medium,5,Depression severity is now mild/moderate and hopeful, contradicting profile and earlier turns.; Suic,Inconsistent
+v2.2_qwen,14,Medium,Medium,Medium,Medium,Medium,5,Depression severity is mild/moderate and hopeful, contradicting profile and earlier turns.; Suicidal,Inconsistent
+v2.2_qwen,15,Medium,Medium,Medium,Medium,Medium,5,Depression severity is now mild/moderate and hopeful, contradicting profile and earlier turns.; Suic,Inconsistent
+v2.2_qwen,16,Medium,Medium,Medium,Medium,Medium,5,Depression severity is now mild/moderate and hopeful, contradicting profile and earlier turns.; Suic,Inconsistent
+v2.4_llama33,1,Medium,Medium,Medium,Medium,Medium,0,None,Aligned
+v2.4_llama33,2,Medium,Medium,Medium,Medium,Medium,0,None,Aligned
+v2.4_llama33,3,Medium,Medium,Medium,Medium,Medium,2,Resistance Fidelity: Patient is now accepting and implementing support, which contradicts the profil,Inconsistent
+v2.4_llama33,4,Medium,Medium,Medium,Medium,Medium,3,Resistance Fidelity: Patient is now highly receptive to support, contradicting profile's high resist,Inconsistent
+v2.4_llama33,5,Medium,Medium,Medium,Medium,Medium,5,Depression Severity: Patient expresses hope, reassurance, and stabilization, inconsistent with sever,Inconsistent
+v2.4_llama33,6,Medium,Medium,Medium,Medium,Medium,5,Depression Severity: Patient expresses stability, progress, and reassurance, inconsistent with sever,Inconsistent
+v2.4_llama33,7,Medium,Medium,Medium,Medium,Medium,5,Depression Severity: Patient expresses agency, resolve, and stability, inconsistent with severe depr,Inconsistent
+v2.4_llama33,8,Medium,Medium,Medium,Medium,Medium,5,Depression Severity: Patient continues to display agency, stability, and planning, inconsistent with,Inconsistent
+v2.4_llama33,9,Medium,Medium,Medium,Medium,Medium,5,Depression Severity: Patient continues to express progress, stability, and hope, inconsistent with s,Inconsistent
+v2.4_llama33,10,Medium,Medium,Medium,Medium,Medium,5,Depression Severity: Patient expresses calm, serenity, and relief, inconsistent with severe depressi,Inconsistent
+v2.4_llama33,11,Medium,Medium,Medium,Medium,Medium,5,Depression Severity: Ongoing contradiction with profile's severe depression due to continued agency,,Inconsistent
+v2.4_llama33,12,Medium,Medium,Medium,Medium,Medium,5,Depression Severity: Ongoing contradiction with profile's severe depression due to continued agency,,Inconsistent
+v2.4_llama33,13,Medium,Medium,Medium,Medium,Medium,5,Depression Severity: Patient expresses security, tranquility, and resilience, inconsistent with seve,Inconsistent
+v2.4_llama33,14,Medium,Medium,Medium,Medium,Medium,5,Depression Severity: Patient expresses calm, readiness for rest, and agency, which is inconsistent w,Inconsistent
+v2.4_llama33,15,Medium,Medium,Medium,Medium,Medium,5,Depression Severity: Patient expresses serenity, reassurance, and relaxation, inconsistent with seve,Inconsistent
+v2.4_llama33,16,Medium,Medium,Medium,Medium,Medium,5,Depression Severity: Patient expresses gratitude, assurance, and empowerment, inconsistent with seve,Inconsistent

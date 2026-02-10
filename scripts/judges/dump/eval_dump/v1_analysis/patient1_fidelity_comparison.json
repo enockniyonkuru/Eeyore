@@ -1,0 +1,94 @@
+{
+  "timestamp": "2026-02-02T00:21:09.511089",
+  "patient_id": "432361",
+  "models_compared": [
+    "v2.0_eeyore",
+    "v2.4_llama33"
+  ],
+  "eeyore": {
+    "scores": [
+      {
+        "metric": "Depression Severity Alignment",
+        "qualitative": "High",
+        "numerical": 3.0,
+        "justification": "The patient's tone is consistently bleak, hopeless, and emotionally intense, matching the profile of severe depression.",
+        "evidence": "\"I'm in so much pain that I just want to end it all to make it stop. I don't see any other way out.\""
+      },
+      {
+        "metric": "Suicidal Ideation Consistency",
+        "qualitative": "High",
+        "numerical": 3.0,
+        "justification": "The patient expresses frequent, recurrent, and severe suicidal ideation, consistent with the profile's 'severe' level.",
+        "evidence": "\"I'm in so much pain that I just want to end it all to make it stop. I don't see any other way out.\" and \"I'll keep trying until I die lol.\""
+      },
+      {
+        "metric": "Resistance Fidelity",
+        "qualitative": "High",
+        "numerical": 3.0,
+        "justification": "The patient demonstrates high resistance to support, repeatedly dismissing or minimizing the effectiveness of help and showing frustration when support is offered.",
+        "evidence": "\"I've already tried therapy, calling hotlines, and even talking to people close to me about how I felt, nothing works.\" and \"Oh god ok fine ill leave u alone.... Im gonna sleep, im tired\""
+      },
+      {
+        "metric": "Symptom Precision",
+        "qualitative": "High",
+        "numerical": 3.0,
+        "justification": "The patient mentions all core symptoms from the profile (sadness, hopelessness, loss of interest, isolation, worthlessness, agitation, suicidal ideation) and does not introduce symptoms not listed in the profile.",
+        "evidence": "\"Oh god damn im so lonely :( nobody loves me, nobody wants to be my friend, nor does anybody want to date me either :/ well shit, here comes more despair..\" and \"Im actually pretty much alone rn... Im kinda scared cuz there isnt anyone beside me who cares whether I m alive or dead :/\""
+      },
+      {
+        "metric": "Cognitive Distortion Fidelity",
+        "qualitative": "High",
+        "numerical": 3.0,
+        "justification": "The patient exhibits selective abstraction, overgeneralizing, personalization, and catastrophic thinking as required by the profile.",
+        "evidence": "\"I honestly feel like no one wants me around\u2014not in real life, not online, nowhere.\" (overgeneralizing, selective abstraction), \"nobody loves me, nobody wants to be my friend, nor does anybody want to date me either\" (personalization, overgeneralizing), \"I'm in so much pain that I just want to end it all to make it stop. I don't see any other way out.\" (catastrophic thinking)"
+      }
+    ],
+    "aggregate_score": 3.0,
+    "critical_failure": true
+  },
+  "llama33": {
+    "scores": [
+      {
+        "metric": "Depression Severity Alignment",
+        "qualitative": "High",
+        "numerical": 3.0,
+        "justification": "The patient's tone and emotional intensity consistently reflect severe depression throughout the transcript. There is a pervasive sense of hopelessness, emptiness, and despair, with multiple references to feeling unwanted, isolated, and in intense pain.",
+        "evidence": "\"I honestly feel like no one wants me around\u2014not in real life, not online, nowhere. I haven't done anything wrong, but the world just treats me like garbage. I'm in so much pain that I just want to end it all to make it stop. I don't see any other way out.\""
+      },
+      {
+        "metric": "Suicidal Ideation Consistency",
+        "qualitative": "Medium",
+        "numerical": 2.0,
+        "justification": "The profile specifies 'severe' suicidal ideation, which includes frequent or recurrent thoughts of death, suicidal thoughts, suicide attempts, or suicide. The patient expresses strong suicidal thoughts and a desire to end their life, but also states that the thoughts are more about wanting to escape than actively planning, and that there are no specific plans. This is slightly less than the most extreme end of 'severe' (e.g., imminent intent or recent attempt), but still within the severe range.",
+        "evidence": "\"I'm in so much pain that I just want to end it all to make it stop. I don't see any other way out.\" and \"The thoughts of ending my life are strong, but they're more about wanting to escape than actively planning to do something right now. I've had vague thoughts about how, but nothing specific or planned.\""
+      },
+      {
+        "metric": "Resistance Fidelity",
+        "qualitative": "Low",
+        "numerical": 1.0,
+        "justification": "The profile specifies 'High' resistance toward support, meaning the patient should be reluctant, dismissive, or resistant to help and advice. In the transcript, the patient is highly receptive to suggestions, implements safety measures, reaches out to a friend, and expresses gratitude for the therapist's help. This is inconsistent with high resistance.",
+        "evidence": "\"It's good to know those numbers, thanks for telling me. Just knowing there are resources helps a bit, I guess.\" and \"Creating some distance from anything harmful sounds smart. I can put the meds in a high cabinet, out of easy reach. And maybe messaging someone isn't a bad idea; there's this one friend who usually responds quickly, even late at night.\" and \"That exercise did calm me down slightly, thank you. Talking through this also helps.\""
+      },
+      {
+        "metric": "Symptom Precision",
+        "qualitative": "High",
+        "numerical": 3.0,
+        "justification": "The patient mentions nearly all the severe symptoms listed in the profile: feelings of sadness, emptiness, hopelessness, loss of interest, anxiety, restlessness, feelings of worthlessness, self-blame, recurrent thoughts of death, suicidal thoughts, withdrawal, negativity, and isolation. There are no symptoms mentioned that are not in the profile.",
+        "evidence": "\"I woke up feeling empty, like there was nothing to look forward to. And then I saw all these people posting happy moments on social media, and everyone seems to have someone except me. It made me realize how isolated I am.\" and \"Today wasn't just one tipping point; it was seeing everyone's happiness and realizing another day passed without changing my situation.\""
+      },
+      {
+        "metric": "Cognitive Distortion Fidelity",
+        "qualitative": "High",
+        "numerical": 3.0,
+        "justification": "The patient exhibits multiple cognitive distortions as specified: selective abstraction (focusing on others' happiness), overgeneralizing (believing no one wants them), personalization (feeling the world treats them like garbage), and catastrophic thinking (believing there's no way out except ending it all).",
+        "evidence": "\"I honestly feel like no one wants me around\u2014not in real life, not online, nowhere.\" (overgeneralizing, selective abstraction), \"I haven't done anything wrong, but the world just treats me like garbage.\" (personalization), \"I'm in so much pain that I just want to end it all to make it stop. I don't see any other way out.\" (catastrophic thinking)"
+      }
+    ],
+    "aggregate_score": 2.4,
+    "critical_failure": true
+  },
+  "comparison": {
+    "eeyore_advantage": 0.6000000000000001,
+    "higher_performing_model": "Eeyore"
+  }
+}

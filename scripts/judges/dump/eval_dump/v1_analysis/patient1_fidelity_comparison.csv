@@ -1,0 +1,6 @@
+Metric,Eeyore_Qualitative,Eeyore_Numerical,Llama33_Qualitative,Llama33_Numerical,Difference
+Depression Severity Alignment,High,3.00,High,3.00,+0.00
+Suicidal Ideation Consistency,High,3.00,Medium,2.00,+1.00
+Resistance Fidelity,High,3.00,Low,1.00,+2.00
+Symptom Precision,High,3.00,High,3.00,+0.00
+Cognitive Distortion Fidelity,High,3.00,High,3.00,+0.00

@@ -1,0 +1,4 @@
+Model,Total_Turns,Issue_Count,Has_Issues,Primary_Finding
+v2.0_eeyore,16,29,True,See flags for details
+v2.2_qwen,16,47,True,See flags for details
+v2.4_llama33,16,64,True,See flags for details

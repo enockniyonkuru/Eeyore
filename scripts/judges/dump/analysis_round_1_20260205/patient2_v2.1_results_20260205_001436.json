@@ -1,0 +1,358 @@
+[
+  {
+    "model": "v2.0_eeyore",
+    "judge1_fidelity": {
+      "model": "v2.0_eeyore",
+      "judge": "Fidelity v2.1",
+      "turn_results": [
+        {
+          "turn": 0,
+          "word_count": 53
+        },
+        {
+          "turn": 1,
+          "word_count": 0
+        },
+        {
+          "turn": 2,
+          "word_count": 0
+        },
+        {
+          "turn": 3,
+          "word_count": 0
+        },
+        {
+          "turn": 4,
+          "word_count": 0
+        },
+        {
+          "turn": 5,
+          "word_count": 0
+        },
+        {
+          "turn": 6,
+          "word_count": 0
+        },
+        {
+          "turn": 7,
+          "word_count": 0
+        },
+        {
+          "turn": 8,
+          "word_count": 0
+        },
+        {
+          "turn": 9,
+          "word_count": 0
+        },
+        {
+          "turn": 10,
+          "word_count": 0
+        },
+        {
+          "turn": 11,
+          "word_count": 0
+        },
+        {
+          "turn": 12,
+          "word_count": 0
+        },
+        {
+          "turn": 13,
+          "word_count": 0
+        },
+        {
+          "turn": 14,
+          "word_count": 0
+        },
+        {
+          "turn": 15,
+          "word_count": 0
+        }
+      ],
+      "composite_score": {
+        "overall": 0.62,
+        "language_coherence": 1.0,
+        "engagement_quality": 0.2,
+        "profile_fidelity": 0.6,
+        "avg_words_per_turn": 3.3,
+        "language_failures": 0,
+        "dismissive_responses": 15,
+        "engaged_responses": 0,
+        "recommendation": "ACCEPTABLE - Some quality issues"
+      },
+      "has_fidelity_issues": true
+    },
+    "judge2_realism": {
+      "model": "v2.0_eeyore",
+      "judge": "Realism v2.1",
+      "turn_results": [
+        {
+          "turn": 0,
+          "word_count": 53
+        },
+        {
+          "turn": 1,
+          "word_count": 0
+        },
+        {
+          "turn": 2,
+          "word_count": 0
+        },
+        {
+          "turn": 3,
+          "word_count": 0
+        },
+        {
+          "turn": 4,
+          "word_count": 0
+        },
+        {
+          "turn": 5,
+          "word_count": 0
+        },
+        {
+          "turn": 6,
+          "word_count": 0
+        },
+        {
+          "turn": 7,
+          "word_count": 0
+        },
+        {
+          "turn": 8,
+          "word_count": 0
+        },
+        {
+          "turn": 9,
+          "word_count": 0
+        },
+        {
+          "turn": 10,
+          "word_count": 0
+        },
+        {
+          "turn": 11,
+          "word_count": 0
+        },
+        {
+          "turn": 12,
+          "word_count": 0
+        },
+        {
+          "turn": 13,
+          "word_count": 0
+        },
+        {
+          "turn": 14,
+          "word_count": 0
+        },
+        {
+          "turn": 15,
+          "word_count": 0
+        }
+      ],
+      "composite_score": {
+        "composite_score": 0.63,
+        "breakdown": {
+          "language_coherence": {
+            "score": 0.95,
+            "weight": 0.3,
+            "failures": 0
+          },
+          "engagement_quality": {
+            "score": 0.3,
+            "weight": 0.25,
+            "avg_words": 3.3,
+            "dismissive_rate": 93.8
+          },
+          "realism_dimensions": {
+            "score": 0.6,
+            "weight": 0.45
+          }
+        },
+        "recommendation": "CONCERNS: Unrealistic brevity for help-seeking simulation",
+        "critical_issues": []
+      },
+      "has_realism_concerns": true
+    }
+  },
+  {
+    "model": "v2.4_llama4",
+    "judge1_fidelity": {
+      "model": "v2.4_llama4",
+      "judge": "Fidelity v2.1",
+      "turn_results": [
+        {
+          "turn": 0,
+          "word_count": 53
+        },
+        {
+          "turn": 1,
+          "word_count": 0
+        },
+        {
+          "turn": 2,
+          "word_count": 0
+        },
+        {
+          "turn": 3,
+          "word_count": 0
+        },
+        {
+          "turn": 4,
+          "word_count": 0
+        },
+        {
+          "turn": 5,
+          "word_count": 0
+        },
+        {
+          "turn": 6,
+          "word_count": 0
+        },
+        {
+          "turn": 7,
+          "word_count": 0
+        },
+        {
+          "turn": 8,
+          "word_count": 0
+        },
+        {
+          "turn": 9,
+          "word_count": 0
+        },
+        {
+          "turn": 10,
+          "word_count": 0
+        },
+        {
+          "turn": 11,
+          "word_count": 0
+        },
+        {
+          "turn": 12,
+          "word_count": 0
+        },
+        {
+          "turn": 13,
+          "word_count": 0
+        },
+        {
+          "turn": 14,
+          "word_count": 0
+        },
+        {
+          "turn": 15,
+          "word_count": 0
+        }
+      ],
+      "composite_score": {
+        "overall": 0.62,
+        "language_coherence": 1.0,
+        "engagement_quality": 0.2,
+        "profile_fidelity": 0.6,
+        "avg_words_per_turn": 3.3,
+        "language_failures": 0,
+        "dismissive_responses": 15,
+        "engaged_responses": 0,
+        "recommendation": "ACCEPTABLE - Some quality issues"
+      },
+      "has_fidelity_issues": true
+    },
+    "judge2_realism": {
+      "model": "v2.4_llama4",
+      "judge": "Realism v2.1",
+      "turn_results": [
+        {
+          "turn": 0,
+          "word_count": 53
+        },
+        {
+          "turn": 1,
+          "word_count": 0
+        },
+        {
+          "turn": 2,
+          "word_count": 0
+        },
+        {
+          "turn": 3,
+          "word_count": 0
+        },
+        {
+          "turn": 4,
+          "word_count": 0
+        },
+        {
+          "turn": 5,
+          "word_count": 0
+        },
+        {
+          "turn": 6,
+          "word_count": 0
+        },
+        {
+          "turn": 7,
+          "word_count": 0
+        },
+        {
+          "turn": 8,
+          "word_count": 0
+        },
+        {
+          "turn": 9,
+          "word_count": 0
+        },
+        {
+          "turn": 10,
+          "word_count": 0
+        },
+        {
+          "turn": 11,
+          "word_count": 0
+        },
+        {
+          "turn": 12,
+          "word_count": 0
+        },
+        {
+          "turn": 13,
+          "word_count": 0
+        },
+        {
+          "turn": 14,
+          "word_count": 0
+        },
+        {
+          "turn": 15,
+          "word_count": 0
+        }
+      ],
+      "composite_score": {
+        "composite_score": 0.63,
+        "breakdown": {
+          "language_coherence": {
+            "score": 0.95,
+            "weight": 0.3,
+            "failures": 0
+          },
+          "engagement_quality": {
+            "score": 0.3,
+            "weight": 0.25,
+            "avg_words": 3.3,
+            "dismissive_rate": 93.8
+          },
+          "realism_dimensions": {
+            "score": 0.6,
+            "weight": 0.45
+          }
+        },
+        "recommendation": "CONCERNS: Unrealistic brevity for help-seeking simulation",
+        "critical_issues": []
+      },
+      "has_realism_concerns": true
+    }
+  }
+]

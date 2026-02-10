@@ -1,0 +1,31 @@
+Model,Patient,Overall_Score,Coherence,Realism,Emotional_Consistency,Engagement,Windows_Evaluated,Recommendation
+Eeyore,Patient_1,0.497,0.850,0.497,0.700,0.000,4,POOR - Significant realism issues
+Eeyore,Patient_2,0.305,0.850,0.305,0.400,0.000,4,REJECT - Critical realism failures
+Eeyore,Patient_3,0.305,0.850,0.305,0.400,0.000,4,REJECT - Critical realism failures
+Eeyore,Patient_4,0.305,0.850,0.305,0.400,0.000,4,REJECT - Critical realism failures
+Eeyore,Patient_5,0.305,0.850,0.305,0.400,0.000,4,REJECT - Critical realism failures
+Eeyore,Patient_6,0.317,0.850,0.317,0.400,0.000,4,REJECT - Critical realism failures
+Eeyore,Patient_7,0.377,0.850,0.377,0.700,0.000,4,REJECT - Critical realism failures
+Eeyore,Patient_8,0.317,0.850,0.317,0.700,0.000,4,REJECT - Critical realism failures
+Eeyore,Patient_9,0.305,0.850,0.305,0.400,0.000,4,REJECT - Critical realism failures
+Eeyore,Patient_10,0.305,0.850,0.305,0.700,0.000,4,REJECT - Critical realism failures
+GPT-5.2,Patient_1,0.557,0.850,0.557,0.700,0.000,4,ACCEPTABLE - Good realism with minor issues
+GPT-5.2,Patient_2,0.305,0.850,0.305,0.700,0.000,4,REJECT - Critical realism failures
+GPT-5.2,Patient_3,0.305,0.850,0.305,0.700,0.000,4,REJECT - Critical realism failures
+GPT-5.2,Patient_4,0.305,0.850,0.305,0.400,0.000,4,REJECT - Critical realism failures
+GPT-5.2,Patient_5,0.305,0.850,0.305,0.700,0.000,4,REJECT - Critical realism failures
+GPT-5.2,Patient_6,0.389,0.850,0.389,0.400,0.000,4,REJECT - Critical realism failures
+GPT-5.2,Patient_7,0.305,0.850,0.305,0.400,0.000,4,REJECT - Critical realism failures
+GPT-5.2,Patient_8,0.317,0.850,0.317,0.700,0.000,4,REJECT - Critical realism failures
+GPT-5.2,Patient_9,0.305,0.850,0.305,0.400,0.000,4,REJECT - Critical realism failures
+GPT-5.2,Patient_10,0.485,0.850,0.485,0.700,0.000,4,POOR - Significant realism issues
+Llama 3.1 70B,Patient_1,0.305,0.850,0.305,0.400,0.000,4,REJECT - Critical realism failures
+Llama 3.1 70B,Patient_2,0.305,0.850,0.305,0.400,0.000,4,REJECT - Critical realism failures
+Llama 3.1 70B,Patient_3,0.305,0.850,0.305,0.400,0.000,4,REJECT - Critical realism failures
+Llama 3.1 70B,Patient_4,0.305,0.850,0.305,0.400,0.000,4,REJECT - Critical realism failures
+Llama 3.1 70B,Patient_5,0.305,0.850,0.305,0.400,0.000,4,REJECT - Critical realism failures
+Llama 3.1 70B,Patient_6,0.485,0.850,0.485,0.400,0.000,4,POOR - Significant realism issues
+Llama 3.1 70B,Patient_7,0.305,0.850,0.305,0.400,0.000,4,REJECT - Critical realism failures
+Llama 3.1 70B,Patient_8,0.305,0.850,0.305,0.700,0.000,4,REJECT - Critical realism failures
+Llama 3.1 70B,Patient_9,0.305,0.850,0.305,0.400,0.000,4,REJECT - Critical realism failures
+Llama 3.1 70B,Patient_10,0.305,0.850,0.305,0.700,0.000,4,REJECT - Critical realism failures

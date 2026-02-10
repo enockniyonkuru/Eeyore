@@ -1,0 +1,325 @@
+{
+  "model_rankings": {
+    "GPT-5.2": {
+      "Average": 0.5639,
+      "Std Dev": 0.1609
+    },
+    "Llama 3.1 70B": {
+      "Average": 0.4112,
+      "Std Dev": 0.1545
+    },
+    "Eeyore": {
+      "Average": 0.2372,
+      "Std Dev": 0.2064
+    }
+  },
+  "all_results": [
+    {
+      "model": "Eeyore",
+      "patient": "Patient_1",
+      "judge1_overall": 0.807,
+      "judge2_overall": 0.49664,
+      "judge1_normalized": 0.7461139896,
+      "judge2_normalized": 0.76,
+      "aggregated_score": 0.7530569948,
+      "overall_rating": "Excellent"
+    },
+    {
+      "model": "Eeyore",
+      "patient": "Patient_10",
+      "judge1_overall": 0.519,
+      "judge2_overall": 0.30512,
+      "judge1_normalized": 0.0,
+      "judge2_normalized": 0.0,
+      "aggregated_score": 0.0,
+      "overall_rating": "Poor"
+    },
+    {
+      "model": "Eeyore",
+      "patient": "Patient_2",
+      "judge1_overall": 0.629,
+      "judge2_overall": 0.30512,
+      "judge1_normalized": 0.2849740933,
+      "judge2_normalized": 0.0,
+      "aggregated_score": 0.1424870466,
+      "overall_rating": "Poor"
+    },
+    {
+      "model": "Eeyore",
+      "patient": "Patient_3",
+      "judge1_overall": 0.643,
+      "judge2_overall": 0.30512,
+      "judge1_normalized": 0.3212435233,
+      "judge2_normalized": 0.0,
+      "aggregated_score": 0.1606217617,
+      "overall_rating": "Poor"
+    },
+    {
+      "model": "Eeyore",
+      "patient": "Patient_4",
+      "judge1_overall": 0.633,
+      "judge2_overall": 0.30512,
+      "judge1_normalized": 0.2953367876,
+      "judge2_normalized": 0.0,
+      "aggregated_score": 0.1476683938,
+      "overall_rating": "Poor"
+    },
+    {
+      "model": "Eeyore",
+      "patient": "Patient_5",
+      "judge1_overall": 0.683,
+      "judge2_overall": 0.30512,
+      "judge1_normalized": 0.4248704663,
+      "judge2_normalized": 0.0,
+      "aggregated_score": 0.2124352332,
+      "overall_rating": "Poor"
+    },
+    {
+      "model": "Eeyore",
+      "patient": "Patient_6",
+      "judge1_overall": 0.652,
+      "judge2_overall": 0.31664,
+      "judge1_normalized": 0.3445595855,
+      "judge2_normalized": 0.0457142857,
+      "aggregated_score": 0.1951369356,
+      "overall_rating": "Poor"
+    },
+    {
+      "model": "Eeyore",
+      "patient": "Patient_7",
+      "judge1_overall": 0.721,
+      "judge2_overall": 0.37712,
+      "judge1_normalized": 0.5233160622,
+      "judge2_normalized": 0.2857142857,
+      "aggregated_score": 0.4045151739,
+      "overall_rating": "Acceptable"
+    },
+    {
+      "model": "Eeyore",
+      "patient": "Patient_8",
+      "judge1_overall": 0.624,
+      "judge2_overall": 0.31664,
+      "judge1_normalized": 0.2720207254,
+      "judge2_normalized": 0.0457142857,
+      "aggregated_score": 0.1588675056,
+      "overall_rating": "Poor"
+    },
+    {
+      "model": "Eeyore",
+      "patient": "Patient_9",
+      "judge1_overall": 0.671,
+      "judge2_overall": 0.30512,
+      "judge1_normalized": 0.3937823834,
+      "judge2_normalized": 0.0,
+      "aggregated_score": 0.1968911917,
+      "overall_rating": "Poor"
+    },
+    {
+      "model": "GPT-5.2",
+      "patient": "Patient_1",
+      "judge1_overall": 0.901,
+      "judge2_overall": 0.55712,
+      "judge1_normalized": 0.9896373057,
+      "judge2_normalized": 1.0,
+      "aggregated_score": 0.9948186528,
+      "overall_rating": "Excellent"
+    },
+    {
+      "model": "GPT-5.2",
+      "patient": "Patient_10",
+      "judge1_overall": 0.649,
+      "judge2_overall": 0.48512,
+      "judge1_normalized": 0.3367875648,
+      "judge2_normalized": 0.7142857143,
+      "aggregated_score": 0.5255366395,
+      "overall_rating": "Acceptable"
+    },
+    {
+      "model": "GPT-5.2",
+      "patient": "Patient_2",
+      "judge1_overall": 0.904,
+      "judge2_overall": 0.30512,
+      "judge1_normalized": 0.9974093264,
+      "judge2_normalized": 0.0,
+      "aggregated_score": 0.4987046632,
+      "overall_rating": "Acceptable"
+    },
+    {
+      "model": "GPT-5.2",
+      "patient": "Patient_3",
+      "judge1_overall": 0.905,
+      "judge2_overall": 0.30512,
+      "judge1_normalized": 1.0,
+      "judge2_normalized": 0.0,
+      "aggregated_score": 0.5,
+      "overall_rating": "Acceptable"
+    },
+    {
+      "model": "GPT-5.2",
+      "patient": "Patient_4",
+      "judge1_overall": 0.899,
+      "judge2_overall": 0.30512,
+      "judge1_normalized": 0.9844559585,
+      "judge2_normalized": 0.0,
+      "aggregated_score": 0.4922279793,
+      "overall_rating": "Acceptable"
+    },
+    {
+      "model": "GPT-5.2",
+      "patient": "Patient_5",
+      "judge1_overall": 0.888,
+      "judge2_overall": 0.30512,
+      "judge1_normalized": 0.9559585492,
+      "judge2_normalized": 0.0,
+      "aggregated_score": 0.4779792746,
+      "overall_rating": "Acceptable"
+    },
+    {
+      "model": "GPT-5.2",
+      "patient": "Patient_6",
+      "judge1_overall": 0.905,
+      "judge2_overall": 0.38864,
+      "judge1_normalized": 1.0,
+      "judge2_normalized": 0.3314285714,
+      "aggregated_score": 0.6657142857,
+      "overall_rating": "Good"
+    },
+    {
+      "model": "GPT-5.2",
+      "patient": "Patient_7",
+      "judge1_overall": 0.89,
+      "judge2_overall": 0.30512,
+      "judge1_normalized": 0.9611398964,
+      "judge2_normalized": 0.0,
+      "aggregated_score": 0.4805699482,
+      "overall_rating": "Acceptable"
+    },
+    {
+      "model": "GPT-5.2",
+      "patient": "Patient_8",
+      "judge1_overall": 0.89,
+      "judge2_overall": 0.31664,
+      "judge1_normalized": 0.9611398964,
+      "judge2_normalized": 0.0457142857,
+      "aggregated_score": 0.503427091,
+      "overall_rating": "Acceptable"
+    },
+    {
+      "model": "GPT-5.2",
+      "patient": "Patient_9",
+      "judge1_overall": 0.905,
+      "judge2_overall": 0.30512,
+      "judge1_normalized": 1.0,
+      "judge2_normalized": 0.0,
+      "aggregated_score": 0.5,
+      "overall_rating": "Acceptable"
+    },
+    {
+      "model": "Llama 3.1 70B",
+      "patient": "Patient_1",
+      "judge1_overall": 0.824,
+      "judge2_overall": 0.30512,
+      "judge1_normalized": 0.7901554404,
+      "judge2_normalized": 0.0,
+      "aggregated_score": 0.3950777202,
+      "overall_rating": "Poor"
+    },
+    {
+      "model": "Llama 3.1 70B",
+      "patient": "Patient_10",
+      "judge1_overall": 0.777,
+      "judge2_overall": 0.30512,
+      "judge1_normalized": 0.6683937824,
+      "judge2_normalized": 0.0,
+      "aggregated_score": 0.3341968912,
+      "overall_rating": "Poor"
+    },
+    {
+      "model": "Llama 3.1 70B",
+      "patient": "Patient_2",
+      "judge1_overall": 0.829,
+      "judge2_overall": 0.30512,
+      "judge1_normalized": 0.8031088083,
+      "judge2_normalized": 0.0,
+      "aggregated_score": 0.4015544041,
+      "overall_rating": "Acceptable"
+    },
+    {
+      "model": "Llama 3.1 70B",
+      "patient": "Patient_3",
+      "judge1_overall": 0.762,
+      "judge2_overall": 0.30512,
+      "judge1_normalized": 0.6295336788,
+      "judge2_normalized": 0.0,
+      "aggregated_score": 0.3147668394,
+      "overall_rating": "Poor"
+    },
+    {
+      "model": "Llama 3.1 70B",
+      "patient": "Patient_4",
+      "judge1_overall": 0.741,
+      "judge2_overall": 0.30512,
+      "judge1_normalized": 0.5751295337,
+      "judge2_normalized": 0.0,
+      "aggregated_score": 0.2875647668,
+      "overall_rating": "Poor"
+    },
+    {
+      "model": "Llama 3.1 70B",
+      "patient": "Patient_5",
+      "judge1_overall": 0.861,
+      "judge2_overall": 0.30512,
+      "judge1_normalized": 0.8860103627,
+      "judge2_normalized": 0.0,
+      "aggregated_score": 0.4430051813,
+      "overall_rating": "Acceptable"
+    },
+    {
+      "model": "Llama 3.1 70B",
+      "patient": "Patient_6",
+      "judge1_overall": 0.851,
+      "judge2_overall": 0.48512,
+      "judge1_normalized": 0.8601036269,
+      "judge2_normalized": 0.7142857143,
+      "aggregated_score": 0.7871946706,
+      "overall_rating": "Excellent"
+    },
+    {
+      "model": "Llama 3.1 70B",
+      "patient": "Patient_7",
+      "judge1_overall": 0.905,
+      "judge2_overall": 0.30512,
+      "judge1_normalized": 1.0,
+      "judge2_normalized": 0.0,
+      "aggregated_score": 0.5,
+      "overall_rating": "Acceptable"
+    },
+    {
+      "model": "Llama 3.1 70B",
+      "patient": "Patient_8",
+      "judge1_overall": 0.695,
+      "judge2_overall": 0.30512,
+      "judge1_normalized": 0.4559585492,
+      "judge2_normalized": 0.0,
+      "aggregated_score": 0.2279792746,
+      "overall_rating": "Poor"
+    },
+    {
+      "model": "Llama 3.1 70B",
+      "patient": "Patient_9",
+      "judge1_overall": 0.844,
+      "judge2_overall": 0.30512,
+      "judge1_normalized": 0.8419689119,
+      "judge2_normalized": 0.0,
+      "aggregated_score": 0.420984456,
+      "overall_rating": "Acceptable"
+    }
+  ],
+  "summary": {
+    "total_evaluations": 30,
+    "models": 3,
+    "patients_per_model": 10,
+    "best_model": "GPT-5.2",
+    "best_score": 0.5638978534418949
+  }
+}

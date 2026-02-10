@@ -1,26 +1,150 @@
 <h1 align="center">  <img src="https://github.com/MichiganNLP/Eeyore/blob/main/icon.png" width="50" height="50"> Eeyore: Realistic Depression Simulation  <br /> with Expert-in-the-Loop Supervised and Preference Optimization </h1>
 
+## 📋 Table of Contents
 
+- [Quick Start](#quick-start)
+- [Repository Structure](#repository-structure)
+- [Model Data](#model-data)
+- [Model Training](#model-training)
+- [Model Deployment](#model-deployment)
+- [Evaluation Framework](#evaluation-framework)
+- [Automatic Evaluation](#automatic-evaluation)
+- [Citation](#citation)
 
+---
 
-# Data
-|Stage|Link|
-|-------|-------|
-|Seperated Profiles and Dialogues|[liusiyang/eeyore_profile](https://huggingface.co/datasets/liusiyang/eeyore_profile)|
-|Instruction-tuning Data for SFT|[liusiyang/eeyore_depression_sft](https://huggingface.co/datasets/liusiyang/eeyore_depression_sft)|
-|Model-generated Preference Data for DPO S1|[liusiyang/eeyore_depression_generated_preference](https://huggingface.co/datasets/liusiyang/eeyore_depression_generated_preference)|
-|Expert-annotated Preference Data for DPO S2|[liusiyang/eeyore_depression_expert_preference](https://huggingface.co/datasets/liusiyang/eeyore_depression_expert_preference)|
+## 🚀 Quick Start
 
-# Model
-|Stage|Link|
-|-------|-------|
-|SFT|[liusiyang/eeyore_sft_llama3.1_8B_epoch2](https://huggingface.co/liusiyang/eeyore_sft_llama3.1_8B_epoch2)|
-|DPO-1|[liusiyang/eeyore_sft_epoch2_dpo_round1_epoch1_llama3.1_8B](https://huggingface.co/liusiyang/eeyore_sft_epoch2_dpo_round1_epoch1_llama3.1_8B)|
-|DPO-2|[liusiyang/eeyore_sft_epoch2_dpo_round2_epoch1_llama3.1_8B](liusiyang/eeyore_sft_epoch2_dpo_round2_epoch1_llama3.1_8B)|
+See [docs/QUICK_START.md](docs/QUICK_START.md) for setup instructions and basic usage.
 
-# Model Training
+---
 
-[SFT Script with Slurm](https://github.com/MichiganNLP/Eeyore/blob/main/code/train_sft_slurm_example.sh)
+## 📁 Repository Structure
+
+```
+Eeyore/
+├── docs/                          # Documentation
+│   ├── QUICK_START.md            # Setup and basic usage
+│   ├── ARCHITECTURE.md           # Technical architecture
+│   ├── EVALUATION_FRAMEWORK.md   # Dual-judge evaluation system
+│   └── START_HERE.md             # Getting started guide
+│
+├── code/                          # Core application and deployment code
+│   ├── deploy_eeyore.py          # Eeyore model server
+│   ├── deploy_eeyore_*.py        # Lightweight deployment variants
+│   ├── automatic_eval.py         # Automated evaluation
+│   ├── train_sft_slurm_example.sh    # SFT training script
+│   ├── train_dpo_slurm_example.sh    # DPO training script
+│   ├── monitor_models.py         # Model monitoring
+│   ├── web_interface.py          # Web UI
+│   └── templates/                # Web interface templates
+│
+├── scripts/                       # Analysis and evaluation scripts
+│   ├── analysis/                 # Data analysis scripts
+│   │   ├── analysis_*.py        # Comprehensive analysis tools
+│   │   └── ANALYSIS_REPORT.md   # Analysis results
+│   │
+│   ├── conversations/            # Conversation data
+│   │   └── conversations_v1.0/  # Versioned conversation sets
+│   │
+│   ├── evaluation/               # Evaluation utilities
+│   │   ├── [evaluation scripts]
+│   │
+│   ├── judges/                   # Evaluation judges
+│   │   ├── core_judges/         # Core judge implementations
+│   │   │   ├── ai_judge_1_fidelity.py       # Character consistency judge
+│   │   │   └── ai_judge_2_realism.py        # Conversational realism judge
+│   │   └── README.md            # Judge documentation
+│   │
+│   └── v4_judges/               # Latest dual-judge evaluation (ACTIVE)
+│       ├── judge1/              # Judge 1: Profile Fidelity
+│       │   ├── code/
+│       │   ├── results/
+│       │   └── visualizations/
+│       │
+│       ├── judge2/              # Judge 2: Conversational Realism
+│       │   ├── code/
+│       │   ├── results/
+│       │   └── visualizations/
+│       │
+│       └── combined_evaluation/ # Unified dual-judge framework
+│           ├── combined_evaluation_all_results.csv
+│           ├── create_multipanel_visualization.py
+│           ├── split_multipanel_visualization.py
+│           ├── generate_judge_comparison_charts.py
+│           ├── create_executive_dashboard.py
+│           └── visualizations/
+│               ├── executive_summary_panel.png          # Full summary view
+│               ├── executive_dashboard.html             # Interactive dashboard
+│               └── executive_summary_panels/            # Individual panel exports
+│                   ├── 01_model_rankings.png
+│                   ├── 02_judge_comparison.png
+│                   ├── 03_performance_consistency.png
+│                   ├── 04_patient_performance_line.png
+│                   ├── 05_metrics_radar.png
+│                   ├── 06_metrics_breakdown.png
+│                   └── CAPTIONS.md                      # Figure descriptions
+│
+├── data/                          # Dataset and model storage
+│   ├── datasets/
+│   │   ├── sft/                 # SFT training data
+│   │   ├── dpo_round1/          # DPO round 1 preference data
+│   │   ├── dpo_round2/          # DPO round 2 preference data
+│   │   └── profile/             # Patient profile data
+│   │
+│   ├── models/
+│   │   ├── sft/                 # SFT model checkpoints
+│   │   ├── dpo_round1/          # DPO round 1 models
+│   │   └── dpo_round2/          # DPO round 2 models
+│   │
+│   └── huggingface_cache/       # HF model cache
+│
+├── dump/                          # Archive of old experiments and drafts
+│   ├── draft_scripts/
+│   ├── tmpv4_cbv9s/
+│   ├── v2_5_experiments_2_patients/
+│   ├── v4_experiments_10_patients/
+│   └── [other old evaluation runs]
+│
+├── README.md                      # This file
+├── requirements.txt              # Python dependencies
+└── .env                          # Environment configuration
+```
+
+### Key Shortcuts
+
+- **Latest Evaluation:** `scripts/v4_judges/combined_evaluation/`
+- **Executive Summary:** `scripts/v4_judges/combined_evaluation/visualizations/executive_summary_panel.png`
+- **Interactive Dashboard:** `scripts/v4_judges/combined_evaluation/visualizations/executive_dashboard.html`
+- **Core Judges API:** `scripts/judges/core_judges/`
+- **Documentation:** `docs/`
+
+---
+
+## 📊 Model Data
+
+| Stage | Link |
+|-------|------|
+| Separated Profiles and Dialogues | [liusiyang/eeyore_profile](https://huggingface.co/datasets/liusiyang/eeyore_profile) |
+| Instruction-tuning Data for SFT | [liusiyang/eeyore_depression_sft](https://huggingface.co/datasets/liusiyang/eeyore_depression_sft) |
+| Model-generated Preference Data for DPO S1 | [liusiyang/eeyore_depression_generated_preference](https://huggingface.co/datasets/liusiyang/eeyore_depression_generated_preference) |
+| Expert-annotated Preference Data for DPO S2 | [liusiyang/eeyore_depression_expert_preference](https://huggingface.co/datasets/liusiyang/eeyore_depression_expert_preference) |
+
+---
+
+## 🤖 Model Checkpoints
+
+| Stage | Link |
+|-------|------|
+| SFT | [liusiyang/eeyore_sft_llama3.1_8B_epoch2](https://huggingface.co/liusiyang/eeyore_sft_llama3.1_8B_epoch2) |
+| DPO-1 | [liusiyang/eeyore_sft_epoch2_dpo_round1_epoch1_llama3.1_8B](https://huggingface.co/liusiyang/eeyore_sft_epoch2_dpo_round1_epoch1_llama3.1_8B) |
+| DPO-2 | [liusiyang/eeyore_sft_epoch2_dpo_round2_epoch1_llama3.1_8B](https://huggingface.co/liusiyang/eeyore_sft_epoch2_dpo_round2_epoch1_llama3.1_8B) |
+
+---
+
+## 🎯 Model Training
+
+### SFT Script with Slurm
 ```
 # Load any necessary modules
 source ~/.bashrc
@@ -127,8 +251,65 @@ curl -X POST http://127.0.0.1:6416/v1/chat/completions \
   }'
 ```
 
+---
 
-# Automatic Evaluation
+## 📈 Evaluation Framework
+
+### Dual-Judge Evaluation System
+
+Eeyore uses a comprehensive dual-judge evaluation framework to assess model quality across multiple dimensions:
+
+#### Judge 1: Profile Fidelity (Character Consistency)
+Evaluates how well models maintain personality profiles and character consistency:
+- **Language Coherence:** Consistent vocabulary, speaking style, and grammar
+- **Engagement Quality:** Natural responsiveness and conversation engagement
+- **Profile Fidelity:** Adherence to established personality traits and backstory
+
+**Implementation:** `scripts/judges/core_judges/ai_judge_1_fidelity.py`
+
+#### Judge 2: Conversational Realism (Authenticity)
+Measures how authentically conversational and emotionally intelligent responses are:
+- **Language Coherence:** Natural flow and readability
+- **Conversational Realism:** Human-like dialogue without robotic patterns
+- **Emotional Consistency:** Appropriate emotional tone matching context
+
+**Implementation:** `scripts/judges/core_judges/ai_judge_2_realism.py`
+
+### Latest Evaluation Results
+
+**Test Set:** 30 conversations (10 patients × 3 models)
+**Evaluated Models:**
+- GPT-5.2 (Reference)
+- Llama 3.1 70B (Competitor)
+- Eeyore (Our Model)
+
+**Key Findings:**
+- **Winner:** GPT-5.2 with 0.564 aggregated score
+- **Profile Fidelity Leader:** GPT-5.2 (0.874/1.0)
+- **Consistency Champion:** GPT-5.2 (97.3% across patients)
+
+See `scripts/v4_judges/combined_evaluation/visualizations/executive_summary_panels/CAPTIONS.md` for detailed results and analysis.
+
+### How to Run Evaluation
+
+```bash
+# Evaluate a new model
+cd scripts/v4_judges/judge1/code
+python evaluate_v4_judge1_all_patients.py
+
+cd ../judge2/code
+python evaluate_v4_judge2_all_patients.py
+
+# Generate combined evaluation
+cd ../combined_evaluation
+python combined_evaluation.py
+python create_multipanel_visualization.py
+python create_executive_dashboard.py
+```
+
+---
+
+# 🔍 Automatic Evaluation
 
 ### Reproducing Eeyore and Evaluating
 
@@ -143,19 +324,19 @@ python ./code/automatic_eval.py --experiment-name=eeyore --experiment-model=${mo
 
 If you find our reproduction useful, please also cite our work. Thank you!
 
-```
+```bash
 export PYTHONPATH=${project_dir}
 python ./code/automatic_eval.py --experiment-name=roleplay-doh --experiment-model="gpt-4o-2024-08-06" --base-url="https://api.openai.com/v1" --api-key=${api_key} --temperature=0.7 --top-p=1.0
-
 ```
 
-```
+```bash
 export PYTHONPATH=${project_dir}
 python ./code/automatic_eval.py --experiment-name=patient-psi --experiment-model="gpt-4o-2024-08-06" --base-url="https://api.openai.com/v1" --api-key=${api_key} --temperature=0.8 --top-p=1.0
-
 ```
 
-# Citation
+---
+
+# 📚 Citation
 ```
 @inproceedings{liu-etal-2025-eeyore,
     title = "Eeyore: Realistic Depression Simulation via Expert-in-the-Loop Supervised and Preference Optimization",

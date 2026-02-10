@@ -1,0 +1,28 @@
+{
+  "timestamp": "2026-02-05T02:37:33.888493",
+  "patient": 1,
+  "models_evaluated": [
+    "eeyore",
+    "gpt52",
+    "qwen",
+    "llama31",
+    "llama33"
+  ],
+  "model_results": {
+    "eeyore": {
+      "error": "unsupported format string passed to dict.__format__"
+    },
+    "gpt52": {
+      "error": "unsupported format string passed to dict.__format__"
+    },
+    "qwen": {
+      "error": "unsupported format string passed to dict.__format__"
+    },
+    "llama31": {
+      "error": "unsupported format string passed to dict.__format__"
+    },
+    "llama33": {
+      "error": "unsupported format string passed to dict.__format__"
+    }
+  }
+}

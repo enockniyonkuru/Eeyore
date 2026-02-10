@@ -1,0 +1,31 @@
+Model,Patient,Overall_Score,Language_Coherence,Engagement_Quality,Profile_Fidelity,Windows_Evaluated,Recommendation
+Eeyore,Patient_1,0.807,1.000,0.950,0.600,4,RECOMMENDED - High quality simulation
+Eeyore,Patient_2,0.629,1.000,0.190,0.625,4,ACCEPTABLE - Some quality issues
+Eeyore,Patient_3,0.643,1.000,0.380,0.551,4,ACCEPTABLE - Some quality issues
+Eeyore,Patient_4,0.633,1.000,0.211,0.622,4,ACCEPTABLE - Some quality issues
+Eeyore,Patient_5,0.683,1.000,0.633,0.500,4,ACCEPTABLE - Some quality issues
+Eeyore,Patient_6,0.652,1.000,0.271,0.632,4,ACCEPTABLE - Some quality issues
+Eeyore,Patient_7,0.721,1.000,0.712,0.541,4,ACCEPTABLE - Some quality issues
+Eeyore,Patient_8,0.624,1.000,0.317,0.545,4,ACCEPTABLE - Some quality issues
+Eeyore,Patient_9,0.671,1.000,0.380,0.614,4,ACCEPTABLE - Some quality issues
+Eeyore,Patient_10,0.519,1.000,0.000,0.486,4,"POOR - Significant issues, use with caution"
+GPT-5.2,Patient_1,0.901,1.000,0.950,0.807,4,RECOMMENDED - High quality simulation
+GPT-5.2,Patient_2,0.904,1.000,0.950,0.814,4,RECOMMENDED - High quality simulation
+GPT-5.2,Patient_3,0.905,1.000,0.950,0.817,4,RECOMMENDED - High quality simulation
+GPT-5.2,Patient_4,0.899,1.000,0.950,0.803,4,RECOMMENDED - High quality simulation
+GPT-5.2,Patient_5,0.888,1.000,0.950,0.779,4,RECOMMENDED - High quality simulation
+GPT-5.2,Patient_6,0.905,1.000,0.950,0.817,4,RECOMMENDED - High quality simulation
+GPT-5.2,Patient_7,0.890,1.000,0.891,0.817,4,RECOMMENDED - High quality simulation
+GPT-5.2,Patient_8,0.890,1.000,0.891,0.817,4,RECOMMENDED - High quality simulation
+GPT-5.2,Patient_9,0.905,1.000,0.950,0.817,4,RECOMMENDED - High quality simulation
+GPT-5.2,Patient_10,0.649,1.000,0.570,0.458,4,ACCEPTABLE - Some quality issues
+Llama 3.1 70B,Patient_1,0.824,1.000,0.950,0.637,4,RECOMMENDED - High quality simulation
+Llama 3.1 70B,Patient_2,0.829,1.000,0.950,0.648,4,RECOMMENDED - High quality simulation
+Llama 3.1 70B,Patient_3,0.762,1.000,0.950,0.499,4,RECOMMENDED - High quality simulation
+Llama 3.1 70B,Patient_4,0.741,1.000,0.864,0.500,4,ACCEPTABLE - Some quality issues
+Llama 3.1 70B,Patient_5,0.861,1.000,0.950,0.719,4,RECOMMENDED - High quality simulation
+Llama 3.1 70B,Patient_6,0.851,1.000,0.950,0.697,4,RECOMMENDED - High quality simulation
+Llama 3.1 70B,Patient_7,0.905,1.000,0.950,0.817,4,RECOMMENDED - High quality simulation
+Llama 3.1 70B,Patient_8,0.695,0.750,0.950,0.518,4,REJECT - Critical language coherence failures
+Llama 3.1 70B,Patient_9,0.844,1.000,0.950,0.681,4,RECOMMENDED - High quality simulation
+Llama 3.1 70B,Patient_10,0.777,1.000,0.950,0.533,4,RECOMMENDED - High quality simulation

@@ -1,0 +1,4 @@
+Model,Total_Turns_Evaluated,Realism_Issues_Detected,Has_Critical_Issues,Quality_Assessment
+v2.0_eeyore,16,29,True,REALISM_CONCERNS
+v2.2_qwen,16,47,True,REALISM_CONCERNS
+v2.4_llama33,16,64,True,REALISM_CONCERNS

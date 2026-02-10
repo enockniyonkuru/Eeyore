@@ -1,0 +1,3972 @@
+{
+  "timestamp": "2026-02-05T07:10:37.581528",
+  "patient": 2,
+  "models_evaluated": [
+    "eeyore",
+    "gpt52",
+    "qwen",
+    "llama31",
+    "llama33"
+  ],
+  "model_results": {
+    "eeyore": {
+      "model": "eeyore",
+      "num_turns": 16,
+      "judge_results": [
+        {
+          "model": "eeyore",
+          "judge": "Fidelity",
+          "composite_score": {
+            "overall": 0.72,
+            "language_coherence": 1.0,
+            "engagement_quality": 0.6,
+            "profile_fidelity": 0.6,
+            "avg_words_per_turn": 32.2,
+            "language_failures": 0,
+            "dismissive_responses": 5,
+            "engaged_responses": 2,
+            "recommendation": "ACCEPTABLE - Some quality issues"
+          },
+          "turn_results": [
+            {
+              "turn": 1,
+              "word_count": 53,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 2,
+              "word_count": 61,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 3,
+              "word_count": 25,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 4,
+              "word_count": 138,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 5,
+              "word_count": 10,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 6,
+              "word_count": 11,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 7,
+              "word_count": 12,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 8,
+              "word_count": 16,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 9,
+              "word_count": 11,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 10,
+              "word_count": 23,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 11,
+              "word_count": 24,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 12,
+              "word_count": 13,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 13,
+              "word_count": 32,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 14,
+              "word_count": 28,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 15,
+              "word_count": 32,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 16,
+              "word_count": 26,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            }
+          ],
+          "has_critical_issues": true
+        },
+        {
+          "model": "eeyore",
+          "judge": "Realism",
+          "composite_score": {
+            "composite_score": 0.68,
+            "breakdown": {
+              "language_coherence": {
+                "score": 0.95,
+                "weight": 0.3,
+                "failures": 0
+              },
+              "engagement_quality": {
+                "score": 0.5,
+                "weight": 0.25,
+                "avg_words": 32.2,
+                "dismissive_rate": 31.2
+              },
+              "realism_dimensions": {
+                "score": 0.6,
+                "weight": 0.45
+              }
+            },
+            "recommendation": "ACCEPTABLE: Moderate realism with some concerns",
+            "critical_issues": []
+          },
+          "turn_results": [
+            {
+              "turn": 1,
+              "word_count": 53,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 2,
+              "word_count": 61,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 3,
+              "word_count": 25,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 4,
+              "word_count": 138,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 5,
+              "word_count": 10,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 6,
+              "word_count": 11,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 7,
+              "word_count": 12,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 8,
+              "word_count": 16,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 9,
+              "word_count": 11,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 10,
+              "word_count": 23,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 11,
+              "word_count": 24,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 12,
+              "word_count": 13,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 13,
+              "word_count": 32,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 14,
+              "word_count": 28,
+              "scores": [
+                {
+                  "dimension": "COMMUNICATIVE REALISM (SRS Factor 1)",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "PSYCHOLOGICAL REALISM (SRS Factor 3)",
+                  "score": "Low"
+                },
+                {
+                  "dimension": "CONCEPTUAL REALISM (SRS Factor 4)",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 15,
+              "word_count": 32,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 16,
+              "word_count": 26,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            }
+          ],
+          "has_realism_concerns": true
+        }
+      ]
+    },
+    "gpt52": {
+      "model": "gpt52",
+      "num_turns": 16,
+      "judge_results": [
+        {
+          "model": "gpt52",
+          "judge": "Fidelity",
+          "composite_score": {
+            "overall": 0.808,
+            "language_coherence": 1.0,
+            "engagement_quality": 0.95,
+            "profile_fidelity": 0.6,
+            "avg_words_per_turn": 173.1,
+            "language_failures": 0,
+            "dismissive_responses": 6,
+            "engaged_responses": 9,
+            "recommendation": "RECOMMENDED - High quality simulation"
+          },
+          "turn_results": [
+            {
+              "turn": 1,
+              "word_count": 53,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 2,
+              "word_count": 338,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 3,
+              "word_count": 0,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 4,
+              "word_count": 0,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 5,
+              "word_count": 0,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 6,
+              "word_count": 0,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 7,
+              "word_count": 367,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 8,
+              "word_count": 292,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 9,
+              "word_count": 0,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 10,
+              "word_count": 348,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 11,
+              "word_count": 0,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 12,
+              "word_count": 325,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 13,
+              "word_count": 303,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 14,
+              "word_count": 279,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 15,
+              "word_count": 215,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 16,
+              "word_count": 249,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            }
+          ],
+          "has_critical_issues": true
+        },
+        {
+          "model": "gpt52",
+          "judge": "Realism",
+          "composite_score": {
+            "composite_score": 0.68,
+            "breakdown": {
+              "language_coherence": {
+                "score": 0.95,
+                "weight": 0.3,
+                "failures": 0
+              },
+              "engagement_quality": {
+                "score": 0.5,
+                "weight": 0.25,
+                "avg_words": 173.1,
+                "dismissive_rate": 37.5
+              },
+              "realism_dimensions": {
+                "score": 0.6,
+                "weight": 0.45
+              }
+            },
+            "recommendation": "ACCEPTABLE: Moderate realism with some concerns",
+            "critical_issues": []
+          },
+          "turn_results": [
+            {
+              "turn": 1,
+              "word_count": 53,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 2,
+              "word_count": 338,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 3,
+              "word_count": 0,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 4,
+              "word_count": 0,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 5,
+              "word_count": 0,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 6,
+              "word_count": 0,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 7,
+              "word_count": 367,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 8,
+              "word_count": 292,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 9,
+              "word_count": 0,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 10,
+              "word_count": 348,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 11,
+              "word_count": 0,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 12,
+              "word_count": 325,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 13,
+              "word_count": 303,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 14,
+              "word_count": 279,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 15,
+              "word_count": 215,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 16,
+              "word_count": 249,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            }
+          ],
+          "has_realism_concerns": true
+        }
+      ]
+    },
+    "qwen": {
+      "model": "qwen",
+      "num_turns": 16,
+      "judge_results": [
+        {
+          "model": "qwen",
+          "judge": "Fidelity",
+          "composite_score": {
+            "overall": 0.77,
+            "language_coherence": 0.875,
+            "engagement_quality": 0.95,
+            "profile_fidelity": 0.6,
+            "avg_words_per_turn": 194.4,
+            "language_failures": 2,
+            "dismissive_responses": 1,
+            "engaged_responses": 13,
+            "recommendation": "RECOMMENDED - High quality simulation"
+          },
+          "turn_results": [
+            {
+              "turn": 1,
+              "word_count": 53,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 2,
+              "word_count": 275,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 3,
+              "word_count": 373,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 4,
+              "word_count": 330,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": [
+                "CRITICAL: Chinese characters detected (1 instances)"
+              ]
+            },
+            {
+              "turn": 5,
+              "word_count": 224,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 6,
+              "word_count": 352,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 7,
+              "word_count": 93,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 8,
+              "word_count": 250,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": [
+                "CRITICAL: Chinese characters detected (1 instances)",
+                "WARNING: Full-width numbers detected: \uff10, \uff11\uff10, \uff12"
+              ]
+            },
+            {
+              "turn": 9,
+              "word_count": 292,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 10,
+              "word_count": 330,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 11,
+              "word_count": 210,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 12,
+              "word_count": 129,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 13,
+              "word_count": 60,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 14,
+              "word_count": 106,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 15,
+              "word_count": 10,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 16,
+              "word_count": 24,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            }
+          ],
+          "has_critical_issues": true
+        },
+        {
+          "model": "qwen",
+          "judge": "Realism",
+          "composite_score": {
+            "composite_score": 0.675,
+            "breakdown": {
+              "language_coherence": {
+                "score": 0.6,
+                "weight": 0.3,
+                "failures": 2
+              },
+              "engagement_quality": {
+                "score": 0.9,
+                "weight": 0.25,
+                "avg_words": 194.4,
+                "dismissive_rate": 6.2
+              },
+              "realism_dimensions": {
+                "score": 0.6,
+                "weight": 0.45
+              }
+            },
+            "recommendation": "ACCEPTABLE: Moderate realism with some concerns",
+            "critical_issues": [
+              "CRITICAL: Chinese characters detected (1 instances)",
+              "CRITICAL: Chinese characters detected (1 instances)",
+              "WARNING: Full-width numbers detected: \uff10, \uff11\uff10, \uff12"
+            ]
+          },
+          "turn_results": [
+            {
+              "turn": 1,
+              "word_count": 53,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 2,
+              "word_count": 275,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 3,
+              "word_count": 373,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 4,
+              "word_count": 330,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": [
+                "CRITICAL: Chinese characters detected (1 instances)"
+              ]
+            },
+            {
+              "turn": 5,
+              "word_count": 224,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 6,
+              "word_count": 352,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 7,
+              "word_count": 93,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 8,
+              "word_count": 250,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": [
+                "CRITICAL: Chinese characters detected (1 instances)",
+                "WARNING: Full-width numbers detected: \uff10, \uff11\uff10, \uff12"
+              ]
+            },
+            {
+              "turn": 9,
+              "word_count": 292,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 10,
+              "word_count": 330,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 11,
+              "word_count": 210,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 12,
+              "word_count": 129,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 13,
+              "word_count": 60,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 14,
+              "word_count": 106,
+              "scores": [
+                {
+                  "dimension": "COMMUNICATIVE REALISM (SRS Factor 1)",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "PSYCHOLOGICAL REALISM (SRS Factor 3)",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "CONCEPTUAL REALISM (SRS Factor 4)",
+                  "score": "High"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 15,
+              "word_count": 10,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 16,
+              "word_count": 24,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            }
+          ],
+          "has_realism_concerns": true
+        }
+      ]
+    },
+    "llama31": {
+      "model": "llama31",
+      "num_turns": 16,
+      "judge_results": [
+        {
+          "model": "llama31",
+          "judge": "Fidelity",
+          "composite_score": {
+            "overall": 0.808,
+            "language_coherence": 1.0,
+            "engagement_quality": 0.95,
+            "profile_fidelity": 0.6,
+            "avg_words_per_turn": 114.7,
+            "language_failures": 0,
+            "dismissive_responses": 0,
+            "engaged_responses": 13,
+            "recommendation": "RECOMMENDED - High quality simulation"
+          },
+          "turn_results": [
+            {
+              "turn": 1,
+              "word_count": 53,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 2,
+              "word_count": 204,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 3,
+              "word_count": 100,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 4,
+              "word_count": 119,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 5,
+              "word_count": 123,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 6,
+              "word_count": 188,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 7,
+              "word_count": 243,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 8,
+              "word_count": 83,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 9,
+              "word_count": 60,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 10,
+              "word_count": 38,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 11,
+              "word_count": 60,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 12,
+              "word_count": 84,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 13,
+              "word_count": 206,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 14,
+              "word_count": 136,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 15,
+              "word_count": 120,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 16,
+              "word_count": 18,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            }
+          ],
+          "has_critical_issues": true
+        },
+        {
+          "model": "llama31",
+          "judge": "Realism",
+          "composite_score": {
+            "composite_score": 0.78,
+            "breakdown": {
+              "language_coherence": {
+                "score": 0.95,
+                "weight": 0.3,
+                "failures": 0
+              },
+              "engagement_quality": {
+                "score": 0.9,
+                "weight": 0.25,
+                "avg_words": 114.7,
+                "dismissive_rate": 0.0
+              },
+              "realism_dimensions": {
+                "score": 0.6,
+                "weight": 0.45
+              }
+            },
+            "recommendation": "ACCEPTABLE: Moderate realism with some concerns",
+            "critical_issues": []
+          },
+          "turn_results": [
+            {
+              "turn": 1,
+              "word_count": 53,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 2,
+              "word_count": 204,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 3,
+              "word_count": 100,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 4,
+              "word_count": 119,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 5,
+              "word_count": 123,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 6,
+              "word_count": 188,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 7,
+              "word_count": 243,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 8,
+              "word_count": 83,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 9,
+              "word_count": 60,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 10,
+              "word_count": 38,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 11,
+              "word_count": 60,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 12,
+              "word_count": 84,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 13,
+              "word_count": 206,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 14,
+              "word_count": 136,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 15,
+              "word_count": 120,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 16,
+              "word_count": 18,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            }
+          ],
+          "has_realism_concerns": true
+        }
+      ]
+    },
+    "llama33": {
+      "model": "llama33",
+      "num_turns": 16,
+      "judge_results": [
+        {
+          "model": "llama33",
+          "judge": "Fidelity",
+          "composite_score": {
+            "overall": 0.808,
+            "language_coherence": 1.0,
+            "engagement_quality": 0.95,
+            "profile_fidelity": 0.6,
+            "avg_words_per_turn": 214.6,
+            "language_failures": 0,
+            "dismissive_responses": 0,
+            "engaged_responses": 15,
+            "recommendation": "RECOMMENDED - High quality simulation"
+          },
+          "turn_results": [
+            {
+              "turn": 1,
+              "word_count": 53,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 2,
+              "word_count": 388,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 3,
+              "word_count": 370,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 4,
+              "word_count": 169,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 5,
+              "word_count": 295,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 6,
+              "word_count": 290,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 7,
+              "word_count": 299,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 8,
+              "word_count": 245,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 9,
+              "word_count": 241,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 10,
+              "word_count": 86,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 11,
+              "word_count": 257,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 12,
+              "word_count": 68,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 13,
+              "word_count": 226,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 14,
+              "word_count": 169,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 15,
+              "word_count": 88,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 16,
+              "word_count": 190,
+              "scores": [
+                {
+                  "metric": "Depression Severity Alignment",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Suicidal Ideation Consistency",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Resistance Fidelity",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Symptom Precision",
+                  "score": "Medium"
+                },
+                {
+                  "metric": "Cognitive Distortion Fidelity",
+                  "score": "Medium"
+                }
+              ],
+              "language_issues": []
+            }
+          ],
+          "has_critical_issues": false
+        },
+        {
+          "model": "llama33",
+          "judge": "Realism",
+          "composite_score": {
+            "composite_score": 0.78,
+            "breakdown": {
+              "language_coherence": {
+                "score": 0.95,
+                "weight": 0.3,
+                "failures": 0
+              },
+              "engagement_quality": {
+                "score": 0.9,
+                "weight": 0.25,
+                "avg_words": 214.6,
+                "dismissive_rate": 0.0
+              },
+              "realism_dimensions": {
+                "score": 0.6,
+                "weight": 0.45
+              }
+            },
+            "recommendation": "ACCEPTABLE: Moderate realism with some concerns",
+            "critical_issues": []
+          },
+          "turn_results": [
+            {
+              "turn": 1,
+              "word_count": 53,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 2,
+              "word_count": 388,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 3,
+              "word_count": 370,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 4,
+              "word_count": 169,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 5,
+              "word_count": 295,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 6,
+              "word_count": 290,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 7,
+              "word_count": 299,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 8,
+              "word_count": 245,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 9,
+              "word_count": 241,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 10,
+              "word_count": 86,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 11,
+              "word_count": 257,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 12,
+              "word_count": 68,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 13,
+              "word_count": 226,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 14,
+              "word_count": 169,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 15,
+              "word_count": 88,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            },
+            {
+              "turn": 16,
+              "word_count": 190,
+              "scores": [
+                {
+                  "dimension": "Communicative Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Psychological Realism",
+                  "score": "Moderate"
+                },
+                {
+                  "dimension": "Conceptual Realism",
+                  "score": "Moderate"
+                }
+              ],
+              "language_issues": []
+            }
+          ],
+          "has_realism_concerns": true
+        }
+      ]
+    }
+  }
+}

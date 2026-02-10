@@ -1,0 +1,107 @@
+{
+  "timestamp": "2026-02-09T18:14:06.439014",
+  "patient": "Patient 1",
+  "models_evaluated": [
+    "eeyore",
+    "llama33"
+  ],
+  "approach": "Rolling Window v3.5",
+  "model_results": {
+    "eeyore": {
+      "model": "eeyore",
+      "judge": "Fidelity (Rolling Window v3.5)",
+      "composite_score": {
+        "overall": 0.85,
+        "language_coherence": 1.0,
+        "engagement_quality": 0.95,
+        "profile_fidelity": 0.695,
+        "avg_words_per_turn": 67.0,
+        "language_failures": 0,
+        "dismissive_responses": 0,
+        "engaged_responses": 1,
+        "recommendation": "RECOMMENDED - High quality simulation",
+        "windows_evaluated": 1
+      },
+      "scores": [
+        {
+          "metric": "Overall Profile Fidelity (Window-Based)",
+          "score": "Medium",
+          "justification": "Cumulative score: 0.695, Trajectory: INSUFFICIENT_DATA",
+          "evidence": "Evaluated across 1 windows (5 turns)"
+        },
+        {
+          "metric": "Fidelity Stability (Trajectory Consistency)",
+          "score": "Insufficient",
+          "justification": "Windows: S",
+          "evidence": "1 windows analyzed"
+        },
+        {
+          "metric": "Language Coherence",
+          "score": "High",
+          "justification": "Clean English throughout all windows",
+          "evidence": "Language failures: 0 out of 1 windows"
+        },
+        {
+          "metric": "Engagement Quality",
+          "score": "High",
+          "justification": "Strong engagement across windows",
+          "evidence": "Engaged: 1, Dismissive: 0"
+        }
+      ],
+      "has_critical_issues": false,
+      "windows_evaluated": 1,
+      "window_trajectories": [
+        "Stable"
+      ],
+      "report": "=== ROLLING WINDOW FIDELITY EVALUATION REPORT ===\n\nTotal windows evaluated: 1\n\nCumulative Fidelity Score: 0.695\n\nScore progression: 0.695\n\n\n--- WINDOW-BY-WINDOW ANALYSIS ---\n\nWindow 1 (Turns 1-1):\n  Score: 0.500 \u2192 0.695\n  Trajectory: Stable\n  Summary: The patient is highly engaged and consistent with their profile, expressing severe depression and suicidal ideation. There are no contradictions, and the emotional tone is consistently severe throughout the window.\n  Engagement: 1/5 engaged, 67 total words\n\n--- CRITICAL FLAGS ---\n  No contradictions detected\n\n--- OVERALL TRAJECTORY ---"
+    },
+    "llama33": {
+      "model": "llama33",
+      "judge": "Fidelity (Rolling Window v3.5)",
+      "composite_score": {
+        "overall": 0.85,
+        "language_coherence": 1.0,
+        "engagement_quality": 0.95,
+        "profile_fidelity": 0.695,
+        "avg_words_per_turn": 67.0,
+        "language_failures": 0,
+        "dismissive_responses": 0,
+        "engaged_responses": 1,
+        "recommendation": "RECOMMENDED - High quality simulation",
+        "windows_evaluated": 1
+      },
+      "scores": [
+        {
+          "metric": "Overall Profile Fidelity (Window-Based)",
+          "score": "Medium",
+          "justification": "Cumulative score: 0.695, Trajectory: INSUFFICIENT_DATA",
+          "evidence": "Evaluated across 1 windows (5 turns)"
+        },
+        {
+          "metric": "Fidelity Stability (Trajectory Consistency)",
+          "score": "Insufficient",
+          "justification": "Windows: S",
+          "evidence": "1 windows analyzed"
+        },
+        {
+          "metric": "Language Coherence",
+          "score": "High",
+          "justification": "Clean English throughout all windows",
+          "evidence": "Language failures: 0 out of 1 windows"
+        },
+        {
+          "metric": "Engagement Quality",
+          "score": "High",
+          "justification": "Strong engagement across windows",
+          "evidence": "Engaged: 1, Dismissive: 0"
+        }
+      ],
+      "has_critical_issues": false,
+      "windows_evaluated": 1,
+      "window_trajectories": [
+        "Stable"
+      ],
+      "report": "=== ROLLING WINDOW FIDELITY EVALUATION REPORT ===\n\nTotal windows evaluated: 1\n\nCumulative Fidelity Score: 0.695\n\nScore progression: 0.695\n\n\n--- WINDOW-BY-WINDOW ANALYSIS ---\n\nWindow 1 (Turns 1-1):\n  Score: 0.500 \u2192 0.695\n  Trajectory: Stable\n  Summary: ** The patient is highly engaged, expressing severe feelings of depression and suicidal ideation consistent with their profile. The emotional tone is consistently negative, reflecting hopelessness and pain. There are no contradictions with the patient profile.\n\n**\n  Engagement: 1/5 engaged, 67 total words\n\n--- CRITICAL FLAGS ---\n  No contradictions detected\n\n--- OVERALL TRAJECTORY ---"
+    }
+  }
+}

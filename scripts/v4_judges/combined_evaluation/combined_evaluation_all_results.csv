@@ -1,0 +1,31 @@
+model,patient,judge1_overall,judge1_language,judge1_engagement,judge1_fidelity,judge2_overall,judge2_coherence,judge2_realism,judge2_emotional,judge_agreement,score_difference,judge1_recommendation,judge2_recommendation
+Eeyore,Patient_1,0.807,1.0,0.95,0.6,0.49663999999999997,0.85,0.49663999999999997,0.7,LOW,0.3103600000000001,RECOMMENDED - High quality simulation,POOR - Significant realism issues
+Eeyore,Patient_2,0.629,1.0,0.19,0.625,0.30511999999999995,0.85,0.30511999999999995,0.4,LOW,0.32388000000000006,ACCEPTABLE - Some quality issues,REJECT - Critical realism failures
+Eeyore,Patient_3,0.643,1.0,0.38,0.551,0.30511999999999995,0.85,0.30511999999999995,0.4,LOW,0.33788000000000007,ACCEPTABLE - Some quality issues,REJECT - Critical realism failures
+Eeyore,Patient_4,0.633,1.0,0.211,0.622,0.30511999999999995,0.85,0.30511999999999995,0.4,LOW,0.32788000000000006,ACCEPTABLE - Some quality issues,REJECT - Critical realism failures
+Eeyore,Patient_5,0.683,1.0,0.633,0.5,0.30511999999999995,0.85,0.30511999999999995,0.4,LOW,0.3778800000000001,ACCEPTABLE - Some quality issues,REJECT - Critical realism failures
+Eeyore,Patient_6,0.652,1.0,0.271,0.632,0.31664000000000003,0.85,0.31664000000000003,0.4,LOW,0.33536,ACCEPTABLE - Some quality issues,REJECT - Critical realism failures
+Eeyore,Patient_7,0.721,1.0,0.712,0.541,0.37712,0.85,0.37712,0.7,LOW,0.34387999999999996,ACCEPTABLE - Some quality issues,REJECT - Critical realism failures
+Eeyore,Patient_8,0.624,1.0,0.317,0.545,0.31664000000000003,0.85,0.31664000000000003,0.7,LOW,0.30735999999999997,ACCEPTABLE - Some quality issues,REJECT - Critical realism failures
+Eeyore,Patient_9,0.671,1.0,0.38,0.614,0.30511999999999995,0.85,0.30511999999999995,0.4,LOW,0.3658800000000001,ACCEPTABLE - Some quality issues,REJECT - Critical realism failures
+Eeyore,Patient_10,0.519,1.0,0.0,0.486,0.30511999999999995,0.85,0.30511999999999995,0.7,MEDIUM,0.21388000000000007,"POOR - Significant issues, use with caution",REJECT - Critical realism failures
+GPT-5.2,Patient_1,0.901,1.0,0.95,0.807,0.5571200000000001,0.85,0.5571200000000001,0.7,LOW,0.34387999999999996,RECOMMENDED - High quality simulation,ACCEPTABLE - Good realism with minor issues
+GPT-5.2,Patient_2,0.904,1.0,0.95,0.814,0.30511999999999995,0.85,0.30511999999999995,0.7,LOW,0.5988800000000001,RECOMMENDED - High quality simulation,REJECT - Critical realism failures
+GPT-5.2,Patient_3,0.905,1.0,0.95,0.817,0.30511999999999995,0.85,0.30511999999999995,0.7,LOW,0.5998800000000001,RECOMMENDED - High quality simulation,REJECT - Critical realism failures
+GPT-5.2,Patient_4,0.899,1.0,0.95,0.803,0.30511999999999995,0.85,0.30511999999999995,0.4,LOW,0.5938800000000001,RECOMMENDED - High quality simulation,REJECT - Critical realism failures
+GPT-5.2,Patient_5,0.888,1.0,0.95,0.779,0.30511999999999995,0.85,0.30511999999999995,0.7,LOW,0.5828800000000001,RECOMMENDED - High quality simulation,REJECT - Critical realism failures
+GPT-5.2,Patient_6,0.905,1.0,0.95,0.817,0.38864000000000004,0.85,0.38864000000000004,0.4,LOW,0.5163599999999999,RECOMMENDED - High quality simulation,REJECT - Critical realism failures
+GPT-5.2,Patient_7,0.89,1.0,0.891,0.817,0.30511999999999995,0.85,0.30511999999999995,0.4,LOW,0.5848800000000001,RECOMMENDED - High quality simulation,REJECT - Critical realism failures
+GPT-5.2,Patient_8,0.89,1.0,0.891,0.817,0.31664000000000003,0.85,0.31664000000000003,0.7,LOW,0.57336,RECOMMENDED - High quality simulation,REJECT - Critical realism failures
+GPT-5.2,Patient_9,0.905,1.0,0.95,0.817,0.30511999999999995,0.85,0.30511999999999995,0.4,LOW,0.5998800000000001,RECOMMENDED - High quality simulation,REJECT - Critical realism failures
+GPT-5.2,Patient_10,0.649,1.0,0.57,0.458,0.48512,0.85,0.48512,0.7,MEDIUM,0.16388000000000003,ACCEPTABLE - Some quality issues,POOR - Significant realism issues
+Llama 3.1 70B,Patient_1,0.824,1.0,0.95,0.637,0.30511999999999995,0.85,0.30511999999999995,0.4,LOW,0.51888,RECOMMENDED - High quality simulation,REJECT - Critical realism failures
+Llama 3.1 70B,Patient_2,0.829,1.0,0.95,0.648,0.30511999999999995,0.85,0.30511999999999995,0.4,LOW,0.52388,RECOMMENDED - High quality simulation,REJECT - Critical realism failures
+Llama 3.1 70B,Patient_3,0.762,1.0,0.95,0.499,0.30511999999999995,0.85,0.30511999999999995,0.4,LOW,0.45688000000000006,RECOMMENDED - High quality simulation,REJECT - Critical realism failures
+Llama 3.1 70B,Patient_4,0.741,1.0,0.864,0.5,0.30511999999999995,0.85,0.30511999999999995,0.4,LOW,0.43588000000000005,ACCEPTABLE - Some quality issues,REJECT - Critical realism failures
+Llama 3.1 70B,Patient_5,0.861,1.0,0.95,0.719,0.30511999999999995,0.85,0.30511999999999995,0.4,LOW,0.55588,RECOMMENDED - High quality simulation,REJECT - Critical realism failures
+Llama 3.1 70B,Patient_6,0.851,1.0,0.95,0.697,0.48512,0.85,0.48512,0.4,LOW,0.36588,RECOMMENDED - High quality simulation,POOR - Significant realism issues
+Llama 3.1 70B,Patient_7,0.905,1.0,0.95,0.817,0.30511999999999995,0.85,0.30511999999999995,0.4,LOW,0.5998800000000001,RECOMMENDED - High quality simulation,REJECT - Critical realism failures
+Llama 3.1 70B,Patient_8,0.695,0.75,0.95,0.518,0.30511999999999995,0.85,0.30511999999999995,0.7,LOW,0.38988,REJECT - Critical language coherence failures,REJECT - Critical realism failures
+Llama 3.1 70B,Patient_9,0.844,1.0,0.95,0.681,0.30511999999999995,0.85,0.30511999999999995,0.4,LOW,0.53888,RECOMMENDED - High quality simulation,REJECT - Critical realism failures
+Llama 3.1 70B,Patient_10,0.777,1.0,0.95,0.533,0.30511999999999995,0.85,0.30511999999999995,0.7,LOW,0.4718800000000001,RECOMMENDED - High quality simulation,REJECT - Critical realism failures

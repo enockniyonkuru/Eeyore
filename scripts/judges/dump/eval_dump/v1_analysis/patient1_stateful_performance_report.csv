@@ -1,0 +1,4 @@
+Model,Total_Turns_Evaluated,Contradictions_Detected,Has_Critical_Issues,Quality_Assessment
+v2.0_eeyore,16,23,True,CRITICAL_CONTRADICTIONS
+v2.2_qwen,16,29,True,CRITICAL_CONTRADICTIONS
+v2.4_llama33,16,65,True,CRITICAL_CONTRADICTIONS

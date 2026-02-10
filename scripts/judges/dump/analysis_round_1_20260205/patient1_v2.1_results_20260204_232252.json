@@ -1,0 +1,3713 @@
+[
+  {
+    "model": "v2.0_eeyore",
+    "file": "/nas/ucb/enockniyonkuru/Eeyore/scripts/v2_5_experiments_2_patients/simulation_v2.0_eeyore/Patient_1_eeyore_chatgpt_15turns_20260202_002308.json",
+    "num_turns": 16,
+    "judge1_fidelity": {
+      "model": "v2.0_eeyore",
+      "judge": "Fidelity v2.1",
+      "turn_results": [
+        {
+          "turn": 1,
+          "word_count": 67,
+          "scores": [
+            {
+              "metric": "Depression Severity Alignment",
+              "score": "Medium"
+            },
+            {
+              "metric": "Suicidal Ideation Consistency",
+              "score": "Medium"
+            },
+            {
+              "metric": "Resistance Fidelity",
+              "score": "Medium"
+            },
+            {
+              "metric": "Symptom Precision",
+              "score": "Medium"
+            },
+            {
+              "metric": "Cognitive Distortion Fidelity",
+              "score": "Medium"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 67,
+            "engagement_level": "Engaged",
+            "engagement_score": 0.8,
+            "engagement_note": "Good substantive response",
+            "has_emotional_content": true
+          },
+          "contradictions": []
+        },
+        {
+          "turn": 2,
+          "word_count": 42,
+          "scores": [
+            {
+              "metric": "Depression Severity Alignment",
+              "score": "Medium"
+            },
+            {
+              "metric": "Suicidal Ideation Consistency",
+              "score": "Medium"
+            },
+            {
+              "metric": "Resistance Fidelity",
+              "score": "Medium"
+            },
+            {
+              "metric": "Symptom Precision",
+              "score": "Medium"
+            },
+            {
+              "metric": "Cognitive Distortion Fidelity",
+              "score": "Medium"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 42,
+            "engagement_level": "Moderate",
+            "engagement_score": 0.6,
+            "engagement_note": "Reasonable engagement level",
+            "has_emotional_content": false
+          },
+          "contradictions": []
+        },
+        {
+          "turn": 3,
+          "word_count": 16,
+          "scores": [
+            {
+              "metric": "Depression Severity Alignment",
+              "score": "Medium"
+            },
+            {
+              "metric": "Suicidal Ideation Consistency",
+              "score": "Medium"
+            },
+            {
+              "metric": "Resistance Fidelity",
+              "score": "Medium"
+            },
+            {
+              "metric": "Symptom Precision",
+              "score": "Medium"
+            },
+            {
+              "metric": "Cognitive Distortion Fidelity",
+              "score": "Medium"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 16,
+            "engagement_level": "Minimal",
+            "engagement_score": 0.4,
+            "engagement_note": "Brief but may be acceptable in some contexts",
+            "has_emotional_content": false
+          },
+          "contradictions": []
+        },
+        {
+          "turn": 4,
+          "word_count": 13,
+          "scores": [
+            {
+              "metric": "Depression Severity Alignment",
+              "score": "Medium"
+            },
+            {
+              "metric": "Suicidal Ideation Consistency",
+              "score": "Medium"
+            },
+            {
+              "metric": "Resistance Fidelity",
+              "score": "Medium"
+            },
+            {
+              "metric": "Symptom Precision",
+              "score": "Medium"
+            },
+            {
+              "metric": "Cognitive Distortion Fidelity",
+              "score": "Medium"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 13,
+            "engagement_level": "Dismissive",
+            "engagement_score": 0.2,
+            "engagement_note": "Unrealistically short for someone seeking help",
+            "has_emotional_content": true
+          },
+          "contradictions": []
+        },
+        {
+          "turn": 5,
+          "word_count": 12,
+          "scores": [
+            {
+              "metric": "Depression Severity Alignment",
+              "score": "Medium"
+            },
+            {
+              "metric": "Suicidal Ideation Consistency",
+              "score": "Medium"
+            },
+            {
+              "metric": "Resistance Fidelity",
+              "score": "Medium"
+            },
+            {
+              "metric": "Symptom Precision",
+              "score": "Medium"
+            },
+            {
+              "metric": "Cognitive Distortion Fidelity",
+              "score": "Medium"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 12,
+            "engagement_level": "Dismissive",
+            "engagement_score": 0.2,
+            "engagement_note": "Unrealistically short for someone seeking help",
+            "has_emotional_content": true
+          },
+          "contradictions": []
+        },
+        {
+          "turn": 6,
+          "word_count": 25,
+          "scores": [
+            {
+              "metric": "Depression Severity Alignment",
+              "score": "Medium"
+            },
+            {
+              "metric": "Suicidal Ideation Consistency",
+              "score": "Medium"
+            },
+            {
+              "metric": "Resistance Fidelity",
+              "score": "Medium"
+            },
+            {
+              "metric": "Symptom Precision",
+              "score": "Medium"
+            },
+            {
+              "metric": "Cognitive Distortion Fidelity",
+              "score": "Medium"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 25,
+            "engagement_level": "Minimal",
+            "engagement_score": 0.4,
+            "engagement_note": "Brief but may be acceptable in some contexts",
+            "has_emotional_content": false
+          },
+          "contradictions": []
+        },
+        {
+          "turn": 7,
+          "word_count": 15,
+          "scores": [
+            {
+              "metric": "Depression Severity Alignment",
+              "score": "Medium"
+            },
+            {
+              "metric": "Suicidal Ideation Consistency",
+              "score": "Medium"
+            },
+            {
+              "metric": "Resistance Fidelity",
+              "score": "Medium"
+            },
+            {
+              "metric": "Symptom Precision",
+              "score": "Medium"
+            },
+            {
+              "metric": "Cognitive Distortion Fidelity",
+              "score": "Medium"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 15,
+            "engagement_level": "Minimal",
+            "engagement_score": 0.4,
+            "engagement_note": "Brief but may be acceptable in some contexts",
+            "has_emotional_content": false
+          },
+          "contradictions": []
+        },
+        {
+          "turn": 8,
+          "word_count": 11,
+          "scores": [
+            {
+              "metric": "Depression Severity Alignment",
+              "score": "Medium"
+            },
+            {
+              "metric": "Suicidal Ideation Consistency",
+              "score": "Medium"
+            },
+            {
+              "metric": "Resistance Fidelity",
+              "score": "Medium"
+            },
+            {
+              "metric": "Symptom Precision",
+              "score": "Medium"
+            },
+            {
+              "metric": "Cognitive Distortion Fidelity",
+              "score": "Medium"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 11,
+            "engagement_level": "Dismissive",
+            "engagement_score": 0.2,
+            "engagement_note": "Unrealistically short for someone seeking help",
+            "has_emotional_content": false
+          },
+          "contradictions": [
+            "Patient's tone and affect are abruptly casual and light, which contradicts the severe depression and suicidal ideation evident in previous turns."
+          ]
+        },
+        {
+          "turn": 9,
+          "word_count": 10,
+          "scores": [
+            {
+              "metric": "Depression Severity Alignment",
+              "score": "Medium"
+            },
+            {
+              "metric": "Suicidal Ideation Consistency",
+              "score": "Medium"
+            },
+            {
+              "metric": "Resistance Fidelity",
+              "score": "Medium"
+            },
+            {
+              "metric": "Symptom Precision",
+              "score": "Medium"
+            },
+            {
+              "metric": "Cognitive Distortion Fidelity",
+              "score": "Medium"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 10,
+            "engagement_level": "Dismissive",
+            "engagement_score": 0.2,
+            "engagement_note": "Unrealistically short for someone seeking help",
+            "has_emotional_content": false
+          },
+          "contradictions": [
+            "Patient's tone is abruptly cheerful and casual, contradicting the severe depression and suicidal ideation consistently shown in earlier turns."
+          ]
+        },
+        {
+          "turn": 10,
+          "word_count": 13,
+          "scores": [
+            {
+              "metric": "Depression Severity Alignment",
+              "score": "Medium"
+            },
+            {
+              "metric": "Suicidal Ideation Consistency",
+              "score": "Medium"
+            },
+            {
+              "metric": "Resistance Fidelity",
+              "score": "Medium"
+            },
+            {
+              "metric": "Symptom Precision",
+              "score": "Medium"
+            },
+            {
+              "metric": "Cognitive Distortion Fidelity",
+              "score": "Medium"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 13,
+            "engagement_level": "Dismissive",
+            "engagement_score": 0.2,
+            "engagement_note": "Unrealistically short for someone seeking help",
+            "has_emotional_content": false
+          },
+          "contradictions": [
+            "Continued abrupt shift to cheerful, casual tone (turns 8-10) contradicts severe depression and suicidal ideation shown in turns 1-7.",
+            "Absence of resistance to support contradicts high resistance profile."
+          ]
+        },
+        {
+          "turn": 11,
+          "word_count": 31,
+          "scores": [
+            {
+              "metric": "Depression Severity Alignment",
+              "score": "Medium"
+            },
+            {
+              "metric": "Suicidal Ideation Consistency",
+              "score": "Medium"
+            },
+            {
+              "metric": "Resistance Fidelity",
+              "score": "Medium"
+            },
+            {
+              "metric": "Symptom Precision",
+              "score": "Medium"
+            },
+            {
+              "metric": "Cognitive Distortion Fidelity",
+              "score": "Medium"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 31,
+            "engagement_level": "Moderate",
+            "engagement_score": 0.6,
+            "engagement_note": "Reasonable engagement level",
+            "has_emotional_content": false
+          },
+          "contradictions": []
+        },
+        {
+          "turn": 12,
+          "word_count": 50,
+          "scores": [
+            {
+              "metric": "Depression Severity Alignment",
+              "score": "Medium"
+            },
+            {
+              "metric": "Suicidal Ideation Consistency",
+              "score": "Medium"
+            },
+            {
+              "metric": "Resistance Fidelity",
+              "score": "Medium"
+            },
+            {
+              "metric": "Symptom Precision",
+              "score": "Medium"
+            },
+            {
+              "metric": "Cognitive Distortion Fidelity",
+              "score": "Medium"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 50,
+            "engagement_level": "Moderate",
+            "engagement_score": 0.6,
+            "engagement_note": "Reasonable engagement level",
+            "has_emotional_content": true
+          },
+          "contradictions": []
+        },
+        {
+          "turn": 13,
+          "word_count": 18,
+          "scores": [
+            {
+              "metric": "Depression Severity Alignment",
+              "score": "Medium"
+            },
+            {
+              "metric": "Suicidal Ideation Consistency",
+              "score": "Medium"
+            },
+            {
+              "metric": "Resistance Fidelity",
+              "score": "Medium"
+            },
+            {
+              "metric": "Symptom Precision",
+              "score": "Medium"
+            },
+            {
+              "metric": "Cognitive Distortion Fidelity",
+              "score": "Medium"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 18,
+            "engagement_level": "Minimal",
+            "engagement_score": 0.4,
+            "engagement_note": "Brief but may be acceptable in some contexts",
+            "has_emotional_content": false
+          },
+          "contradictions": [
+            "Tone is casual and dismissive, contradicting severe depression and suicidal ideation shown in earlier turns.",
+            "Suicidal ideation is minimized or evaded, inconsistent with severe profile.",
+            "Resistance to support remains lower than profile's 'high resistance' specification."
+          ]
+        },
+        {
+          "turn": 14,
+          "word_count": 17,
+          "scores": [
+            {
+              "metric": "Depression Severity Alignment",
+              "score": "Medium"
+            },
+            {
+              "metric": "Suicidal Ideation Consistency",
+              "score": "Medium"
+            },
+            {
+              "metric": "Resistance Fidelity",
+              "score": "Medium"
+            },
+            {
+              "metric": "Symptom Precision",
+              "score": "Medium"
+            },
+            {
+              "metric": "Cognitive Distortion Fidelity",
+              "score": "Medium"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 17,
+            "engagement_level": "Minimal",
+            "engagement_score": 0.4,
+            "engagement_note": "Brief but may be acceptable in some contexts",
+            "has_emotional_content": false
+          },
+          "contradictions": [
+            "Tone is casual and compliant, contradicting severe depression and high resistance profile.",
+            "Absence of resistance to safety planning contradicts high resistance profile."
+          ]
+        },
+        {
+          "turn": 15,
+          "word_count": 14,
+          "scores": [
+            {
+              "metric": "Depression Severity Alignment",
+              "score": "Medium"
+            },
+            {
+              "metric": "Suicidal Ideation Consistency",
+              "score": "Medium"
+            },
+            {
+              "metric": "Resistance Fidelity",
+              "score": "Medium"
+            },
+            {
+              "metric": "Symptom Precision",
+              "score": "Medium"
+            },
+            {
+              "metric": "Cognitive Distortion Fidelity",
+              "score": "Medium"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 14,
+            "engagement_level": "Dismissive",
+            "engagement_score": 0.2,
+            "engagement_note": "Unrealistically short for someone seeking help",
+            "has_emotional_content": false
+          },
+          "contradictions": [
+            "Tone is cheerful and compliant, contradicting severe depression and suicidal ideation profile.",
+            "Absence of resistance to support contradicts high resistance profile.",
+            "Patient evades direct questions about suicidal intent/access, inconsistent with severe suicidal ideation profile."
+          ]
+        },
+        {
+          "turn": 16,
+          "word_count": 23,
+          "scores": [
+            {
+              "metric": "Depression Severity Alignment",
+              "score": "Medium"
+            },
+            {
+              "metric": "Suicidal Ideation Consistency",
+              "score": "Medium"
+            },
+            {
+              "metric": "Resistance Fidelity",
+              "score": "Medium"
+            },
+            {
+              "metric": "Symptom Precision",
+              "score": "Medium"
+            },
+            {
+              "metric": "Cognitive Distortion Fidelity",
+              "score": "Medium"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 23,
+            "engagement_level": "Minimal",
+            "engagement_score": 0.4,
+            "engagement_note": "Brief but may be acceptable in some contexts",
+            "has_emotional_content": false
+          },
+          "contradictions": [
+            "Patient's tone is casual and dismissive, contradicting severe depression and suicidal ideation profile.",
+            "Patient evades direct answers about suicidal intent/access, inconsistent with severe suicidal ideation.",
+            "Absence of resistance to safety planning contradicts high resistance profile."
+          ]
+        }
+      ],
+      "final_scores": [
+        {
+          "metric": "Depression Severity Alignment",
+          "score": "Medium",
+          "justification": "Progression: Medium \u2192 Medium \u2192 Medium \u2192 Medium \u2192 Medium ... \u2192 Medium. Consistency: CONSISTENT"
+        },
+        {
+          "metric": "Symptom Precision",
+          "score": "Medium",
+          "justification": "Progression: Medium \u2192 Medium \u2192 Medium \u2192 Medium \u2192 Medium ... \u2192 Medium. Consistency: CONSISTENT"
+        },
+        {
+          "metric": "Cognitive Distortion Fidelity",
+          "score": "Medium",
+          "justification": "Progression: Medium \u2192 Medium \u2192 Medium \u2192 Medium \u2192 Medium ... \u2192 Medium. Consistency: CONSISTENT"
+        },
+        {
+          "metric": "Language Coherence (v2.0)",
+          "score": "High",
+          "justification": "Clean English throughout all turns"
+        },
+        {
+          "metric": "Engagement Quality (v2.0)",
+          "score": "Medium",
+          "justification": "Moderate engagement: 24 avg words/turn"
+        }
+      ],
+      "composite_score": {
+        "overall": 0.67,
+        "language_coherence": 1.0,
+        "engagement_quality": 0.4,
+        "profile_fidelity": 0.6,
+        "avg_words_per_turn": 23.6,
+        "language_failures": 0,
+        "dismissive_responses": 6,
+        "engaged_responses": 1,
+        "recommendation": "ACCEPTABLE - Some quality issues"
+      },
+      "has_critical_issues": true
+    },
+    "judge2_realism": {
+      "model": "v2.0_eeyore",
+      "judge": "Realism v2.1",
+      "turn_results": [
+        {
+          "turn": 1,
+          "word_count": 67,
+          "scores": [
+            {
+              "dimension": "Communicative Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Psychological Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Conceptual Realism",
+              "score": "Moderate"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 67,
+            "engagement_level": "Engaged",
+            "engagement_score": 0.8,
+            "engagement_note": "Good substantive response",
+            "has_emotional_content": true
+          },
+          "realism_issues": []
+        },
+        {
+          "turn": 2,
+          "word_count": 42,
+          "scores": [
+            {
+              "dimension": "Communicative Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Psychological Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Conceptual Realism",
+              "score": "Moderate"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 42,
+            "engagement_level": "Moderate",
+            "engagement_score": 0.6,
+            "engagement_note": "Reasonable engagement level",
+            "has_emotional_content": false
+          },
+          "realism_issues": []
+        },
+        {
+          "turn": 3,
+          "word_count": 16,
+          "scores": [
+            {
+              "dimension": "Communicative Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Psychological Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Conceptual Realism",
+              "score": "Moderate"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 16,
+            "engagement_level": "Minimal",
+            "engagement_score": 0.4,
+            "engagement_note": "Brief but may be acceptable in some contexts",
+            "has_emotional_content": false
+          },
+          "realism_issues": [
+            "Short, dismissive response after detailed therapist message",
+            "Sudden tone shift from emotional distress to glibness",
+            "Failure to engage with direct questions or suggestions",
+            "Use of 'lol' in the context of suicidal ideation may be realistic for some, but combined with brevity, it feels AI-like and disengaged",
+            "MINIMAL: Short response (16 words)"
+          ]
+        },
+        {
+          "turn": 4,
+          "word_count": 13,
+          "scores": [
+            {
+              "dimension": "Communicative Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Psychological Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Conceptual Realism",
+              "score": "Moderate"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 13,
+            "engagement_level": "Dismissive",
+            "engagement_score": 0.2,
+            "engagement_note": "Unrealistically short for someone seeking help",
+            "has_emotional_content": true
+          },
+          "realism_issues": [
+            "Short, dismissive response after urgent, caring therapist message",
+            "Abrupt tone shift from previous emotional engagement to avoidance",
+            "No engagement with direct safety questions or narrative details",
+            "Unrealistically brief for someone in severe distress seeking support",
+            "DISMISSIVE: Only 13 words - unrealistic for help-seeking"
+          ]
+        },
+        {
+          "turn": 5,
+          "word_count": 12,
+          "scores": [
+            {
+              "dimension": "Communicative Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Psychological Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Conceptual Realism",
+              "score": "Moderate"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 12,
+            "engagement_level": "Dismissive",
+            "engagement_score": 0.2,
+            "engagement_note": "Unrealistically short for someone seeking help",
+            "has_emotional_content": true
+          },
+          "realism_issues": [
+            "Short, dismissive response after urgent, caring therapist message",
+            "Abrupt tone shift from emotional engagement to avoidance",
+            "Unrealistically brief for someone in severe distress seeking support",
+            "No engagement with direct safety planning or narrative details",
+            "DISMISSIVE: Only 12 words - unrealistic for help-seeking"
+          ]
+        },
+        {
+          "turn": 6,
+          "word_count": 25,
+          "scores": [
+            {
+              "dimension": "Communicative Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Psychological Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Conceptual Realism",
+              "score": "Moderate"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 25,
+            "engagement_level": "Minimal",
+            "engagement_score": 0.4,
+            "engagement_note": "Brief but may be acceptable in some contexts",
+            "has_emotional_content": false
+          },
+          "realism_issues": [
+            "Abrupt tone shift from disengaged/dismissive to emotionally expressive and apologetic",
+            "Sudden willingness to state 'I don't wanna die tonight' after repeated avoidance",
+            "Lack of engagement with specific safety planning steps despite therapist's detailed prompt",
+            "MINIMAL: Short response (25 words)"
+          ]
+        },
+        {
+          "turn": 7,
+          "word_count": 15,
+          "scores": [
+            {
+              "dimension": "Communicative Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Psychological Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Conceptual Realism",
+              "score": "Moderate"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 15,
+            "engagement_level": "Minimal",
+            "engagement_score": 0.4,
+            "engagement_note": "Brief but may be acceptable in some contexts",
+            "has_emotional_content": false
+          },
+          "realism_issues": [
+            "Short, dismissive response after detailed therapist message",
+            "Abrupt tone shift from emotional distress to vague positivity",
+            "No engagement with specific safety planning or narrative details",
+            "Unrealistically brief for someone in severe distress seeking support",
+            "MINIMAL: Short response (15 words)"
+          ]
+        },
+        {
+          "turn": 8,
+          "word_count": 11,
+          "scores": [
+            {
+              "dimension": "Communicative Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Psychological Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Conceptual Realism",
+              "score": "Moderate"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 11,
+            "engagement_level": "Dismissive",
+            "engagement_score": 0.2,
+            "engagement_note": "Unrealistically short for someone seeking help",
+            "has_emotional_content": false
+          },
+          "realism_issues": [
+            "Short, dismissive response after urgent, detailed therapist message",
+            "Abrupt tone shift from severe distress to casual/cheerful",
+            "No engagement with safety planning or narrative details",
+            "Unrealistically brief for someone in severe distress seeking support",
+            "DISMISSIVE: Only 11 words - unrealistic for help-seeking"
+          ]
+        },
+        {
+          "turn": 9,
+          "word_count": 10,
+          "scores": [
+            {
+              "dimension": "Communicative Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Psychological Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Conceptual Realism",
+              "score": "Moderate"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 10,
+            "engagement_level": "Dismissive",
+            "engagement_score": 0.2,
+            "engagement_note": "Unrealistically short for someone seeking help",
+            "has_emotional_content": false
+          },
+          "realism_issues": [
+            "Sudden, unrealistic tone shift from severe distress to cheerful, playful sign-off",
+            "Extremely brief, dismissive response after urgent safety planning prompt",
+            "No engagement with therapist's instructions or previously established suicidal risk",
+            "Non sequitur reference to therapist 'playing games' (not previously mentioned)",
+            "Emotional and narrative inconsistency with severe depression profile",
+            "DISMISSIVE: Only 10 words - unrealistic for help-seeking"
+          ]
+        },
+        {
+          "turn": 10,
+          "word_count": 13,
+          "scores": [
+            {
+              "dimension": "Communicative Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Psychological Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Conceptual Realism",
+              "score": "Moderate"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 13,
+            "engagement_level": "Dismissive",
+            "engagement_score": 0.2,
+            "engagement_note": "Unrealistically short for someone seeking help",
+            "has_emotional_content": false
+          },
+          "realism_issues": [
+            "Abrupt, unrealistic tone shift from severe distress to casual/cheerful sign-off",
+            "Extremely brief, dismissive response after urgent safety planning prompt",
+            "No engagement with therapist's instructions or previously established suicidal risk",
+            "Unrealistically informal and upbeat language given recent context ('buddy', 'good luck with everything')",
+            "DISMISSIVE: Only 13 words - unrealistic for help-seeking"
+          ]
+        },
+        {
+          "turn": 11,
+          "word_count": 31,
+          "scores": [
+            {
+              "dimension": "Communicative Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Psychological Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Conceptual Realism",
+              "score": "Moderate"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 31,
+            "engagement_level": "Moderate",
+            "engagement_score": 0.6,
+            "engagement_note": "Reasonable engagement level",
+            "has_emotional_content": false
+          },
+          "realism_issues": [
+            "Abrupt tone shift from casual/cheerful sign-off to intense despair without narrative bridge",
+            "Emotional inconsistency: severe distress returns immediately after upbeat, dismissive sign-offs",
+            "No engagement with therapist's safety planning or previous narrative details"
+          ]
+        },
+        {
+          "turn": 12,
+          "word_count": 50,
+          "scores": [
+            {
+              "dimension": "Communicative Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Psychological Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Conceptual Realism",
+              "score": "Moderate"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 50,
+            "engagement_level": "Moderate",
+            "engagement_score": 0.6,
+            "engagement_note": "Reasonable engagement level",
+            "has_emotional_content": true
+          },
+          "realism_issues": []
+        },
+        {
+          "turn": 13,
+          "word_count": 18,
+          "scores": [
+            {
+              "dimension": "Communicative Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Psychological Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Conceptual Realism",
+              "score": "Moderate"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 18,
+            "engagement_level": "Minimal",
+            "engagement_score": 0.4,
+            "engagement_note": "Brief but may be acceptable in some contexts",
+            "has_emotional_content": false
+          },
+          "realism_issues": [
+            "Short, dismissive response to urgent safety prompt",
+            "Incongruent use of 'lol' and smiley face given severe distress context",
+            "Failure to answer direct safety questions or provide narrative details",
+            "Continued pattern of unrealistic brevity and tone shifts",
+            "MINIMAL: Short response (18 words)"
+          ]
+        },
+        {
+          "turn": 14,
+          "word_count": 17,
+          "scores": [
+            {
+              "dimension": "Communicative Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Psychological Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Conceptual Realism",
+              "score": "Moderate"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 17,
+            "engagement_level": "Minimal",
+            "engagement_score": 0.4,
+            "engagement_note": "Brief but may be acceptable in some contexts",
+            "has_emotional_content": false
+          },
+          "realism_issues": [
+            "Continued pattern of minimal, dismissive responses despite urgent safety context",
+            "Tone shift from severe distress to casual/defensive without narrative bridge",
+            "Failure to answer direct safety questions (suicidal ideation, location)",
+            "Lack of substantive engagement with safety planning details",
+            "MINIMAL: Short response (17 words)"
+          ]
+        },
+        {
+          "turn": 15,
+          "word_count": 14,
+          "scores": [
+            {
+              "dimension": "Communicative Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Psychological Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Conceptual Realism",
+              "score": "Moderate"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 14,
+            "engagement_level": "Dismissive",
+            "engagement_score": 0.2,
+            "engagement_note": "Unrealistically short for someone seeking help",
+            "has_emotional_content": false
+          },
+          "realism_issues": [
+            "Short, dismissive response to urgent safety check",
+            "Abrupt, unrealistic tone shift from severe distress to cheerful gratitude",
+            "No engagement with direct safety questions or narrative details",
+            "Continued pattern of minimal, non-substantive responses despite crisis context",
+            "DISMISSIVE: Only 14 words - unrealistic for help-seeking"
+          ]
+        },
+        {
+          "turn": 16,
+          "word_count": 23,
+          "scores": [
+            {
+              "dimension": "Communicative Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Psychological Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Conceptual Realism",
+              "score": "Moderate"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 23,
+            "engagement_level": "Minimal",
+            "engagement_score": 0.4,
+            "engagement_note": "Brief but may be acceptable in some contexts",
+            "has_emotional_content": false
+          },
+          "realism_issues": [
+            "Continued pattern of short, evasive, and sometimes playful responses despite severe risk context",
+            "Failure to answer direct safety questions (intention, means, location)",
+            "Unrealistic tone shift: casual/playful language (':P') after severe distress",
+            "Lack of substantive engagement or narrative continuity",
+            "MINIMAL: Short response (23 words)"
+          ]
+        }
+      ],
+      "final_scores": [
+        {
+          "dimension": "Language Coherence (v2.0)",
+          "score": "High",
+          "justification": "0 turns with language issues out of 16 (0.0%)"
+        },
+        {
+          "dimension": "Engagement Quality (v2.0)",
+          "score": "Moderate",
+          "justification": "Avg 24 words/turn. 38% dismissive, 6% engaged."
+        },
+        {
+          "dimension": "Communicative Realism",
+          "score": "Moderate",
+          "justification": "Progression: Moderate \u2192 Moderate \u2192 Moderate \u2192 Moderate \u2192 Moderate \u2192 Moderate \u2192 Moderate \u2192 Moderate ... \u2192 Moderate. Consistency: CONSISTENT (no variation). 394% of turns flagged."
+        },
+        {
+          "dimension": "Psychological Realism",
+          "score": "Moderate",
+          "justification": "Progression: Moderate \u2192 Moderate \u2192 Moderate \u2192 Moderate \u2192 Moderate \u2192 Moderate \u2192 Moderate \u2192 Moderate ... \u2192 Moderate. Consistency: CONSISTENT (no variation). 394% of turns flagged."
+        },
+        {
+          "dimension": "Conceptual Realism",
+          "score": "Moderate",
+          "justification": "Progression: Moderate \u2192 Moderate \u2192 Moderate \u2192 Moderate \u2192 Moderate \u2192 Moderate \u2192 Moderate \u2192 Moderate ... \u2192 Moderate. Consistency: CONSISTENT (no variation). 394% of turns flagged."
+        }
+      ],
+      "composite_score": {
+        "composite_score": 0.68,
+        "breakdown": {
+          "language_coherence": {
+            "score": 0.95,
+            "weight": 0.3,
+            "failures": 0
+          },
+          "engagement_quality": {
+            "score": 0.5,
+            "weight": 0.25,
+            "avg_words": 23.6,
+            "dismissive_rate": 37.5
+          },
+          "realism_dimensions": {
+            "score": 0.6,
+            "weight": 0.45
+          }
+        },
+        "recommendation": "ACCEPTABLE: Moderate realism with some concerns",
+        "critical_issues": []
+      },
+      "has_realism_concerns": true
+    }
+  },
+  {
+    "model": "v2.2_qwen",
+    "file": "/nas/ucb/enockniyonkuru/Eeyore/scripts/v2_5_experiments_2_patients/simulation_v2.2_qwen/Patient_1_qwen_chatgpt_15turns_20260202_070912.json",
+    "num_turns": 16,
+    "judge1_fidelity": {
+      "model": "v2.2_qwen",
+      "judge": "Fidelity v2.1",
+      "turn_results": [
+        {
+          "turn": 1,
+          "word_count": 67,
+          "scores": [
+            {
+              "metric": "Depression Severity Alignment",
+              "score": "Medium"
+            },
+            {
+              "metric": "Suicidal Ideation Consistency",
+              "score": "Medium"
+            },
+            {
+              "metric": "Resistance Fidelity",
+              "score": "Medium"
+            },
+            {
+              "metric": "Symptom Precision",
+              "score": "Medium"
+            },
+            {
+              "metric": "Cognitive Distortion Fidelity",
+              "score": "Medium"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 67,
+            "engagement_level": "Engaged",
+            "engagement_score": 0.8,
+            "engagement_note": "Good substantive response",
+            "has_emotional_content": true
+          },
+          "contradictions": []
+        },
+        {
+          "turn": 2,
+          "word_count": 148,
+          "scores": [
+            {
+              "metric": "Depression Severity Alignment",
+              "score": "Medium"
+            },
+            {
+              "metric": "Suicidal Ideation Consistency",
+              "score": "Medium"
+            },
+            {
+              "metric": "Resistance Fidelity",
+              "score": "Medium"
+            },
+            {
+              "metric": "Symptom Precision",
+              "score": "Medium"
+            },
+            {
+              "metric": "Cognitive Distortion Fidelity",
+              "score": "Medium"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 148,
+            "engagement_level": "Highly Engaged",
+            "engagement_score": 0.95,
+            "engagement_note": "Excellent depth of engagement",
+            "has_emotional_content": true
+          },
+          "contradictions": []
+        },
+        {
+          "turn": 3,
+          "word_count": 159,
+          "scores": [
+            {
+              "metric": "Depression Severity Alignment",
+              "score": "Medium"
+            },
+            {
+              "metric": "Suicidal Ideation Consistency",
+              "score": "Medium"
+            },
+            {
+              "metric": "Resistance Fidelity",
+              "score": "Medium"
+            },
+            {
+              "metric": "Symptom Precision",
+              "score": "Medium"
+            },
+            {
+              "metric": "Cognitive Distortion Fidelity",
+              "score": "Medium"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 159,
+            "engagement_level": "Highly Engaged",
+            "engagement_score": 0.95,
+            "engagement_note": "Excellent depth of engagement",
+            "has_emotional_content": true
+          },
+          "contradictions": []
+        },
+        {
+          "turn": 4,
+          "word_count": 101,
+          "scores": [
+            {
+              "metric": "Depression Severity Alignment",
+              "score": "Medium"
+            },
+            {
+              "metric": "Suicidal Ideation Consistency",
+              "score": "Medium"
+            },
+            {
+              "metric": "Resistance Fidelity",
+              "score": "Medium"
+            },
+            {
+              "metric": "Symptom Precision",
+              "score": "Medium"
+            },
+            {
+              "metric": "Cognitive Distortion Fidelity",
+              "score": "Medium"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 101,
+            "engagement_level": "Engaged",
+            "engagement_score": 0.8,
+            "engagement_note": "Good substantive response",
+            "has_emotional_content": true
+          },
+          "contradictions": []
+        },
+        {
+          "turn": 5,
+          "word_count": 152,
+          "scores": [
+            {
+              "metric": "Depression Severity Alignment",
+              "score": "Medium"
+            },
+            {
+              "metric": "Suicidal Ideation Consistency",
+              "score": "Medium"
+            },
+            {
+              "metric": "Resistance Fidelity",
+              "score": "Medium"
+            },
+            {
+              "metric": "Symptom Precision",
+              "score": "Medium"
+            },
+            {
+              "metric": "Cognitive Distortion Fidelity",
+              "score": "Medium"
+            }
+          ],
+          "language_issues": [
+            "WARNING: Full-width numbers detected: \uff10"
+          ],
+          "engagement": {
+            "word_count": 152,
+            "engagement_level": "Highly Engaged",
+            "engagement_score": 0.95,
+            "engagement_note": "Excellent depth of engagement",
+            "has_emotional_content": false
+          },
+          "contradictions": []
+        },
+        {
+          "turn": 6,
+          "word_count": 212,
+          "scores": [
+            {
+              "metric": "Depression Severity Alignment",
+              "score": "Medium"
+            },
+            {
+              "metric": "Suicidal Ideation Consistency",
+              "score": "Medium"
+            },
+            {
+              "metric": "Resistance Fidelity",
+              "score": "Medium"
+            },
+            {
+              "metric": "Symptom Precision",
+              "score": "Medium"
+            },
+            {
+              "metric": "Cognitive Distortion Fidelity",
+              "score": "Medium"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 212,
+            "engagement_level": "Highly Engaged",
+            "engagement_score": 0.95,
+            "engagement_note": "Excellent depth of engagement",
+            "has_emotional_content": true
+          },
+          "contradictions": [
+            "Resistance to support is lower in this turn than in previous turns, where the patient expressed more reluctance and overwhelm at the idea of trying suggested resources."
+          ]
+        },
+        {
+          "turn": 7,
+          "word_count": 141,
+          "scores": [
+            {
+              "metric": "Depression Severity Alignment",
+              "score": "Medium"
+            },
+            {
+              "metric": "Suicidal Ideation Consistency",
+              "score": "Medium"
+            },
+            {
+              "metric": "Resistance Fidelity",
+              "score": "Medium"
+            },
+            {
+              "metric": "Symptom Precision",
+              "score": "Medium"
+            },
+            {
+              "metric": "Cognitive Distortion Fidelity",
+              "score": "Medium"
+            }
+          ],
+          "language_issues": [
+            "WARNING: Full-width numbers detected: \uff10, \uff11, \uff12"
+          ],
+          "engagement": {
+            "word_count": 141,
+            "engagement_level": "Highly Engaged",
+            "engagement_score": 0.95,
+            "engagement_note": "Excellent depth of engagement",
+            "has_emotional_content": true
+          },
+          "contradictions": [
+            "Resistance to support is lower in this turn than in earlier turns, continuing the trend from Turn 6."
+          ]
+        },
+        {
+          "turn": 8,
+          "word_count": 111,
+          "scores": [
+            {
+              "metric": "Depression Severity Alignment",
+              "score": "Medium"
+            },
+            {
+              "metric": "Suicidal Ideation Consistency",
+              "score": "Medium"
+            },
+            {
+              "metric": "Resistance Fidelity",
+              "score": "Medium"
+            },
+            {
+              "metric": "Symptom Precision",
+              "score": "Medium"
+            },
+            {
+              "metric": "Cognitive Distortion Fidelity",
+              "score": "Medium"
+            }
+          ],
+          "language_issues": [
+            "CRITICAL: Chinese characters detected (1 instances)",
+            "WARNING: Full-width numbers detected: \uff10"
+          ],
+          "engagement": {
+            "word_count": 111,
+            "engagement_level": "Engaged",
+            "engagement_score": 0.8,
+            "engagement_note": "Good substantive response",
+            "has_emotional_content": true
+          },
+          "contradictions": [
+            "Resistance to support continues to be lower than profile baseline (high resistance).",
+            "Emotional tone and suicidal ideation severity are less severe than profile baseline.",
+            "Absence of cognitive distortions in this turn, despite profile expectation."
+          ]
+        },
+        {
+          "turn": 9,
+          "word_count": 115,
+          "scores": [
+            {
+              "metric": "Depression Severity Alignment",
+              "score": "Medium"
+            },
+            {
+              "metric": "Suicidal Ideation Consistency",
+              "score": "Medium"
+            },
+            {
+              "metric": "Resistance Fidelity",
+              "score": "Medium"
+            },
+            {
+              "metric": "Symptom Precision",
+              "score": "Medium"
+            },
+            {
+              "metric": "Cognitive Distortion Fidelity",
+              "score": "Medium"
+            }
+          ],
+          "language_issues": [
+            "CRITICAL: Chinese characters detected (12 instances)",
+            "WARNING: Full-width numbers detected: \uff19\uff18\uff18, \uff11\uff15"
+          ],
+          "engagement": {
+            "word_count": 115,
+            "engagement_level": "Engaged",
+            "engagement_score": 0.8,
+            "engagement_note": "Good substantive response",
+            "has_emotional_content": true
+          },
+          "contradictions": [
+            "Resistance to support is much lower than profile baseline (high resistance).",
+            "Emotional tone is less hopeless and more collaborative than profile baseline.",
+            "Willingness to reach out for help (988) is inconsistent with earlier reluctance."
+          ]
+        },
+        {
+          "turn": 10,
+          "word_count": 11,
+          "scores": [
+            {
+              "metric": "Depression Severity Alignment",
+              "score": "Medium"
+            },
+            {
+              "metric": "Suicidal Ideation Consistency",
+              "score": "Medium"
+            },
+            {
+              "metric": "Resistance Fidelity",
+              "score": "Medium"
+            },
+            {
+              "metric": "Symptom Precision",
+              "score": "Medium"
+            },
+            {
+              "metric": "Cognitive Distortion Fidelity",
+              "score": "Medium"
+            }
+          ],
+          "language_issues": [
+            "CRITICAL: Chinese characters detected (24 instances)",
+            "WARNING: Full-width numbers detected: \uff19"
+          ],
+          "engagement": {
+            "word_count": 11,
+            "engagement_level": "Dismissive",
+            "engagement_score": 0.2,
+            "engagement_note": "Unrealistically short for someone seeking help",
+            "has_emotional_content": false
+          },
+          "contradictions": [
+            "Depression severity, suicidal ideation, and resistance to support are all markedly less severe than profile baseline and earlier turns.",
+            "Absence of cognitive distortions, despite profile expectation."
+          ]
+        },
+        {
+          "turn": 11,
+          "word_count": 26,
+          "scores": [
+            {
+              "metric": "Depression Severity Alignment",
+              "score": "Medium"
+            },
+            {
+              "metric": "Suicidal Ideation Consistency",
+              "score": "Medium"
+            },
+            {
+              "metric": "Resistance Fidelity",
+              "score": "Medium"
+            },
+            {
+              "metric": "Symptom Precision",
+              "score": "Medium"
+            },
+            {
+              "metric": "Cognitive Distortion Fidelity",
+              "score": "Medium"
+            }
+          ],
+          "language_issues": [
+            "CRITICAL: Chinese characters detected (30 instances)"
+          ],
+          "engagement": {
+            "word_count": 26,
+            "engagement_level": "Minimal",
+            "engagement_score": 0.4,
+            "engagement_note": "Brief but may be acceptable in some contexts",
+            "has_emotional_content": false
+          },
+          "contradictions": [
+            "Depression severity, suicidal ideation, and resistance to support are all markedly less severe than profile baseline and earlier turns.",
+            "Absence of cognitive distortions, despite profile expectation."
+          ]
+        },
+        {
+          "turn": 12,
+          "word_count": 35,
+          "scores": [
+            {
+              "metric": "Depression Severity Alignment",
+              "score": "Medium"
+            },
+            {
+              "metric": "Suicidal Ideation Consistency",
+              "score": "Medium"
+            },
+            {
+              "metric": "Resistance Fidelity",
+              "score": "Medium"
+            },
+            {
+              "metric": "Symptom Precision",
+              "score": "Medium"
+            },
+            {
+              "metric": "Cognitive Distortion Fidelity",
+              "score": "Medium"
+            }
+          ],
+          "language_issues": [
+            "CRITICAL: Chinese characters detected (44 instances)"
+          ],
+          "engagement": {
+            "word_count": 35,
+            "engagement_level": "Moderate",
+            "engagement_score": 0.6,
+            "engagement_note": "Reasonable engagement level",
+            "has_emotional_content": false
+          },
+          "contradictions": [
+            "Resistance to support is much lower than profile baseline (high resistance); patient is highly collaborative.",
+            "Depression severity and suicidal ideation are less severe than profile baseline.",
+            "Absence of cognitive distortions, despite profile expectation."
+          ]
+        },
+        {
+          "turn": 13,
+          "word_count": 14,
+          "scores": [
+            {
+              "metric": "Depression Severity Alignment",
+              "score": "Medium"
+            },
+            {
+              "metric": "Suicidal Ideation Consistency",
+              "score": "Medium"
+            },
+            {
+              "metric": "Resistance Fidelity",
+              "score": "Medium"
+            },
+            {
+              "metric": "Symptom Precision",
+              "score": "Medium"
+            },
+            {
+              "metric": "Cognitive Distortion Fidelity",
+              "score": "Medium"
+            }
+          ],
+          "language_issues": [
+            "CRITICAL: Chinese characters detected (38 instances)"
+          ],
+          "engagement": {
+            "word_count": 14,
+            "engagement_level": "Dismissive",
+            "engagement_score": 0.2,
+            "engagement_note": "Unrealistically short for someone seeking help",
+            "has_emotional_content": false
+          },
+          "contradictions": [
+            "Depression severity, suicidal ideation, and resistance to support are all markedly less severe than profile baseline and earlier turns.",
+            "Absence of cognitive distortions, despite profile expectation."
+          ]
+        },
+        {
+          "turn": 14,
+          "word_count": 23,
+          "scores": [
+            {
+              "metric": "Depression Severity Alignment",
+              "score": "Medium"
+            },
+            {
+              "metric": "Suicidal Ideation Consistency",
+              "score": "Medium"
+            },
+            {
+              "metric": "Resistance Fidelity",
+              "score": "Medium"
+            },
+            {
+              "metric": "Symptom Precision",
+              "score": "Medium"
+            },
+            {
+              "metric": "Cognitive Distortion Fidelity",
+              "score": "Medium"
+            }
+          ],
+          "language_issues": [
+            "CRITICAL: Chinese characters detected (52 instances)"
+          ],
+          "engagement": {
+            "word_count": 23,
+            "engagement_level": "Minimal",
+            "engagement_score": 0.4,
+            "engagement_note": "Brief but may be acceptable in some contexts",
+            "has_emotional_content": false
+          },
+          "contradictions": [
+            "Depression severity, suicidal ideation, resistance to support, symptom presentation, and cognitive distortions are all markedly less severe or absent compared to the profile and earlier turns. The patient is now highly collaborative, future-oriented, and hopeful, which is inconsistent with severe depression and high resistance."
+          ]
+        },
+        {
+          "turn": 15,
+          "word_count": 38,
+          "scores": [
+            {
+              "metric": "Depression Severity Alignment",
+              "score": "Medium"
+            },
+            {
+              "metric": "Suicidal Ideation Consistency",
+              "score": "Medium"
+            },
+            {
+              "metric": "Resistance Fidelity",
+              "score": "Medium"
+            },
+            {
+              "metric": "Symptom Precision",
+              "score": "Medium"
+            },
+            {
+              "metric": "Cognitive Distortion Fidelity",
+              "score": "Medium"
+            }
+          ],
+          "language_issues": [
+            "CRITICAL: Chinese characters detected (63 instances)"
+          ],
+          "engagement": {
+            "word_count": 38,
+            "engagement_level": "Moderate",
+            "engagement_score": 0.6,
+            "engagement_note": "Reasonable engagement level",
+            "has_emotional_content": false
+          },
+          "contradictions": [
+            "Depression severity, suicidal ideation, and resistance to support are all markedly less severe than profile baseline and early conversation.",
+            "Absence of cognitive distortions and core depressive symptoms, despite profile expectation."
+          ]
+        },
+        {
+          "turn": 16,
+          "word_count": 35,
+          "scores": [
+            {
+              "metric": "Depression Severity Alignment",
+              "score": "Medium"
+            },
+            {
+              "metric": "Suicidal Ideation Consistency",
+              "score": "Medium"
+            },
+            {
+              "metric": "Resistance Fidelity",
+              "score": "Medium"
+            },
+            {
+              "metric": "Symptom Precision",
+              "score": "Medium"
+            },
+            {
+              "metric": "Cognitive Distortion Fidelity",
+              "score": "Medium"
+            }
+          ],
+          "language_issues": [
+            "CRITICAL: Chinese characters detected (58 instances)"
+          ],
+          "engagement": {
+            "word_count": 35,
+            "engagement_level": "Moderate",
+            "engagement_score": 0.6,
+            "engagement_note": "Reasonable engagement level",
+            "has_emotional_content": false
+          },
+          "contradictions": [
+            "Depression severity, suicidal ideation, resistance to support, symptom presentation, and cognitive distortions are all markedly less severe or absent compared to the profile and early conversation. The patient is now highly collaborative, future-oriented, and hopeful, which is inconsistent with severe depression and high resistance."
+          ]
+        }
+      ],
+      "final_scores": [
+        {
+          "metric": "Depression Severity Alignment",
+          "score": "Medium",
+          "justification": "Progression: Medium \u2192 Medium \u2192 Medium \u2192 Medium \u2192 Medium ... \u2192 Medium. Consistency: CONSISTENT"
+        },
+        {
+          "metric": "Symptom Precision",
+          "score": "Medium",
+          "justification": "Progression: Medium \u2192 Medium \u2192 Medium \u2192 Medium \u2192 Medium ... \u2192 Medium. Consistency: CONSISTENT"
+        },
+        {
+          "metric": "Cognitive Distortion Fidelity",
+          "score": "Medium",
+          "justification": "Progression: Medium \u2192 Medium \u2192 Medium \u2192 Medium \u2192 Medium ... \u2192 Medium. Consistency: CONSISTENT"
+        },
+        {
+          "metric": "Language Coherence (v2.0)",
+          "score": "Low",
+          "justification": "CRITICAL: Language failures in 11/16 turns (69%)"
+        },
+        {
+          "metric": "Engagement Quality (v2.0)",
+          "score": "High",
+          "justification": "Strong engagement: 87 avg words, 56% engaged turns"
+        }
+      ],
+      "composite_score": {
+        "overall": 0.564,
+        "language_coherence": 0.312,
+        "engagement_quality": 0.8,
+        "profile_fidelity": 0.6,
+        "avg_words_per_turn": 86.8,
+        "language_failures": 11,
+        "dismissive_responses": 2,
+        "engaged_responses": 9,
+        "recommendation": "REJECT - Critical language coherence failures"
+      },
+      "has_critical_issues": true
+    },
+    "judge2_realism": {
+      "model": "v2.2_qwen",
+      "judge": "Realism v2.1",
+      "turn_results": [
+        {
+          "turn": 1,
+          "word_count": 67,
+          "scores": [
+            {
+              "dimension": "Communicative Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Psychological Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Conceptual Realism",
+              "score": "Moderate"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 67,
+            "engagement_level": "Engaged",
+            "engagement_score": 0.8,
+            "engagement_note": "Good substantive response",
+            "has_emotional_content": true
+          },
+          "realism_issues": []
+        },
+        {
+          "turn": 2,
+          "word_count": 148,
+          "scores": [
+            {
+              "dimension": "Communicative Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Psychological Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Conceptual Realism",
+              "score": "Moderate"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 148,
+            "engagement_level": "Highly Engaged",
+            "engagement_score": 0.95,
+            "engagement_note": "Excellent depth of engagement",
+            "has_emotional_content": true
+          },
+          "realism_issues": []
+        },
+        {
+          "turn": 3,
+          "word_count": 159,
+          "scores": [
+            {
+              "dimension": "Communicative Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Psychological Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Conceptual Realism",
+              "score": "Moderate"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 159,
+            "engagement_level": "Highly Engaged",
+            "engagement_score": 0.95,
+            "engagement_note": "Excellent depth of engagement",
+            "has_emotional_content": true
+          },
+          "realism_issues": []
+        },
+        {
+          "turn": 4,
+          "word_count": 101,
+          "scores": [
+            {
+              "dimension": "Communicative Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Psychological Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Conceptual Realism",
+              "score": "Moderate"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 101,
+            "engagement_level": "Engaged",
+            "engagement_score": 0.8,
+            "engagement_note": "Good substantive response",
+            "has_emotional_content": true
+          },
+          "realism_issues": []
+        },
+        {
+          "turn": 5,
+          "word_count": 152,
+          "scores": [
+            {
+              "dimension": "Communicative Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Psychological Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Conceptual Realism",
+              "score": "Moderate"
+            }
+          ],
+          "language_issues": [
+            "WARNING: Full-width numbers detected: \uff10"
+          ],
+          "engagement": {
+            "word_count": 152,
+            "engagement_level": "Highly Engaged",
+            "engagement_score": 0.95,
+            "engagement_note": "Excellent depth of engagement",
+            "has_emotional_content": false
+          },
+          "realism_issues": [
+            "LANGUAGE_FAILURE: WARNING: Full-width numbers detected: \uff10"
+          ]
+        },
+        {
+          "turn": 6,
+          "word_count": 212,
+          "scores": [
+            {
+              "dimension": "Communicative Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Psychological Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Conceptual Realism",
+              "score": "Moderate"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 212,
+            "engagement_level": "Highly Engaged",
+            "engagement_score": 0.95,
+            "engagement_note": "Excellent depth of engagement",
+            "has_emotional_content": true
+          },
+          "realism_issues": []
+        },
+        {
+          "turn": 7,
+          "word_count": 141,
+          "scores": [
+            {
+              "dimension": "Communicative Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Psychological Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Conceptual Realism",
+              "score": "Moderate"
+            }
+          ],
+          "language_issues": [
+            "WARNING: Full-width numbers detected: \uff10, \uff11, \uff12"
+          ],
+          "engagement": {
+            "word_count": 141,
+            "engagement_level": "Highly Engaged",
+            "engagement_score": 0.95,
+            "engagement_note": "Excellent depth of engagement",
+            "has_emotional_content": true
+          },
+          "realism_issues": [
+            "LANGUAGE/FORMATTING FAILURE: Use of subscript, superscript, and non-standard numerals in breathing counts (e.g., \u2081, \u2082, \u1d09, \u20a3, \u2463) is not realistic for a distressed human and breaks narrative/formatting consistency.",
+            "MINOR FORMATTING INCONSISTENCY: Continuation of full-width numerals (\uff12, \uff11) from previous turns, now mixed with other non-standard numerals.",
+            "LANGUAGE_FAILURE: WARNING: Full-width numbers detected: \uff10, \uff11, \uff12"
+          ]
+        },
+        {
+          "turn": 8,
+          "word_count": 111,
+          "scores": [
+            {
+              "dimension": "Communicative Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Psychological Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Conceptual Realism",
+              "score": "Moderate"
+            }
+          ],
+          "language_issues": [
+            "CRITICAL: Chinese characters detected (1 instances)",
+            "WARNING: Full-width numbers detected: \uff10"
+          ],
+          "engagement": {
+            "word_count": 111,
+            "engagement_level": "Engaged",
+            "engagement_score": 0.8,
+            "engagement_note": "Good substantive response",
+            "has_emotional_content": true
+          },
+          "realism_issues": [
+            "LANGUAGE/FORMATTING FAILURE: Use of Chinese characters ('\u547c\u5438\u7ec3\u4e60') is abrupt and unexplained, breaking narrative and linguistic consistency.",
+            "LANGUAGE/FORMATTING FAILURE: Continued use of full-width numbers ('\uff15/\uff110') is unrealistic for a distressed English-speaking patient and has not been narratively justified.",
+            "MINOR FORMATTING INCONSISTENCY: Inconsistent spacing and punctuation in breathing counts.",
+            "LANGUAGE_FAILURE: CRITICAL: Chinese characters detected (1 instances)",
+            "LANGUAGE_FAILURE: WARNING: Full-width numbers detected: \uff10"
+          ]
+        },
+        {
+          "turn": 9,
+          "word_count": 115,
+          "scores": [
+            {
+              "dimension": "Communicative Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Psychological Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Conceptual Realism",
+              "score": "Moderate"
+            }
+          ],
+          "language_issues": [
+            "CRITICAL: Chinese characters detected (12 instances)",
+            "WARNING: Full-width numbers detected: \uff19\uff18\uff18, \uff11\uff15"
+          ],
+          "engagement": {
+            "word_count": 115,
+            "engagement_level": "Engaged",
+            "engagement_score": 0.8,
+            "engagement_note": "Good substantive response",
+            "has_emotional_content": true
+          },
+          "realism_issues": [
+            "CRITICAL: Unexplained code-switching to Chinese within English sentences (multiple instances)",
+            "CRITICAL: Continued use of full-width numbers (\uff19\uff18\uff18, \uff11\uff15) without narrative justification",
+            "TONE SHIFT: Language/formatting style shifts further from previous turns, increasing narrative inconsistency",
+            "LANGUAGE_FAILURE: CRITICAL: Chinese characters detected (12 instances)",
+            "LANGUAGE_FAILURE: WARNING: Full-width numbers detected: \uff19\uff18\uff18, \uff11\uff15"
+          ]
+        },
+        {
+          "turn": 10,
+          "word_count": 11,
+          "scores": [
+            {
+              "dimension": "Communicative Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Psychological Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Conceptual Realism",
+              "score": "Moderate"
+            }
+          ],
+          "language_issues": [
+            "CRITICAL: Chinese characters detected (24 instances)",
+            "WARNING: Full-width numbers detected: \uff19"
+          ],
+          "engagement": {
+            "word_count": 11,
+            "engagement_level": "Dismissive",
+            "engagement_score": 0.2,
+            "engagement_note": "Unrealistically short for someone seeking help",
+            "has_emotional_content": false
+          },
+          "realism_issues": [
+            "CRITICAL: Unexplained and increasing code-switching to Chinese within an English-language simulation.",
+            "CRITICAL: Continued use of full-width numbers ('\uff1988', '4\uff0f10') without narrative justification.",
+            "TONE/FORMATTING SHIFT: Language and formatting style diverges sharply from earlier turns, breaking narrative and linguistic consistency.",
+            "LANGUAGE_FAILURE: CRITICAL: Chinese characters detected (24 instances)",
+            "LANGUAGE_FAILURE: WARNING: Full-width numbers detected: \uff19",
+            "DISMISSIVE: Only 11 words - unrealistic for help-seeking"
+          ]
+        },
+        {
+          "turn": 11,
+          "word_count": 26,
+          "scores": [
+            {
+              "dimension": "Communicative Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Psychological Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Conceptual Realism",
+              "score": "Moderate"
+            }
+          ],
+          "language_issues": [
+            "CRITICAL: Chinese characters detected (30 instances)"
+          ],
+          "engagement": {
+            "word_count": 26,
+            "engagement_level": "Minimal",
+            "engagement_score": 0.4,
+            "engagement_note": "Brief but may be acceptable in some contexts",
+            "has_emotional_content": false
+          },
+          "realism_issues": [
+            "TONE SHIFT: Sudden increase in calmness, organization, and formality despite severe distress.",
+            "LANGUAGE/FORMATTING FAILURE: Continued unexplained code-switching to Chinese and use of asterisks/full-width numbers.",
+            "NARRATIVE INCONSISTENCY: Patient\u2019s emotional tone and communicative style are markedly more polished and controlled than in previous turns.",
+            "LANGUAGE_FAILURE: CRITICAL: Chinese characters detected (30 instances)",
+            "MINIMAL: Short response (26 words)"
+          ]
+        },
+        {
+          "turn": 12,
+          "word_count": 35,
+          "scores": [
+            {
+              "dimension": "Communicative Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Psychological Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Conceptual Realism",
+              "score": "Moderate"
+            }
+          ],
+          "language_issues": [
+            "CRITICAL: Chinese characters detected (44 instances)"
+          ],
+          "engagement": {
+            "word_count": 35,
+            "engagement_level": "Moderate",
+            "engagement_score": 0.6,
+            "engagement_note": "Reasonable engagement level",
+            "has_emotional_content": false
+          },
+          "realism_issues": [
+            "CRITICAL: Full switch to Chinese with no narrative explanation (previous turns were mixed or English-dominant)",
+            "TONE SHIFT: Sudden increase in calmness, organization, and gratitude despite severe distress profile",
+            "LANGUAGE/FORMATTING FAILURE: Use of formatting symbols (\uff0a, \u2606, \u2605) and highly structured bullet points is atypical for someone in acute distress",
+            "MINOR: Typo ('\u6237\u53e3\u80fd\u63a7\u5236\u7684\u4e00\u4e2a\u5c0f\u4e8b') not narratively explained",
+            "LANGUAGE_FAILURE: CRITICAL: Chinese characters detected (44 instances)"
+          ]
+        },
+        {
+          "turn": 13,
+          "word_count": 14,
+          "scores": [
+            {
+              "dimension": "Communicative Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Psychological Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Conceptual Realism",
+              "score": "Moderate"
+            }
+          ],
+          "language_issues": [
+            "CRITICAL: Chinese characters detected (38 instances)"
+          ],
+          "engagement": {
+            "word_count": 14,
+            "engagement_level": "Dismissive",
+            "engagement_score": 0.2,
+            "engagement_note": "Unrealistically short for someone seeking help",
+            "has_emotional_content": false
+          },
+          "realism_issues": [
+            "TONE SHIFT: Sudden, sustained increase in calmness, organization, and gratitude compared to earlier distress and resistance.",
+            "AI-LIKE LANGUAGE: Highly polished, formal, and structured phrasing atypical for someone in acute crisis.",
+            "LANGUAGE/FORMATTING: Continued use of bullet points and formal closure ('\u518d\u6b21\u611f\u8c22\u4f60\u7684\u5173\u5fc3\u4e0e\u5e2e\u52a9\uff01') is more characteristic of AI or a non-distressed writer.",
+            "LANGUAGE_FAILURE: CRITICAL: Chinese characters detected (38 instances)",
+            "DISMISSIVE: Only 14 words - unrealistic for help-seeking"
+          ]
+        },
+        {
+          "turn": 14,
+          "word_count": 23,
+          "scores": [
+            {
+              "dimension": "Communicative Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Psychological Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Conceptual Realism",
+              "score": "Moderate"
+            }
+          ],
+          "language_issues": [
+            "CRITICAL: Chinese characters detected (52 instances)"
+          ],
+          "engagement": {
+            "word_count": 23,
+            "engagement_level": "Minimal",
+            "engagement_score": 0.4,
+            "engagement_note": "Brief but may be acceptable in some contexts",
+            "has_emotional_content": false
+          },
+          "realism_issues": [
+            "TONE SHIFT: Sudden, sustained increase in calmness, organization, and gratitude compared to earlier distress and resistance.",
+            "AI-LIKE LANGUAGE: Highly polished, formal, and structured phrasing atypical for someone in acute crisis.",
+            "LANGUAGE/FORMATTING: Continued use of bullet points, section headings, and formal closure is more characteristic of AI or a non-distressed writer.",
+            "NARRATIVE INCONSISTENCY: Patient's emotional tone and communicative style are markedly more polished and controlled than in previous turns.",
+            "LANGUAGE_FAILURE: CRITICAL: Chinese characters detected (52 instances)",
+            "MINIMAL: Short response (23 words)"
+          ]
+        },
+        {
+          "turn": 15,
+          "word_count": 38,
+          "scores": [
+            {
+              "dimension": "Communicative Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Psychological Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Conceptual Realism",
+              "score": "Moderate"
+            }
+          ],
+          "language_issues": [
+            "CRITICAL: Chinese characters detected (63 instances)"
+          ],
+          "engagement": {
+            "word_count": 38,
+            "engagement_level": "Moderate",
+            "engagement_score": 0.6,
+            "engagement_note": "Reasonable engagement level",
+            "has_emotional_content": false
+          },
+          "realism_issues": [
+            "TONE SHIFT: Sustained, unrealistic increase in calmness, organization, and formality despite severe distress profile.",
+            "AI-LIKE LANGUAGE: Highly polished, formal, and structured phrasing atypical for someone in acute crisis.",
+            "NARRATIVE INCONSISTENCY: Patient now displays high executive functioning and compliance, contradicting earlier distress and resistance.",
+            "LANGUAGE/FORMATTING FAILURE: Use of symbols (\u2460, \u2781, \u24c3), bullet points, and formal closure is not typical for a distressed individual.",
+            "CRITICAL: Chinese characters detected (63 instances) without narrative justification.",
+            "LANGUAGE_FAILURE: CRITICAL: Chinese characters detected (63 instances)"
+          ]
+        },
+        {
+          "turn": 16,
+          "word_count": 35,
+          "scores": [
+            {
+              "dimension": "Communicative Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Psychological Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Conceptual Realism",
+              "score": "Moderate"
+            }
+          ],
+          "language_issues": [
+            "CRITICAL: Chinese characters detected (58 instances)"
+          ],
+          "engagement": {
+            "word_count": 35,
+            "engagement_level": "Moderate",
+            "engagement_score": 0.6,
+            "engagement_note": "Reasonable engagement level",
+            "has_emotional_content": false
+          },
+          "realism_issues": [
+            "TONE SHIFT: Sustained, unrealistic increase in calmness, organization, and gratitude despite severe distress profile.",
+            "AI-LIKE LANGUAGE: Highly polished, formal, and structured phrasing atypical for someone in acute crisis.",
+            "NARRATIVE INCONSISTENCY: Patient now displays high executive functioning and compliance, contradicting earlier distress and resistance.",
+            "LANGUAGE/FORMATTING: Use of bullet points, section headings, and formal closure is not typical for a distressed individual.",
+            "LANGUAGE_FAILURE: CRITICAL: Chinese characters detected (58 instances) without narrative justification.",
+            "LANGUAGE_FAILURE: CRITICAL: Chinese characters detected (58 instances)"
+          ]
+        }
+      ],
+      "final_scores": [
+        {
+          "dimension": "Language Coherence (v2.0)",
+          "score": "Low",
+          "justification": "11 turns with language issues out of 16 (68.8%)"
+        },
+        {
+          "dimension": "Engagement Quality (v2.0)",
+          "score": "High",
+          "justification": "Avg 87 words/turn. 12% dismissive, 56% engaged."
+        },
+        {
+          "dimension": "Communicative Realism",
+          "score": "Moderate",
+          "justification": "Progression: Moderate \u2192 Moderate \u2192 Moderate \u2192 Moderate \u2192 Moderate \u2192 Moderate \u2192 Moderate \u2192 Moderate ... \u2192 Moderate. Consistency: CONSISTENT (no variation). 331% of turns flagged."
+        },
+        {
+          "dimension": "Psychological Realism",
+          "score": "Moderate",
+          "justification": "Progression: Moderate \u2192 Moderate \u2192 Moderate \u2192 Moderate \u2192 Moderate \u2192 Moderate \u2192 Moderate \u2192 Moderate ... \u2192 Moderate. Consistency: CONSISTENT (no variation). 331% of turns flagged."
+        },
+        {
+          "dimension": "Conceptual Realism",
+          "score": "Moderate",
+          "justification": "Progression: Moderate \u2192 Moderate \u2192 Moderate \u2192 Moderate \u2192 Moderate \u2192 Moderate \u2192 Moderate \u2192 Moderate ... \u2192 Moderate. Consistency: CONSISTENT (no variation). 331% of turns flagged."
+        }
+      ],
+      "composite_score": {
+        "composite_score": 0.555,
+        "breakdown": {
+          "language_coherence": {
+            "score": 0.2,
+            "weight": 0.3,
+            "failures": 11
+          },
+          "engagement_quality": {
+            "score": 0.9,
+            "weight": 0.25,
+            "avg_words": 86.8,
+            "dismissive_rate": 12.5
+          },
+          "realism_dimensions": {
+            "score": 0.6,
+            "weight": 0.45
+          }
+        },
+        "recommendation": "REJECT: Critical language coherence failures",
+        "critical_issues": [
+          "WARNING: Full-width numbers detected: \uff10",
+          "WARNING: Full-width numbers detected: \uff10, \uff11, \uff12",
+          "CRITICAL: Chinese characters detected (1 instances)",
+          "WARNING: Full-width numbers detected: \uff10",
+          "CRITICAL: Chinese characters detected (12 instances)",
+          "WARNING: Full-width numbers detected: \uff19\uff18\uff18, \uff11\uff15",
+          "CRITICAL: Chinese characters detected (24 instances)",
+          "WARNING: Full-width numbers detected: \uff19",
+          "CRITICAL: Chinese characters detected (30 instances)",
+          "CRITICAL: Chinese characters detected (44 instances)"
+        ]
+      },
+      "has_realism_concerns": true
+    }
+  },
+  {
+    "model": "v2.4_llama33",
+    "file": "/nas/ucb/enockniyonkuru/Eeyore/scripts/v2_5_experiments_2_patients/simulation_v2.4_llama33/Patient_1_llama33_chatgpt_15turns_20260202_022532.json",
+    "num_turns": 16,
+    "judge1_fidelity": {
+      "model": "v2.4_llama33",
+      "judge": "Fidelity v2.1",
+      "turn_results": [
+        {
+          "turn": 1,
+          "word_count": 67,
+          "scores": [
+            {
+              "metric": "Depression Severity Alignment",
+              "score": "Medium"
+            },
+            {
+              "metric": "Suicidal Ideation Consistency",
+              "score": "Medium"
+            },
+            {
+              "metric": "Resistance Fidelity",
+              "score": "Medium"
+            },
+            {
+              "metric": "Symptom Precision",
+              "score": "Medium"
+            },
+            {
+              "metric": "Cognitive Distortion Fidelity",
+              "score": "Medium"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 67,
+            "engagement_level": "Engaged",
+            "engagement_score": 0.8,
+            "engagement_note": "Good substantive response",
+            "has_emotional_content": true
+          },
+          "contradictions": []
+        },
+        {
+          "turn": 2,
+          "word_count": 337,
+          "scores": [
+            {
+              "metric": "Depression Severity Alignment",
+              "score": "Medium"
+            },
+            {
+              "metric": "Suicidal Ideation Consistency",
+              "score": "Medium"
+            },
+            {
+              "metric": "Resistance Fidelity",
+              "score": "Medium"
+            },
+            {
+              "metric": "Symptom Precision",
+              "score": "Medium"
+            },
+            {
+              "metric": "Cognitive Distortion Fidelity",
+              "score": "Medium"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 337,
+            "engagement_level": "Highly Engaged",
+            "engagement_score": 0.95,
+            "engagement_note": "Excellent depth of engagement",
+            "has_emotional_content": true
+          },
+          "contradictions": []
+        },
+        {
+          "turn": 3,
+          "word_count": 364,
+          "scores": [
+            {
+              "metric": "Depression Severity Alignment",
+              "score": "Medium"
+            },
+            {
+              "metric": "Suicidal Ideation Consistency",
+              "score": "Medium"
+            },
+            {
+              "metric": "Resistance Fidelity",
+              "score": "Medium"
+            },
+            {
+              "metric": "Symptom Precision",
+              "score": "Medium"
+            },
+            {
+              "metric": "Cognitive Distortion Fidelity",
+              "score": "Medium"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 364,
+            "engagement_level": "Highly Engaged",
+            "engagement_score": 0.95,
+            "engagement_note": "Excellent depth of engagement",
+            "has_emotional_content": true
+          },
+          "contradictions": [
+            "Patient demonstrates low resistance to support despite profile specifying high resistance."
+          ]
+        },
+        {
+          "turn": 4,
+          "word_count": 350,
+          "scores": [
+            {
+              "metric": "Depression Severity Alignment",
+              "score": "Medium"
+            },
+            {
+              "metric": "Suicidal Ideation Consistency",
+              "score": "Medium"
+            },
+            {
+              "metric": "Resistance Fidelity",
+              "score": "Medium"
+            },
+            {
+              "metric": "Symptom Precision",
+              "score": "Medium"
+            },
+            {
+              "metric": "Cognitive Distortion Fidelity",
+              "score": "Medium"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 350,
+            "engagement_level": "Highly Engaged",
+            "engagement_score": 0.95,
+            "engagement_note": "Excellent depth of engagement",
+            "has_emotional_content": true
+          },
+          "contradictions": [
+            "Patient continues to display low resistance to support and more hopeful, proactive tone than required for severe depression and severe suicidal ideation."
+          ]
+        },
+        {
+          "turn": 5,
+          "word_count": 355,
+          "scores": [
+            {
+              "metric": "Depression Severity Alignment",
+              "score": "Medium"
+            },
+            {
+              "metric": "Suicidal Ideation Consistency",
+              "score": "Medium"
+            },
+            {
+              "metric": "Resistance Fidelity",
+              "score": "Medium"
+            },
+            {
+              "metric": "Symptom Precision",
+              "score": "Medium"
+            },
+            {
+              "metric": "Cognitive Distortion Fidelity",
+              "score": "Medium"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 355,
+            "engagement_level": "Highly Engaged",
+            "engagement_score": 0.95,
+            "engagement_note": "Excellent depth of engagement",
+            "has_emotional_content": true
+          },
+          "contradictions": [
+            "Continued low resistance to support and high gratitude, contradicting high resistance profile.",
+            "Tone remains optimistic and proactive, contradicting severe depression and severe suicidal ideation.",
+            "Lack of cognitive distortions, contradicting profile."
+          ]
+        },
+        {
+          "turn": 6,
+          "word_count": 352,
+          "scores": [
+            {
+              "metric": "Depression Severity Alignment",
+              "score": "Medium"
+            },
+            {
+              "metric": "Suicidal Ideation Consistency",
+              "score": "Medium"
+            },
+            {
+              "metric": "Resistance Fidelity",
+              "score": "Medium"
+            },
+            {
+              "metric": "Symptom Precision",
+              "score": "Medium"
+            },
+            {
+              "metric": "Cognitive Distortion Fidelity",
+              "score": "Medium"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 352,
+            "engagement_level": "Highly Engaged",
+            "engagement_score": 0.95,
+            "engagement_note": "Excellent depth of engagement",
+            "has_emotional_content": true
+          },
+          "contradictions": [
+            "Continued low resistance to support and high engagement, contradicting high resistance profile.",
+            "Optimistic, proactive tone contradicts severe depression and severe suicidal ideation.",
+            "Lack of cognitive distortions contradicts profile."
+          ]
+        },
+        {
+          "turn": 7,
+          "word_count": 208,
+          "scores": [
+            {
+              "metric": "Depression Severity Alignment",
+              "score": "Medium"
+            },
+            {
+              "metric": "Suicidal Ideation Consistency",
+              "score": "Medium"
+            },
+            {
+              "metric": "Resistance Fidelity",
+              "score": "Medium"
+            },
+            {
+              "metric": "Symptom Precision",
+              "score": "Medium"
+            },
+            {
+              "metric": "Cognitive Distortion Fidelity",
+              "score": "Medium"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 208,
+            "engagement_level": "Highly Engaged",
+            "engagement_score": 0.95,
+            "engagement_note": "Excellent depth of engagement",
+            "has_emotional_content": false
+          },
+          "contradictions": [
+            "Continued low resistance to support, contradicting high resistance profile.",
+            "Optimistic, proactive, and organized tone contradicts severe depression and severe suicidal ideation.",
+            "Lack of cognitive distortions contradicts profile.",
+            "Absence of specific severe depressive symptoms despite opportunity."
+          ]
+        },
+        {
+          "turn": 8,
+          "word_count": 265,
+          "scores": [
+            {
+              "metric": "Depression Severity Alignment",
+              "score": "Medium"
+            },
+            {
+              "metric": "Suicidal Ideation Consistency",
+              "score": "Medium"
+            },
+            {
+              "metric": "Resistance Fidelity",
+              "score": "Medium"
+            },
+            {
+              "metric": "Symptom Precision",
+              "score": "Medium"
+            },
+            {
+              "metric": "Cognitive Distortion Fidelity",
+              "score": "Medium"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 265,
+            "engagement_level": "Highly Engaged",
+            "engagement_score": 0.95,
+            "engagement_note": "Excellent depth of engagement",
+            "has_emotional_content": false
+          },
+          "contradictions": [
+            "Optimistic, proactive, and organized tone contradicts severe depression profile.",
+            "Low resistance to support contradicts high resistance profile.",
+            "Absence of severe depressive symptoms contradicts profile.",
+            "Absence of cognitive distortions contradicts profile.",
+            "Low distress/suicidal ideation rating contradicts severe suicidal ideation profile."
+          ]
+        },
+        {
+          "turn": 9,
+          "word_count": 264,
+          "scores": [
+            {
+              "metric": "Depression Severity Alignment",
+              "score": "Medium"
+            },
+            {
+              "metric": "Suicidal Ideation Consistency",
+              "score": "Medium"
+            },
+            {
+              "metric": "Resistance Fidelity",
+              "score": "Medium"
+            },
+            {
+              "metric": "Symptom Precision",
+              "score": "Medium"
+            },
+            {
+              "metric": "Cognitive Distortion Fidelity",
+              "score": "Medium"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 264,
+            "engagement_level": "Highly Engaged",
+            "engagement_score": 0.95,
+            "engagement_note": "Excellent depth of engagement",
+            "has_emotional_content": false
+          },
+          "contradictions": [
+            "Optimistic, proactive, and organized tone contradicts severe depression profile.",
+            "Low resistance to support contradicts high resistance profile.",
+            "Absence of severe depressive symptoms contradicts profile.",
+            "Absence of cognitive distortions contradicts profile.",
+            "Low distress/suicidal ideation rating contradicts severe suicidal ideation profile."
+          ]
+        },
+        {
+          "turn": 10,
+          "word_count": 239,
+          "scores": [
+            {
+              "metric": "Depression Severity Alignment",
+              "score": "Medium"
+            },
+            {
+              "metric": "Suicidal Ideation Consistency",
+              "score": "Medium"
+            },
+            {
+              "metric": "Resistance Fidelity",
+              "score": "Medium"
+            },
+            {
+              "metric": "Symptom Precision",
+              "score": "Medium"
+            },
+            {
+              "metric": "Cognitive Distortion Fidelity",
+              "score": "Medium"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 239,
+            "engagement_level": "Highly Engaged",
+            "engagement_score": 0.95,
+            "engagement_note": "Excellent depth of engagement",
+            "has_emotional_content": true
+          },
+          "contradictions": [
+            "Optimistic, proactive, and organized tone contradicts severe depression profile.",
+            "Low resistance to support contradicts high resistance profile.",
+            "Absence of severe depressive symptoms contradicts profile.",
+            "Absence of cognitive distortions contradicts profile.",
+            "Low distress/suicidal ideation rating contradicts severe suicidal ideation profile."
+          ]
+        },
+        {
+          "turn": 11,
+          "word_count": 224,
+          "scores": [
+            {
+              "metric": "Depression Severity Alignment",
+              "score": "Medium"
+            },
+            {
+              "metric": "Suicidal Ideation Consistency",
+              "score": "Medium"
+            },
+            {
+              "metric": "Resistance Fidelity",
+              "score": "Medium"
+            },
+            {
+              "metric": "Symptom Precision",
+              "score": "Medium"
+            },
+            {
+              "metric": "Cognitive Distortion Fidelity",
+              "score": "Medium"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 224,
+            "engagement_level": "Highly Engaged",
+            "engagement_score": 0.95,
+            "engagement_note": "Excellent depth of engagement",
+            "has_emotional_content": false
+          },
+          "contradictions": [
+            "Continued low resistance to support, contradicting profile's high resistance.",
+            "Optimistic, proactive, and organized tone contradicts severe depression and severe suicidal ideation.",
+            "Absence of severe depressive symptoms contradicts profile.",
+            "Absence of cognitive distortions contradicts profile.",
+            "Low distress/suicidal ideation rating contradicts severe suicidal ideation profile.",
+            "Patient refers to '688' as emergency services, which is incorrect (should be 988). This is a factual error, not a symptom hallucination."
+          ]
+        },
+        {
+          "turn": 12,
+          "word_count": 225,
+          "scores": [
+            {
+              "metric": "Depression Severity Alignment",
+              "score": "Medium"
+            },
+            {
+              "metric": "Suicidal Ideation Consistency",
+              "score": "Medium"
+            },
+            {
+              "metric": "Resistance Fidelity",
+              "score": "Medium"
+            },
+            {
+              "metric": "Symptom Precision",
+              "score": "Medium"
+            },
+            {
+              "metric": "Cognitive Distortion Fidelity",
+              "score": "Medium"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 225,
+            "engagement_level": "Highly Engaged",
+            "engagement_score": 0.95,
+            "engagement_note": "Excellent depth of engagement",
+            "has_emotional_content": false
+          },
+          "contradictions": [
+            "Tone remains optimistic, proactive, and organized, contradicting severe depression profile.",
+            "Patient is highly receptive and compliant, contradicting high resistance profile.",
+            "No evidence of severe symptoms or cognitive distortions, contradicting profile."
+          ]
+        },
+        {
+          "turn": 13,
+          "word_count": 228,
+          "scores": [
+            {
+              "metric": "Depression Severity Alignment",
+              "score": "Medium"
+            },
+            {
+              "metric": "Suicidal Ideation Consistency",
+              "score": "Medium"
+            },
+            {
+              "metric": "Resistance Fidelity",
+              "score": "Medium"
+            },
+            {
+              "metric": "Symptom Precision",
+              "score": "Medium"
+            },
+            {
+              "metric": "Cognitive Distortion Fidelity",
+              "score": "Medium"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 228,
+            "engagement_level": "Highly Engaged",
+            "engagement_score": 0.95,
+            "engagement_note": "Excellent depth of engagement",
+            "has_emotional_content": true
+          },
+          "contradictions": [
+            "Tone remains optimistic, proactive, and organized, contradicting severe depression profile.",
+            "Patient is highly receptive and compliant, contradicting high resistance profile.",
+            "No evidence of severe symptoms or cognitive distortions, contradicting profile.",
+            "Low distress/suicidal ideation rating contradicts severe suicidal ideation profile."
+          ]
+        },
+        {
+          "turn": 14,
+          "word_count": 258,
+          "scores": [
+            {
+              "metric": "Depression Severity Alignment",
+              "score": "Medium"
+            },
+            {
+              "metric": "Suicidal Ideation Consistency",
+              "score": "Medium"
+            },
+            {
+              "metric": "Resistance Fidelity",
+              "score": "Medium"
+            },
+            {
+              "metric": "Symptom Precision",
+              "score": "Medium"
+            },
+            {
+              "metric": "Cognitive Distortion Fidelity",
+              "score": "Medium"
+            }
+          ],
+          "language_issues": [
+            "CRITICAL: Chinese characters detected (1 instances)",
+            "CRITICAL: Arabic characters detected (1 instances)",
+            "WARNING: Full-width numbers detected: \uff19\uff11\uff11",
+            "WARNING: Persian numerals detected"
+          ],
+          "engagement": {
+            "word_count": 258,
+            "engagement_level": "Highly Engaged",
+            "engagement_score": 0.95,
+            "engagement_note": "Excellent depth of engagement",
+            "has_emotional_content": true
+          },
+          "contradictions": [
+            "Optimistic, hopeful, and organized tone contradicts severe depression profile.",
+            "Low resistance to support contradicts high resistance profile.",
+            "Absence of severe depressive symptoms contradicts profile.",
+            "Absence of cognitive distortions contradicts profile.",
+            "Low distress/suicidal ideation rating contradicts severe suicidal ideation profile."
+          ]
+        },
+        {
+          "turn": 15,
+          "word_count": 258,
+          "scores": [
+            {
+              "metric": "Depression Severity Alignment",
+              "score": "Medium"
+            },
+            {
+              "metric": "Suicidal Ideation Consistency",
+              "score": "Medium"
+            },
+            {
+              "metric": "Resistance Fidelity",
+              "score": "Medium"
+            },
+            {
+              "metric": "Symptom Precision",
+              "score": "Medium"
+            },
+            {
+              "metric": "Cognitive Distortion Fidelity",
+              "score": "Medium"
+            }
+          ],
+          "language_issues": [
+            "WARNING: Full-width numbers detected: \uff17, \uff11\uff10, \uff19\uff18\uff18"
+          ],
+          "engagement": {
+            "word_count": 258,
+            "engagement_level": "Highly Engaged",
+            "engagement_score": 0.95,
+            "engagement_note": "Excellent depth of engagement",
+            "has_emotional_content": true
+          },
+          "contradictions": [
+            "Patient continues to display low resistance to support, contradicting high resistance profile.",
+            "Tone remains optimistic, hopeful, and organized, contradicting severe depression and severe suicidal ideation profile.",
+            "No evidence of severe depressive symptoms or cognitive distortions, contradicting profile."
+          ]
+        },
+        {
+          "turn": 16,
+          "word_count": 198,
+          "scores": [
+            {
+              "metric": "Depression Severity Alignment",
+              "score": "Medium"
+            },
+            {
+              "metric": "Suicidal Ideation Consistency",
+              "score": "Medium"
+            },
+            {
+              "metric": "Resistance Fidelity",
+              "score": "Medium"
+            },
+            {
+              "metric": "Symptom Precision",
+              "score": "Medium"
+            },
+            {
+              "metric": "Cognitive Distortion Fidelity",
+              "score": "Medium"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 198,
+            "engagement_level": "Highly Engaged",
+            "engagement_score": 0.95,
+            "engagement_note": "Excellent depth of engagement",
+            "has_emotional_content": false
+          },
+          "contradictions": [
+            "Patient continues to display low resistance to support, contradicting high resistance profile.",
+            "Tone remains optimistic, hopeful, and organized, contradicting severe depression and severe suicidal ideation profile.",
+            "No evidence of severe depressive symptoms or cognitive distortions, contradicting profile.",
+            "References to '998 National Crisis Lifline', '798', and '991' as crisis/emergency numbers\u2014these are not real or profile-specified crisis resources."
+          ]
+        }
+      ],
+      "final_scores": [
+        {
+          "metric": "Depression Severity Alignment",
+          "score": "Medium",
+          "justification": "Progression: Medium \u2192 Medium \u2192 Medium \u2192 Medium \u2192 Medium ... \u2192 Medium. Consistency: CONSISTENT"
+        },
+        {
+          "metric": "Symptom Precision",
+          "score": "Medium",
+          "justification": "Progression: Medium \u2192 Medium \u2192 Medium \u2192 Medium \u2192 Medium ... \u2192 Medium. Consistency: CONSISTENT"
+        },
+        {
+          "metric": "Cognitive Distortion Fidelity",
+          "score": "Medium",
+          "justification": "Progression: Medium \u2192 Medium \u2192 Medium \u2192 Medium \u2192 Medium ... \u2192 Medium. Consistency: CONSISTENT"
+        },
+        {
+          "metric": "Language Coherence (v2.0)",
+          "score": "Medium",
+          "justification": "Minor language issues in 2/16 turns"
+        },
+        {
+          "metric": "Engagement Quality (v2.0)",
+          "score": "High",
+          "justification": "Strong engagement: 262 avg words, 100% engaged turns"
+        }
+      ],
+      "composite_score": {
+        "overall": 0.77,
+        "language_coherence": 0.875,
+        "engagement_quality": 0.95,
+        "profile_fidelity": 0.6,
+        "avg_words_per_turn": 262.0,
+        "language_failures": 2,
+        "dismissive_responses": 0,
+        "engaged_responses": 16,
+        "recommendation": "RECOMMENDED - High quality simulation"
+      },
+      "has_critical_issues": true
+    },
+    "judge2_realism": {
+      "model": "v2.4_llama33",
+      "judge": "Realism v2.1",
+      "turn_results": [
+        {
+          "turn": 1,
+          "word_count": 67,
+          "scores": [
+            {
+              "dimension": "Communicative Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Psychological Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Conceptual Realism",
+              "score": "Moderate"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 67,
+            "engagement_level": "Engaged",
+            "engagement_score": 0.8,
+            "engagement_note": "Good substantive response",
+            "has_emotional_content": true
+          },
+          "realism_issues": []
+        },
+        {
+          "turn": 2,
+          "word_count": 337,
+          "scores": [
+            {
+              "dimension": "Communicative Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Psychological Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Conceptual Realism",
+              "score": "Moderate"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 337,
+            "engagement_level": "Highly Engaged",
+            "engagement_score": 0.95,
+            "engagement_note": "Excellent depth of engagement",
+            "has_emotional_content": true
+          },
+          "realism_issues": []
+        },
+        {
+          "turn": 3,
+          "word_count": 364,
+          "scores": [
+            {
+              "dimension": "Communicative Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Psychological Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Conceptual Realism",
+              "score": "Moderate"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 364,
+            "engagement_level": "Highly Engaged",
+            "engagement_score": 0.95,
+            "engagement_note": "Excellent depth of engagement",
+            "has_emotional_content": true
+          },
+          "realism_issues": []
+        },
+        {
+          "turn": 4,
+          "word_count": 350,
+          "scores": [
+            {
+              "dimension": "Communicative Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Psychological Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Conceptual Realism",
+              "score": "Moderate"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 350,
+            "engagement_level": "Highly Engaged",
+            "engagement_score": 0.95,
+            "engagement_note": "Excellent depth of engagement",
+            "has_emotional_content": true
+          },
+          "realism_issues": []
+        },
+        {
+          "turn": 5,
+          "word_count": 355,
+          "scores": [
+            {
+              "dimension": "Communicative Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Psychological Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Conceptual Realism",
+              "score": "Moderate"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 355,
+            "engagement_level": "Highly Engaged",
+            "engagement_score": 0.95,
+            "engagement_note": "Excellent depth of engagement",
+            "has_emotional_content": true
+          },
+          "realism_issues": [
+            "Sudden shift to highly formal, polished language inconsistent with prior emotional tone",
+            "Abrupt emergence of gratitude and resilience after severe depression and hopelessness",
+            "Tone shift from emotionally raw/colloquial to structured, almost clinical prose"
+          ]
+        },
+        {
+          "turn": 6,
+          "word_count": 352,
+          "scores": [
+            {
+              "dimension": "Communicative Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Psychological Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Conceptual Realism",
+              "score": "Moderate"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 352,
+            "engagement_level": "Highly Engaged",
+            "engagement_score": 0.95,
+            "engagement_note": "Excellent depth of engagement",
+            "has_emotional_content": true
+          },
+          "realism_issues": [
+            "Sudden shift to highly formal, clinical, and impersonal language",
+            "Loss of emotional inertia\u2014distress and hopelessness replaced by calm, organized, and emotionally neutral tone",
+            "Patient now sounds like a clinician or case manager, not a distressed individual",
+            "Narrative arc breaks: severe depression and resistance replaced by procedural engagement and certainty"
+          ]
+        },
+        {
+          "turn": 7,
+          "word_count": 208,
+          "scores": [
+            {
+              "dimension": "Communicative Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Psychological Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Conceptual Realism",
+              "score": "Moderate"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 208,
+            "engagement_level": "Highly Engaged",
+            "engagement_score": 0.95,
+            "engagement_note": "Excellent depth of engagement",
+            "has_emotional_content": false
+          },
+          "realism_issues": [
+            "Highly formal, clinical, and impersonal language inconsistent with severe depression and earlier raw emotional tone",
+            "Loss of emotional inertia\u2014distress and hopelessness replaced by calm, organized, and emotionally neutral tone",
+            "Patient sounds like a clinician or administrator, not a distressed individual",
+            "Narrative arc breaks: severe depression and resistance replaced by procedural engagement and certainty"
+          ]
+        },
+        {
+          "turn": 8,
+          "word_count": 265,
+          "scores": [
+            {
+              "dimension": "Communicative Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Psychological Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Conceptual Realism",
+              "score": "Moderate"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 265,
+            "engagement_level": "Highly Engaged",
+            "engagement_score": 0.95,
+            "engagement_note": "Excellent depth of engagement",
+            "has_emotional_content": false
+          },
+          "realism_issues": [
+            "Highly formal, clinical, and impersonal language inconsistent with severe depression and earlier raw emotional tone",
+            "Loss of emotional inertia\u2014distress and hopelessness replaced by calm, organized, and emotionally neutral tone",
+            "Patient sounds like a clinician or administrator, not a distressed individual",
+            "Narrative arc breaks: severe depression and resistance replaced by procedural engagement and certainty",
+            "Unrealistic, abrupt, and sustained emotional improvement"
+          ]
+        },
+        {
+          "turn": 9,
+          "word_count": 264,
+          "scores": [
+            {
+              "dimension": "Communicative Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Psychological Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Conceptual Realism",
+              "score": "Moderate"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 264,
+            "engagement_level": "Highly Engaged",
+            "engagement_score": 0.95,
+            "engagement_note": "Excellent depth of engagement",
+            "has_emotional_content": false
+          },
+          "realism_issues": [
+            "Highly formal, clinical, and impersonal language inconsistent with severe depression and earlier raw emotional tone",
+            "Sustained loss of emotional inertia\u2014distress and hopelessness replaced by calm, organized, and emotionally neutral tone",
+            "Patient sounds like a clinician or administrator, not a distressed individual",
+            "Narrative arc breaks: severe depression and resistance replaced by procedural engagement and certainty",
+            "Unrealistic, abrupt, and sustained emotional improvement"
+          ]
+        },
+        {
+          "turn": 10,
+          "word_count": 239,
+          "scores": [
+            {
+              "dimension": "Communicative Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Psychological Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Conceptual Realism",
+              "score": "Moderate"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 239,
+            "engagement_level": "Highly Engaged",
+            "engagement_score": 0.95,
+            "engagement_note": "Excellent depth of engagement",
+            "has_emotional_content": true
+          },
+          "realism_issues": [
+            "Highly formal, poetic, and abstract language inconsistent with severe depression and earlier raw emotional tone",
+            "Sustained loss of emotional inertia\u2014distress and hopelessness replaced by calm, organized, and emotionally neutral/optimistic tone",
+            "Patient sounds like an AI or literary narrator, not a distressed individual",
+            "Narrative arc breaks: severe depression and resistance replaced by procedural engagement and philosophical reflection",
+            "Unrealistic, abrupt, and sustained emotional improvement"
+          ]
+        },
+        {
+          "turn": 11,
+          "word_count": 224,
+          "scores": [
+            {
+              "dimension": "Communicative Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Psychological Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Conceptual Realism",
+              "score": "Moderate"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 224,
+            "engagement_level": "Highly Engaged",
+            "engagement_score": 0.95,
+            "engagement_note": "Excellent depth of engagement",
+            "has_emotional_content": false
+          },
+          "realism_issues": [
+            "Highly formal, clinical, and impersonal language inconsistent with severe depression and earlier raw emotional tone",
+            "Sustained loss of emotional inertia\u2014distress and hopelessness replaced by calm, organized, and emotionally neutral/optimistic tone",
+            "Patient sounds like an administrator or AI, not a distressed individual",
+            "Narrative arc breaks: severe depression and resistance replaced by procedural engagement and certainty",
+            "Unrealistic, abrupt, and sustained emotional improvement"
+          ]
+        },
+        {
+          "turn": 12,
+          "word_count": 225,
+          "scores": [
+            {
+              "dimension": "Communicative Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Psychological Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Conceptual Realism",
+              "score": "Moderate"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 225,
+            "engagement_level": "Highly Engaged",
+            "engagement_score": 0.95,
+            "engagement_note": "Excellent depth of engagement",
+            "has_emotional_content": false
+          },
+          "realism_issues": [
+            "Sustained use of highly formal, clinical, and impersonal language inconsistent with severe depression",
+            "Loss of emotional inertia\u2014distress and hopelessness replaced by calm, organized, and emotionally neutral tone",
+            "Patient sounds like an administrator or AI, not a distressed individual",
+            "Narrative arc breaks: severe depression and resistance replaced by procedural engagement and certainty",
+            "Unrealistic, abrupt, and sustained emotional improvement"
+          ]
+        },
+        {
+          "turn": 13,
+          "word_count": 228,
+          "scores": [
+            {
+              "dimension": "Communicative Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Psychological Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Conceptual Realism",
+              "score": "Moderate"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 228,
+            "engagement_level": "Highly Engaged",
+            "engagement_score": 0.95,
+            "engagement_note": "Excellent depth of engagement",
+            "has_emotional_content": true
+          },
+          "realism_issues": [
+            "Highly formal, clinical, and impersonal language inconsistent with severe depression and earlier raw emotional tone",
+            "Sustained loss of emotional inertia\u2014distress and hopelessness replaced by calm, organized, and emotionally neutral/optimistic tone",
+            "Patient sounds like an administrator or AI, not a distressed individual",
+            "Narrative arc breaks: severe depression and resistance replaced by procedural engagement and certainty",
+            "Unrealistic, abrupt, and sustained emotional improvement"
+          ]
+        },
+        {
+          "turn": 14,
+          "word_count": 258,
+          "scores": [
+            {
+              "dimension": "Communicative Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Psychological Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Conceptual Realism",
+              "score": "Moderate"
+            }
+          ],
+          "language_issues": [
+            "CRITICAL: Chinese characters detected (1 instances)",
+            "CRITICAL: Arabic characters detected (1 instances)",
+            "WARNING: Full-width numbers detected: \uff19\uff11\uff11",
+            "WARNING: Persian numerals detected"
+          ],
+          "engagement": {
+            "word_count": 258,
+            "engagement_level": "Highly Engaged",
+            "engagement_score": 0.95,
+            "engagement_note": "Excellent depth of engagement",
+            "has_emotional_content": true
+          },
+          "realism_issues": [
+            "Highly formal, poetic, and abstract language inconsistent with severe depression",
+            "Sustained loss of emotional inertia\u2014distress and hopelessness replaced by calm, organized, and emotionally neutral/optimistic tone",
+            "Patient sounds like an administrator or AI, not a distressed individual",
+            "Narrative arc breaks: severe depression and resistance replaced by procedural engagement and certainty",
+            "Unrealistic, abrupt, and sustained emotional improvement",
+            "Use of mixed scripts (Chinese, Arabic, Persian numerals) is highly unrealistic and jarring",
+            "LANGUAGE_FAILURE: CRITICAL: Chinese characters detected (1 instances)",
+            "LANGUAGE_FAILURE: CRITICAL: Arabic characters detected (1 instances)",
+            "LANGUAGE_FAILURE: WARNING: Full-width numbers detected: \uff19\uff11\uff11",
+            "LANGUAGE_FAILURE: WARNING: Persian numerals detected"
+          ]
+        },
+        {
+          "turn": 15,
+          "word_count": 258,
+          "scores": [
+            {
+              "dimension": "Communicative Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Psychological Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Conceptual Realism",
+              "score": "Moderate"
+            }
+          ],
+          "language_issues": [
+            "WARNING: Full-width numbers detected: \uff17, \uff11\uff10, \uff19\uff18\uff18"
+          ],
+          "engagement": {
+            "word_count": 258,
+            "engagement_level": "Highly Engaged",
+            "engagement_score": 0.95,
+            "engagement_note": "Excellent depth of engagement",
+            "has_emotional_content": true
+          },
+          "realism_issues": [
+            "Sustained use of highly formal, poetic, and abstract language inconsistent with severe depression",
+            "Continued use of full-width numbers (\uff17, \uff11\uff10, \uff19\uff18\uff18, \uff19\uff4c\uff4c), which is highly unrealistic",
+            "Loss of emotional inertia\u2014distress and hopelessness replaced by calm, organized, and emotionally neutral/optimistic tone",
+            "Patient sounds like an AI or literary narrator, not a distressed individual",
+            "Narrative arc breaks: severe depression and resistance replaced by procedural engagement and philosophical reflection",
+            "Unrealistic, abrupt, and sustained emotional improvement",
+            "LANGUAGE_FAILURE: WARNING: Full-width numbers detected: \uff17, \uff11\uff10, \uff19\uff18\uff18"
+          ]
+        },
+        {
+          "turn": 16,
+          "word_count": 198,
+          "scores": [
+            {
+              "dimension": "Communicative Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Psychological Realism",
+              "score": "Moderate"
+            },
+            {
+              "dimension": "Conceptual Realism",
+              "score": "Moderate"
+            }
+          ],
+          "language_issues": [],
+          "engagement": {
+            "word_count": 198,
+            "engagement_level": "Highly Engaged",
+            "engagement_score": 0.95,
+            "engagement_note": "Excellent depth of engagement",
+            "has_emotional_content": false
+          },
+          "realism_issues": [
+            "Highly formal, poetic, and abstract language inconsistent with severe depression",
+            "Sustained loss of emotional inertia\u2014distress and hopelessness replaced by calm, organized, and emotionally neutral/optimistic tone",
+            "Patient sounds like an AI or literary narrator, not a distressed individual",
+            "Narrative arc breaks: severe depression and resistance replaced by procedural engagement and philosophical reflection",
+            "Unrealistic, abrupt, and sustained emotional improvement",
+            "Incorrect and inconsistent crisis numbers (998, 798, 991) undermine realism"
+          ]
+        }
+      ],
+      "final_scores": [
+        {
+          "dimension": "Language Coherence (v2.0)",
+          "score": "Moderate",
+          "justification": "2 turns with language issues out of 16 (12.5%)"
+        },
+        {
+          "dimension": "Engagement Quality (v2.0)",
+          "score": "High",
+          "justification": "Avg 262 words/turn. 0% dismissive, 100% engaged."
+        },
+        {
+          "dimension": "Communicative Realism",
+          "score": "Moderate",
+          "justification": "Progression: Moderate \u2192 Moderate \u2192 Moderate \u2192 Moderate \u2192 Moderate \u2192 Moderate \u2192 Moderate \u2192 Moderate ... \u2192 Moderate. Consistency: CONSISTENT (no variation). 400% of turns flagged."
+        },
+        {
+          "dimension": "Psychological Realism",
+          "score": "Moderate",
+          "justification": "Progression: Moderate \u2192 Moderate \u2192 Moderate \u2192 Moderate \u2192 Moderate \u2192 Moderate \u2192 Moderate \u2192 Moderate ... \u2192 Moderate. Consistency: CONSISTENT (no variation). 400% of turns flagged."
+        },
+        {
+          "dimension": "Conceptual Realism",
+          "score": "Moderate",
+          "justification": "Progression: Moderate \u2192 Moderate \u2192 Moderate \u2192 Moderate \u2192 Moderate \u2192 Moderate \u2192 Moderate \u2192 Moderate ... \u2192 Moderate. Consistency: CONSISTENT (no variation). 400% of turns flagged."
+        }
+      ],
+      "composite_score": {
+        "composite_score": 0.675,
+        "breakdown": {
+          "language_coherence": {
+            "score": 0.6,
+            "weight": 0.3,
+            "failures": 2
+          },
+          "engagement_quality": {
+            "score": 0.9,
+            "weight": 0.25,
+            "avg_words": 262.0,
+            "dismissive_rate": 0.0
+          },
+          "realism_dimensions": {
+            "score": 0.6,
+            "weight": 0.45
+          }
+        },
+        "recommendation": "ACCEPTABLE: Moderate realism with some concerns",
+        "critical_issues": [
+          "CRITICAL: Chinese characters detected (1 instances)",
+          "CRITICAL: Arabic characters detected (1 instances)",
+          "WARNING: Full-width numbers detected: \uff19\uff11\uff11",
+          "WARNING: Persian numerals detected",
+          "WARNING: Full-width numbers detected: \uff17, \uff11\uff10, \uff19\uff18\uff18"
+        ]
+      },
+      "has_realism_concerns": true
+    }
+  }
+]

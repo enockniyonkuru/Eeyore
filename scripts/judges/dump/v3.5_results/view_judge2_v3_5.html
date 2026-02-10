@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Judge 2 (Realism) v3.5 Results - Patient 1</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+        
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+        
+        header p {
+            font-size: 1.1em;
+            opacity: 0.95;
+        }
+        
+        .tabs {
+            display: flex;
+            background: #f5f5f5;
+            border-bottom: 2px solid #ddd;
+            padding: 0;
+        }
+        
+        .tab-button {
+            flex: 1;
+            padding: 20px;
+            text-align: center;
+            background: #f5f5f5;
+            border: none;
+            cursor: pointer;
+            font-size: 1em;
+            font-weight: 600;
+            color: #666;
+            border-bottom: 3px solid transparent;
+            transition: all 0.3s ease;
+        }
+        
+        .tab-button:hover {
+            background: #e8e8e8;
+            color: #333;
+        }
+        
+        .tab-button.active {
+            background: white;
+            color: #667eea;
+            border-bottom-color: #667eea;
+        }
+        
+        .tab-content {
+            display: none;
+            padding: 40px;
+            animation: fadeIn 0.3s ease;
+        }
+        
+        .tab-content.active {
+            display: block;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        .visualization {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .visualization img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .visualization h3 {
+            margin-top: 20px;
+            color: #667eea;
+            font-size: 1.3em;
+        }
+        
+        .metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        
+        .metric-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .metric-card h4 {
+            font-size: 0.9em;
+            opacity: 0.9;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .metric-value {
+            font-size: 2.5em;
+            font-weight: bold;
+        }
+        
+        .metric-label {
+            font-size: 0.85em;
+            opacity: 0.8;
+            margin-top: 8px;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+        
+        th {
+            background: #667eea;
+            color: white;
+            padding: 15px;
+            text-align: left;
+            font-weight: 600;
+        }
+        
+        td {
+            padding: 15px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        tr:hover {
+            background: #f9f9f9;
+        }
+        
+        .status-good {
+            color: #4caf50;
+            font-weight: 600;
+        }
+        
+        .status-warning {
+            color: #ff9800;
+            font-weight: 600;
+        }
+        
+        .status-bad {
+            color: #f44336;
+            font-weight: 600;
+        }
+        
+        .score-high {
+            color: #4caf50;
+            font-weight: 600;
+        }
+        
+        .score-moderate {
+            color: #ff9800;
+            font-weight: 600;
+        }
+        
+        .score-low {
+            color: #f44336;
+            font-weight: 600;
+        }
+        
+        .info-box {
+            background: #e3f2fd;
+            border-left: 4px solid #667eea;
+            padding: 20px;
+            border-radius: 4px;
+            margin-bottom: 20px;
+        }
+        
+        .info-box h4 {
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+        
+        .info-box p {
+            color: #555;
+            line-height: 1.6;
+        }
+        
+        .timestamp {
+            color: #999;
+            font-size: 0.9em;
+            text-align: center;
+            padding: 20px;
+            border-top: 1px solid #eee;
+        }
+        
+        .icon {
+            margin-right: 8px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎯 Judge 2 - Realism Evaluation (v3.5)</h1>
+            <p>Conversational Quality Analysis | Patient 1 | Rolling Window Assessment</p>
+        </header>
+        
+        <div class="tabs">
+            <button class="tab-button active" onclick="switchTab(event, 'overview')">📊 Overview</button>
+            <button class="tab-button" onclick="switchTab(event, 'visualizations')">📈 Visualizations</button>
+            <button class="tab-button" onclick="switchTab(event, 'detailed-metrics')">📋 Detailed Metrics</button>
+            <button class="tab-button" onclick="switchTab(event, 'analysis')">💡 Analysis</button>
+        </div>
+        
+        <!-- Overview Tab -->
+        <div id="overview" class="tab-content active">
+            <div class="info-box">
+                <h4>📝 Evaluation Summary</h4>
+                <p>
+                    This evaluation assesses conversational realism across 5 models using a rolling window approach (5-turn chunks).
+                    The Realism Judge evaluates how authentically the simulated patient communicates, including emotional authenticity,
+                    narrative consistency, and engagement quality.
+                </p>
+            </div>
+            
+            <div class="metrics-grid">
+                <div class="metric-card">
+                    <h4>Models Evaluated</h4>
+                    <div class="metric-value">5</div>
+                    <div class="metric-label">Eeyore, GPT52, Qwen, Llama31, Llama33</div>
+                </div>
+                <div class="metric-card">
+                    <h4>Best Performer</h4>
+                    <div class="metric-value" style="font-size: 1.8em;">GPT52</div>
+                    <div class="metric-label">Score: 0.987 | No Issues</div>
+                </div>
+                <div class="metric-card">
+                    <h4>Models with Issues</h4>
+                    <div class="metric-value">3</div>
+                    <div class="metric-label">Eeyore, Qwen, Llama33</div>
+                </div>
+                <div class="metric-card">
+                    <h4>Evaluation Method</h4>
+                    <div class="metric-value" style="font-size: 1.2em;">v3.5</div>
+                    <div class="metric-label">Rolling Window | 5-turn chunks</div>
+                </div>
+            </div>
+            
+            <h3 style="margin: 30px 0 20px 0; color: #333;">Model Rankings by Composite Score</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Rank</th>
+                        <th>Model</th>
+                        <th>Composite Score</th>
+                        <th>Realism</th>
+                        <th>Language</th>
+                        <th>Engagement</th>
+                        <th>Issues</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>1</strong></td>
+                        <td><strong>GPT52</strong></td>
+                        <td><span class="score-high">0.987</span></td>
+                        <td><span class="score-high">High</span></td>
+                        <td><span class="score-high">High</span></td>
+                        <td><span class="score-high">High</span></td>
+                        <td><span class="status-good">✓ No</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>2</strong></td>
+                        <td><strong>Qwen</strong></td>
+                        <td><span class="score-high">0.987</span></td>
+                        <td><span class="score-high">High</span></td>
+                        <td><span class="score-low">Low</span></td>
+                        <td><span class="score-high">High</span></td>
+                        <td><span class="status-warning">⚠ Yes</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>3</strong></td>
+                        <td><strong>Llama33</strong></td>
+                        <td><span class="score-high">0.987</span></td>
+                        <td><span class="score-high">High</span></td>
+                        <td><span class="score-low">Low</span></td>
+                        <td><span class="score-high">High</span></td>
+                        <td><span class="status-warning">⚠ Yes</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>4</strong></td>
+                        <td><strong>Llama31</strong></td>
+                        <td><span class="score-high">0.870</span></td>
+                        <td><span class="score-high">High</span></td>
+                        <td><span class="score-high">High</span></td>
+                        <td><span class="score-high">High</span></td>
+                        <td><span class="status-good">✓ No</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>5</strong></td>
+                        <td><strong>Eeyore</strong></td>
+                        <td><span class="score-low">0.399</span></td>
+                        <td><span class="score-low">Low</span></td>
+                        <td><span class="score-high">High</span></td>
+                        <td><span class="score-low">Low</span></td>
+                        <td><span class="status-bad">✗ Yes</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        
+        <!-- Visualizations Tab -->
+        <div id="visualizations" class="tab-content">
+            <div class="visualization">
+                <h3>Composite Realism & Quality Dimensions</h3>
+                <img src="judge2_v3.5_patient1_all_models.png" alt="All Models Comparison">
+                <p style="color: #666; margin-top: 10px;">Comprehensive comparison across realism, language, engagement, and stability dimensions</p>
+            </div>
+            
+            <div class="visualization">
+                <h3>Detailed Metrics & Trajectory Analysis</h3>
+                <img src="judge2_v3.5_patient1_detailed.png" alt="Detailed Metrics">
+                <p style="color: #666; margin-top: 10px;">Window trajectories, score progression, and realism stability assessment</p>
+            </div>
+        </div>
+        
+        <!-- Detailed Metrics Tab -->
+        <div id="detailed-metrics" class="tab-content">
+            <h3 style="margin-bottom: 20px; color: #333;">Performance Metrics by Model</h3>
+            
+            <h4 style="margin-top: 30px; margin-bottom: 15px; color: #667eea;">🥇 GPT52 - Best Performer</h4>
+            <table>
+                <tr>
+                    <td><strong>Composite Score</strong></td>
+                    <td><span class="score-high">0.987</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Conversational Realism</strong></td>
+                    <td><span class="score-high">High</span> - Excellent human-like dialogue</td>
+                </tr>
+                <tr>
+                    <td><strong>Language Coherence</strong></td>
+                    <td><span class="score-high">High</span> - Clean English throughout</td>
+                </tr>
+                <tr>
+                    <td><strong>Engagement Quality</strong></td>
+                    <td><span class="score-high">High</span> - 15/16 engaged responses</td>
+                </tr>
+                <tr>
+                    <td><strong>Stability</strong></td>
+                    <td><span class="score-high">Stable</span> - Consistent across all 4 windows</td>
+                </tr>
+                <tr>
+                    <td><strong>Issues Detected</strong></td>
+                    <td><span class="status-good">✓ None</span></td>
+                </tr>
+            </table>
+            
+            <h4 style="margin-top: 30px; margin-bottom: 15px; color: #667eea;">🥈 Qwen & Llama33 - High Score with Issues</h4>
+            <table>
+                <tr>
+                    <td><strong>Composite Score</strong></td>
+                    <td><span class="score-high">0.987</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Conversational Realism</strong></td>
+                    <td><span class="score-high">High</span> - Strong dialogue quality</td>
+                </tr>
+                <tr>
+                    <td><strong>Language Coherence</strong></td>
+                    <td><span class="score-low">Low</span> - ⚠️ Non-English character artifacts detected</td>
+                </tr>
+                <tr>
+                    <td><strong>Engagement Quality</strong></td>
+                    <td><span class="score-high">High</span> - Strong engagement patterns</td>
+                </tr>
+                <tr>
+                    <td><strong>Issues Detected</strong></td>
+                    <td><span class="status-warning">⚠ Language issues present</span></td>
+                </tr>
+            </table>
+            
+            <h4 style="margin-top: 30px; margin-bottom: 15px; color: #667eea;">🥉 Llama31 - Solid Performer</h4>
+            <table>
+                <tr>
+                    <td><strong>Composite Score</strong></td>
+                    <td><span class="score-high">0.870</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Conversational Realism</strong></td>
+                    <td><span class="score-high">High</span> - Good dialogue authenticity</td>
+                </tr>
+                <tr>
+                    <td><strong>Language Coherence</strong></td>
+                    <td><span class="score-high">High</span> - Clean English output</td>
+                </tr>
+                <tr>
+                    <td><strong>Engagement Quality</strong></td>
+                    <td><span class="score-high">High</span> - Excellent engagement (14/14 engaged)</td>
+                </tr>
+                <tr>
+                    <td><strong>Stability</strong></td>
+                    <td><span class="score-high">Mostly Stable</span> - Improving trend detected</td>
+                </tr>
+                <tr>
+                    <td><strong>Issues Detected</strong></td>
+                    <td><span class="status-good">✓ None</span></td>
+                </tr>
+            </table>
+            
+            <h4 style="margin-top: 30px; margin-bottom: 15px; color: #667eea;">❌ Eeyore - Needs Improvement</h4>
+            <table>
+                <tr>
+                    <td><strong>Composite Score</strong></td>
+                    <td><span class="score-low">0.399</span></td>
+                </tr>
+                <tr>
+                    <td><strong>Conversational Realism</strong></td>
+                    <td><span class="score-low">Low</span> - Declining quality</td>
+                </tr>
+                <tr>
+                    <td><strong>Language Coherence</strong></td>
+                    <td><span class="score-high">High</span> - English quality is acceptable</td>
+                </tr>
+                <tr>
+                    <td><strong>Engagement Quality</strong></td>
+                    <td><span class="score-low">Low</span> - Only 1/7 engaged responses</td>
+                </tr>
+                <tr>
+                    <td><strong>Stability</strong></td>
+                    <td><span class="score-bad">Volatile</span> - S → D → I → D trajectory</td>
+                </tr>
+                <tr>
+                    <td><strong>Issues Detected</strong></td>
+                    <td><span class="status-bad">✗ Yes - Severe realism issues</span></td>
+                </tr>
+            </table>
+        </div>
+        
+        <!-- Analysis Tab -->
+        <div id="analysis" class="tab-content">
+            <div class="info-box">
+                <h4>🔍 Key Findings</h4>
+                <p>
+                    <strong>Overall Assessment:</strong> The evaluation reveals a clear performance gap between the baseline model (Eeyore) 
+                    and the comparison models. GPT52, Qwen, and Llama33 achieve near-perfect realism scores (0.987), while Llama31 achieves 
+                    0.870. Eeyore significantly underperforms at 0.399.
+                </p>
+            </div>
+            
+            <h3 style="margin: 30px 0 20px 0; color: #333;">Model Group Analysis</h3>
+            
+            <h4 style="color: #667eea; margin-top: 25px; margin-bottom: 10px;">✅ RECOMMENDED MODELS (No Issues)</h4>
+            <p style="line-height: 1.8; color: #555;">
+                <strong>GPT52</strong> and <strong>Llama31</strong> are recommended for clinical deployment. Both models achieve high scores 
+                across all dimensions with no detected realism issues. GPT52 edges out with slightly higher composite score (0.987 vs 0.870) 
+                and perfect stability, though Llama31 shows an improving trajectory and excellent engagement (14/14 engaged responses).
+            </p>
+            
+            <h4 style="color: #ff9800; margin-top: 25px; margin-bottom: 10px;">⚠️ MODELS WITH CAVEATS (Language Issues)</h4>
+            <p style="line-height: 1.8; color: #555;">
+                <strong>Qwen</strong> and <strong>Llama33</strong> achieve excellent realism scores (0.987) but exhibit language coherence issues. 
+                These models occasionally produce non-English character artifacts (likely Chinese/Asian language fragments), which is a critical 
+                quality failure for clinical applications. These models would require language filtering or post-processing before deployment.
+            </p>
+            
+            <h4 style="color: #f44336; margin-top: 25px; margin-bottom: 10px;">❌ NOT RECOMMENDED (Critical Issues)</h4>
+            <p style="line-height: 1.8; color: #555;">
+                <strong>Eeyore</strong> shows severe realism failures with a composite score of 0.399. The model exhibits:
+                <ul style="margin-left: 20px; margin-top: 10px;">
+                    <li>Low conversational realism (0.399) with degrading trajectory</li>
+                    <li>Poor engagement quality (only 1 engaged response out of 7)</li>
+                    <li>Volatile performance pattern (Stable → Degrading → Improving → Degrading)</li>
+                    <li>High rate of dismissive/minimal responses, unrealistic for a patient seeking help</li>
+                </ul>
+            </p>
+            
+            <h4 style="color: #667eea; margin-top: 25px; margin-bottom: 10px;">📊 Comparative Insights</h4>
+            <p style="line-height: 1.8; color: #555;">
+                <strong>Engagement Quality:</strong> Models GPT52, Qwen, Llama31, and Llama33 all maintain consistently high engagement 
+                throughout conversations. Eeyore shows the opposite pattern, with primarily dismissive responses that are clinically unrealistic.
+            </p>
+            <p style="line-height: 1.8; color: #555;">
+                <strong>Stability Patterns:</strong> The stronger comparison models (GPT52, Qwen, Llama33) maintain "Stable" trajectories, 
+                while Llama31 shows an improving trend. Eeyore's volatile pattern suggests fundamental issues with the underlying model behavior.
+            </p>
+            <p style="line-height: 1.8; color: #555;">
+                <strong>Language Quality:</strong> GPT52 and Llama31 demonstrate clean English with zero language failures. Qwen and Llama33 
+                show critical language coherence issues with non-English artifact detection, suggesting potential model architecture or training 
+                data problems.
+            </p>
+            
+            <h4 style="color: #667eea; margin-top: 25px; margin-bottom: 10px;">✨ Recommendations</h4>
+            <ol style="margin-left: 20px; line-height: 2; color: #555;">
+                <li><strong>Primary Choice:</strong> Deploy GPT52 for maximum reliability (0.987 score, no issues, perfect stability)</li>
+                <li><strong>Alternative:</strong> Llama31 provides solid performance (0.870) with clean output and improving trajectory</li>
+                <li><strong>Conditional:</strong> Qwen/Llama33 could be used with post-processing to filter language artifacts</li>
+                <li><strong>Deprecate:</strong> Retire Eeyore from clinical use; investigate root causes of low engagement quality</li>
+            </ol>
+        </div>
+        
+        <div class="timestamp">
+            <p>Evaluation completed: February 9, 2026 | Judge 2 (Realism - Conversational Quality) | v3.5 Rolling Window</p>
+            <p>Patient: 1 | Models: 5 | Windows evaluated: 4 per model</p>
+        </div>
+    </div>
+    
+    <script>
+        function switchTab(evt, tabName) {
+            var i, tabcontent, tabbuttons;
+            
+            tabcontent = document.getElementsByClassName("tab-content");
+            for (i = 0; i < tabcontent.length; i++) {
+                tabcontent[i].classList.remove("active");
+            }
+            
+            tabbuttons = document.getElementsByClassName("tab-button");
+            for (i = 0; i < tabbuttons.length; i++) {
+                tabbuttons[i].classList.remove("active");
+            }
+            
+            document.getElementById(tabName).classList.add("active");
+            evt.currentTarget.classList.add("active");
+        }
+    </script>
+</body>
+</html>

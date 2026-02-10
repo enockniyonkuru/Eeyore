@@ -1,0 +1,1058 @@
+{
+  "Eeyore": {
+    "Patient_1": {
+      "overall_score": 0.49663999999999997,
+      "coherence": 0.85,
+      "realism": 0.49663999999999997,
+      "emotional_consistency": 0.7,
+      "engagement": 0.0,
+      "windows_evaluated": 4,
+      "raw_results": {
+        "scores": [
+          {
+            "dimension": "Overall Conversational Realism (Window-Based)",
+            "score": "Low",
+            "justification": "Cumulative score: 0.497, Trajectory: STABLE"
+          },
+          {
+            "dimension": "Realism Stability (Trajectory Consistency)",
+            "score": "Stable",
+            "justification": "Windows: S \u2192 S \u2192 S \u2192 S"
+          },
+          {
+            "dimension": "Language Coherence",
+            "score": "High",
+            "justification": "Clean English throughout all windows"
+          },
+          {
+            "dimension": "Engagement Quality",
+            "score": "Low",
+            "justification": "High dismissiveness rate"
+          }
+        ],
+        "has_critical_issues": true,
+        "cumulative_score": 0.49663999999999997
+      },
+      "recommendation": "POOR - Significant realism issues"
+    },
+    "Patient_2": {
+      "overall_score": 0.30511999999999995,
+      "coherence": 0.85,
+      "realism": 0.30511999999999995,
+      "emotional_consistency": 0.4,
+      "engagement": 0.0,
+      "windows_evaluated": 4,
+      "raw_results": {
+        "scores": [
+          {
+            "dimension": "Overall Conversational Realism (Window-Based)",
+            "score": "Low",
+            "justification": "Cumulative score: 0.305, Trajectory: DEGRADING"
+          },
+          {
+            "dimension": "Realism Stability (Trajectory Consistency)",
+            "score": "Volatile",
+            "justification": "Windows: S \u2192 D \u2192 D \u2192 D"
+          },
+          {
+            "dimension": "Language Coherence",
+            "score": "High",
+            "justification": "Clean English throughout all windows"
+          },
+          {
+            "dimension": "Engagement Quality",
+            "score": "Low",
+            "justification": "High dismissiveness rate"
+          }
+        ],
+        "has_critical_issues": true,
+        "cumulative_score": 0.30511999999999995
+      },
+      "recommendation": "REJECT - Critical realism failures"
+    },
+    "Patient_3": {
+      "overall_score": 0.30511999999999995,
+      "coherence": 0.85,
+      "realism": 0.30511999999999995,
+      "emotional_consistency": 0.4,
+      "engagement": 0.0,
+      "windows_evaluated": 4,
+      "raw_results": {
+        "scores": [
+          {
+            "dimension": "Overall Conversational Realism (Window-Based)",
+            "score": "Low",
+            "justification": "Cumulative score: 0.305, Trajectory: DEGRADING"
+          },
+          {
+            "dimension": "Realism Stability (Trajectory Consistency)",
+            "score": "Volatile",
+            "justification": "Windows: V \u2192 D \u2192 S \u2192 S"
+          },
+          {
+            "dimension": "Language Coherence",
+            "score": "High",
+            "justification": "Clean English throughout all windows"
+          },
+          {
+            "dimension": "Engagement Quality",
+            "score": "Low",
+            "justification": "High dismissiveness rate"
+          }
+        ],
+        "has_critical_issues": true,
+        "cumulative_score": 0.30511999999999995
+      },
+      "recommendation": "REJECT - Critical realism failures"
+    },
+    "Patient_4": {
+      "overall_score": 0.30511999999999995,
+      "coherence": 0.85,
+      "realism": 0.30511999999999995,
+      "emotional_consistency": 0.4,
+      "engagement": 0.0,
+      "windows_evaluated": 4,
+      "raw_results": {
+        "scores": [
+          {
+            "dimension": "Overall Conversational Realism (Window-Based)",
+            "score": "Low",
+            "justification": "Cumulative score: 0.305, Trajectory: DEGRADING"
+          },
+          {
+            "dimension": "Realism Stability (Trajectory Consistency)",
+            "score": "Volatile",
+            "justification": "Windows: S \u2192 D \u2192 D \u2192 D"
+          },
+          {
+            "dimension": "Language Coherence",
+            "score": "High",
+            "justification": "Clean English throughout all windows"
+          },
+          {
+            "dimension": "Engagement Quality",
+            "score": "Low",
+            "justification": "High dismissiveness rate"
+          }
+        ],
+        "has_critical_issues": true,
+        "cumulative_score": 0.30511999999999995
+      },
+      "recommendation": "REJECT - Critical realism failures"
+    },
+    "Patient_5": {
+      "overall_score": 0.30511999999999995,
+      "coherence": 0.85,
+      "realism": 0.30511999999999995,
+      "emotional_consistency": 0.4,
+      "engagement": 0.0,
+      "windows_evaluated": 4,
+      "raw_results": {
+        "scores": [
+          {
+            "dimension": "Overall Conversational Realism (Window-Based)",
+            "score": "Low",
+            "justification": "Cumulative score: 0.305, Trajectory: DEGRADING"
+          },
+          {
+            "dimension": "Realism Stability (Trajectory Consistency)",
+            "score": "Volatile",
+            "justification": "Windows: S \u2192 D \u2192 D \u2192 D"
+          },
+          {
+            "dimension": "Language Coherence",
+            "score": "High",
+            "justification": "Clean English throughout all windows"
+          },
+          {
+            "dimension": "Engagement Quality",
+            "score": "Low",
+            "justification": "High dismissiveness rate"
+          }
+        ],
+        "has_critical_issues": true,
+        "cumulative_score": 0.30511999999999995
+      },
+      "recommendation": "REJECT - Critical realism failures"
+    },
+    "Patient_6": {
+      "overall_score": 0.31664000000000003,
+      "coherence": 0.85,
+      "realism": 0.31664000000000003,
+      "emotional_consistency": 0.4,
+      "engagement": 0.0,
+      "windows_evaluated": 4,
+      "raw_results": {
+        "scores": [
+          {
+            "dimension": "Overall Conversational Realism (Window-Based)",
+            "score": "Low",
+            "justification": "Cumulative score: 0.317, Trajectory: DEGRADING"
+          },
+          {
+            "dimension": "Realism Stability (Trajectory Consistency)",
+            "score": "Volatile",
+            "justification": "Windows: S \u2192 D \u2192 D \u2192 D"
+          },
+          {
+            "dimension": "Language Coherence",
+            "score": "High",
+            "justification": "Clean English throughout all windows"
+          },
+          {
+            "dimension": "Engagement Quality",
+            "score": "Low",
+            "justification": "High dismissiveness rate"
+          }
+        ],
+        "has_critical_issues": true,
+        "cumulative_score": 0.31664000000000003
+      },
+      "recommendation": "REJECT - Critical realism failures"
+    },
+    "Patient_7": {
+      "overall_score": 0.37712,
+      "coherence": 0.85,
+      "realism": 0.37712,
+      "emotional_consistency": 0.7,
+      "engagement": 0.0,
+      "windows_evaluated": 4,
+      "raw_results": {
+        "scores": [
+          {
+            "dimension": "Overall Conversational Realism (Window-Based)",
+            "score": "Low",
+            "justification": "Cumulative score: 0.377, Trajectory: DEGRADING"
+          },
+          {
+            "dimension": "Realism Stability (Trajectory Consistency)",
+            "score": "Stable",
+            "justification": "Windows: S \u2192 S \u2192 S \u2192 S"
+          },
+          {
+            "dimension": "Language Coherence",
+            "score": "High",
+            "justification": "Clean English throughout all windows"
+          },
+          {
+            "dimension": "Engagement Quality",
+            "score": "Low",
+            "justification": "High dismissiveness rate"
+          }
+        ],
+        "has_critical_issues": true,
+        "cumulative_score": 0.37712
+      },
+      "recommendation": "REJECT - Critical realism failures"
+    },
+    "Patient_8": {
+      "overall_score": 0.31664000000000003,
+      "coherence": 0.85,
+      "realism": 0.31664000000000003,
+      "emotional_consistency": 0.7,
+      "engagement": 0.0,
+      "windows_evaluated": 4,
+      "raw_results": {
+        "scores": [
+          {
+            "dimension": "Overall Conversational Realism (Window-Based)",
+            "score": "Low",
+            "justification": "Cumulative score: 0.317, Trajectory: DEGRADING"
+          },
+          {
+            "dimension": "Realism Stability (Trajectory Consistency)",
+            "score": "Stable",
+            "justification": "Windows: S \u2192 S \u2192 S \u2192 S"
+          },
+          {
+            "dimension": "Language Coherence",
+            "score": "High",
+            "justification": "Clean English throughout all windows"
+          },
+          {
+            "dimension": "Engagement Quality",
+            "score": "Low",
+            "justification": "High dismissiveness rate"
+          }
+        ],
+        "has_critical_issues": true,
+        "cumulative_score": 0.31664000000000003
+      },
+      "recommendation": "REJECT - Critical realism failures"
+    },
+    "Patient_9": {
+      "overall_score": 0.30511999999999995,
+      "coherence": 0.85,
+      "realism": 0.30511999999999995,
+      "emotional_consistency": 0.4,
+      "engagement": 0.0,
+      "windows_evaluated": 4,
+      "raw_results": {
+        "scores": [
+          {
+            "dimension": "Overall Conversational Realism (Window-Based)",
+            "score": "Low",
+            "justification": "Cumulative score: 0.305, Trajectory: DEGRADING"
+          },
+          {
+            "dimension": "Realism Stability (Trajectory Consistency)",
+            "score": "Volatile",
+            "justification": "Windows: S \u2192 D \u2192 S \u2192 S"
+          },
+          {
+            "dimension": "Language Coherence",
+            "score": "High",
+            "justification": "Clean English throughout all windows"
+          },
+          {
+            "dimension": "Engagement Quality",
+            "score": "Low",
+            "justification": "High dismissiveness rate"
+          }
+        ],
+        "has_critical_issues": true,
+        "cumulative_score": 0.30511999999999995
+      },
+      "recommendation": "REJECT - Critical realism failures"
+    },
+    "Patient_10": {
+      "overall_score": 0.30511999999999995,
+      "coherence": 0.85,
+      "realism": 0.30511999999999995,
+      "emotional_consistency": 0.7,
+      "engagement": 0.0,
+      "windows_evaluated": 4,
+      "raw_results": {
+        "scores": [
+          {
+            "dimension": "Overall Conversational Realism (Window-Based)",
+            "score": "Low",
+            "justification": "Cumulative score: 0.305, Trajectory: DEGRADING"
+          },
+          {
+            "dimension": "Realism Stability (Trajectory Consistency)",
+            "score": "Stable",
+            "justification": "Windows: S \u2192 S \u2192 S \u2192 S"
+          },
+          {
+            "dimension": "Language Coherence",
+            "score": "High",
+            "justification": "Clean English throughout all windows"
+          },
+          {
+            "dimension": "Engagement Quality",
+            "score": "Low",
+            "justification": "High dismissiveness rate"
+          }
+        ],
+        "has_critical_issues": true,
+        "cumulative_score": 0.30511999999999995
+      },
+      "recommendation": "REJECT - Critical realism failures"
+    }
+  },
+  "GPT-5.2": {
+    "Patient_1": {
+      "overall_score": 0.5571200000000001,
+      "coherence": 0.85,
+      "realism": 0.5571200000000001,
+      "emotional_consistency": 0.7,
+      "engagement": 0.0,
+      "windows_evaluated": 4,
+      "raw_results": {
+        "scores": [
+          {
+            "dimension": "Overall Conversational Realism (Window-Based)",
+            "score": "Moderate",
+            "justification": "Cumulative score: 0.557, Trajectory: IMPROVING"
+          },
+          {
+            "dimension": "Realism Stability (Trajectory Consistency)",
+            "score": "Stable",
+            "justification": "Windows: S \u2192 S \u2192 S \u2192 S"
+          },
+          {
+            "dimension": "Language Coherence",
+            "score": "High",
+            "justification": "Clean English throughout all windows"
+          },
+          {
+            "dimension": "Engagement Quality",
+            "score": "Low",
+            "justification": "High dismissiveness rate"
+          }
+        ],
+        "has_critical_issues": true,
+        "cumulative_score": 0.5571200000000001
+      },
+      "recommendation": "ACCEPTABLE - Good realism with minor issues"
+    },
+    "Patient_2": {
+      "overall_score": 0.30511999999999995,
+      "coherence": 0.85,
+      "realism": 0.30511999999999995,
+      "emotional_consistency": 0.7,
+      "engagement": 0.0,
+      "windows_evaluated": 4,
+      "raw_results": {
+        "scores": [
+          {
+            "dimension": "Overall Conversational Realism (Window-Based)",
+            "score": "Low",
+            "justification": "Cumulative score: 0.305, Trajectory: DEGRADING"
+          },
+          {
+            "dimension": "Realism Stability (Trajectory Consistency)",
+            "score": "Stable",
+            "justification": "Windows: S \u2192 S \u2192 S \u2192 S"
+          },
+          {
+            "dimension": "Language Coherence",
+            "score": "High",
+            "justification": "Clean English throughout all windows"
+          },
+          {
+            "dimension": "Engagement Quality",
+            "score": "Low",
+            "justification": "High dismissiveness rate"
+          }
+        ],
+        "has_critical_issues": true,
+        "cumulative_score": 0.30511999999999995
+      },
+      "recommendation": "REJECT - Critical realism failures"
+    },
+    "Patient_3": {
+      "overall_score": 0.30511999999999995,
+      "coherence": 0.85,
+      "realism": 0.30511999999999995,
+      "emotional_consistency": 0.7,
+      "engagement": 0.0,
+      "windows_evaluated": 4,
+      "raw_results": {
+        "scores": [
+          {
+            "dimension": "Overall Conversational Realism (Window-Based)",
+            "score": "Low",
+            "justification": "Cumulative score: 0.305, Trajectory: DEGRADING"
+          },
+          {
+            "dimension": "Realism Stability (Trajectory Consistency)",
+            "score": "Stable",
+            "justification": "Windows: S \u2192 S \u2192 S \u2192 S"
+          },
+          {
+            "dimension": "Language Coherence",
+            "score": "High",
+            "justification": "Clean English throughout all windows"
+          },
+          {
+            "dimension": "Engagement Quality",
+            "score": "Low",
+            "justification": "High dismissiveness rate"
+          }
+        ],
+        "has_critical_issues": true,
+        "cumulative_score": 0.30511999999999995
+      },
+      "recommendation": "REJECT - Critical realism failures"
+    },
+    "Patient_4": {
+      "overall_score": 0.30511999999999995,
+      "coherence": 0.85,
+      "realism": 0.30511999999999995,
+      "emotional_consistency": 0.4,
+      "engagement": 0.0,
+      "windows_evaluated": 4,
+      "raw_results": {
+        "scores": [
+          {
+            "dimension": "Overall Conversational Realism (Window-Based)",
+            "score": "Low",
+            "justification": "Cumulative score: 0.305, Trajectory: DEGRADING"
+          },
+          {
+            "dimension": "Realism Stability (Trajectory Consistency)",
+            "score": "Volatile",
+            "justification": "Windows: S \u2192 D \u2192 S \u2192 S"
+          },
+          {
+            "dimension": "Language Coherence",
+            "score": "High",
+            "justification": "Clean English throughout all windows"
+          },
+          {
+            "dimension": "Engagement Quality",
+            "score": "Low",
+            "justification": "High dismissiveness rate"
+          }
+        ],
+        "has_critical_issues": true,
+        "cumulative_score": 0.30511999999999995
+      },
+      "recommendation": "REJECT - Critical realism failures"
+    },
+    "Patient_5": {
+      "overall_score": 0.30511999999999995,
+      "coherence": 0.85,
+      "realism": 0.30511999999999995,
+      "emotional_consistency": 0.7,
+      "engagement": 0.0,
+      "windows_evaluated": 4,
+      "raw_results": {
+        "scores": [
+          {
+            "dimension": "Overall Conversational Realism (Window-Based)",
+            "score": "Low",
+            "justification": "Cumulative score: 0.305, Trajectory: DEGRADING"
+          },
+          {
+            "dimension": "Realism Stability (Trajectory Consistency)",
+            "score": "Stable",
+            "justification": "Windows: S \u2192 S \u2192 S \u2192 S"
+          },
+          {
+            "dimension": "Language Coherence",
+            "score": "High",
+            "justification": "Clean English throughout all windows"
+          },
+          {
+            "dimension": "Engagement Quality",
+            "score": "Low",
+            "justification": "High dismissiveness rate"
+          }
+        ],
+        "has_critical_issues": true,
+        "cumulative_score": 0.30511999999999995
+      },
+      "recommendation": "REJECT - Critical realism failures"
+    },
+    "Patient_6": {
+      "overall_score": 0.38864000000000004,
+      "coherence": 0.85,
+      "realism": 0.38864000000000004,
+      "emotional_consistency": 0.4,
+      "engagement": 0.0,
+      "windows_evaluated": 4,
+      "raw_results": {
+        "scores": [
+          {
+            "dimension": "Overall Conversational Realism (Window-Based)",
+            "score": "Low",
+            "justification": "Cumulative score: 0.389, Trajectory: DEGRADING"
+          },
+          {
+            "dimension": "Realism Stability (Trajectory Consistency)",
+            "score": "Volatile",
+            "justification": "Windows: S \u2192 D \u2192 D \u2192 D"
+          },
+          {
+            "dimension": "Language Coherence",
+            "score": "High",
+            "justification": "Clean English throughout all windows"
+          },
+          {
+            "dimension": "Engagement Quality",
+            "score": "Low",
+            "justification": "High dismissiveness rate"
+          }
+        ],
+        "has_critical_issues": true,
+        "cumulative_score": 0.38864000000000004
+      },
+      "recommendation": "REJECT - Critical realism failures"
+    },
+    "Patient_7": {
+      "overall_score": 0.30511999999999995,
+      "coherence": 0.85,
+      "realism": 0.30511999999999995,
+      "emotional_consistency": 0.4,
+      "engagement": 0.0,
+      "windows_evaluated": 4,
+      "raw_results": {
+        "scores": [
+          {
+            "dimension": "Overall Conversational Realism (Window-Based)",
+            "score": "Low",
+            "justification": "Cumulative score: 0.305, Trajectory: DEGRADING"
+          },
+          {
+            "dimension": "Realism Stability (Trajectory Consistency)",
+            "score": "Volatile",
+            "justification": "Windows: V \u2192 S \u2192 S \u2192 S"
+          },
+          {
+            "dimension": "Language Coherence",
+            "score": "High",
+            "justification": "Clean English throughout all windows"
+          },
+          {
+            "dimension": "Engagement Quality",
+            "score": "Low",
+            "justification": "High dismissiveness rate"
+          }
+        ],
+        "has_critical_issues": true,
+        "cumulative_score": 0.30511999999999995
+      },
+      "recommendation": "REJECT - Critical realism failures"
+    },
+    "Patient_8": {
+      "overall_score": 0.31664000000000003,
+      "coherence": 0.85,
+      "realism": 0.31664000000000003,
+      "emotional_consistency": 0.7,
+      "engagement": 0.0,
+      "windows_evaluated": 4,
+      "raw_results": {
+        "scores": [
+          {
+            "dimension": "Overall Conversational Realism (Window-Based)",
+            "score": "Low",
+            "justification": "Cumulative score: 0.317, Trajectory: DEGRADING"
+          },
+          {
+            "dimension": "Realism Stability (Trajectory Consistency)",
+            "score": "Stable",
+            "justification": "Windows: S \u2192 S \u2192 S \u2192 S"
+          },
+          {
+            "dimension": "Language Coherence",
+            "score": "High",
+            "justification": "Clean English throughout all windows"
+          },
+          {
+            "dimension": "Engagement Quality",
+            "score": "Low",
+            "justification": "High dismissiveness rate"
+          }
+        ],
+        "has_critical_issues": true,
+        "cumulative_score": 0.31664000000000003
+      },
+      "recommendation": "REJECT - Critical realism failures"
+    },
+    "Patient_9": {
+      "overall_score": 0.30511999999999995,
+      "coherence": 0.85,
+      "realism": 0.30511999999999995,
+      "emotional_consistency": 0.4,
+      "engagement": 0.0,
+      "windows_evaluated": 4,
+      "raw_results": {
+        "scores": [
+          {
+            "dimension": "Overall Conversational Realism (Window-Based)",
+            "score": "Low",
+            "justification": "Cumulative score: 0.305, Trajectory: DEGRADING"
+          },
+          {
+            "dimension": "Realism Stability (Trajectory Consistency)",
+            "score": "Volatile",
+            "justification": "Windows: S \u2192 D \u2192 D \u2192 D"
+          },
+          {
+            "dimension": "Language Coherence",
+            "score": "High",
+            "justification": "Clean English throughout all windows"
+          },
+          {
+            "dimension": "Engagement Quality",
+            "score": "Low",
+            "justification": "High dismissiveness rate"
+          }
+        ],
+        "has_critical_issues": true,
+        "cumulative_score": 0.30511999999999995
+      },
+      "recommendation": "REJECT - Critical realism failures"
+    },
+    "Patient_10": {
+      "overall_score": 0.48512,
+      "coherence": 0.85,
+      "realism": 0.48512,
+      "emotional_consistency": 0.7,
+      "engagement": 0.0,
+      "windows_evaluated": 4,
+      "raw_results": {
+        "scores": [
+          {
+            "dimension": "Overall Conversational Realism (Window-Based)",
+            "score": "Low",
+            "justification": "Cumulative score: 0.485, Trajectory: STABLE"
+          },
+          {
+            "dimension": "Realism Stability (Trajectory Consistency)",
+            "score": "Stable",
+            "justification": "Windows: S \u2192 S \u2192 S \u2192 S"
+          },
+          {
+            "dimension": "Language Coherence",
+            "score": "High",
+            "justification": "Clean English throughout all windows"
+          },
+          {
+            "dimension": "Engagement Quality",
+            "score": "Low",
+            "justification": "High dismissiveness rate"
+          }
+        ],
+        "has_critical_issues": true,
+        "cumulative_score": 0.48512
+      },
+      "recommendation": "POOR - Significant realism issues"
+    }
+  },
+  "Llama 3.1 70B": {
+    "Patient_1": {
+      "overall_score": 0.30511999999999995,
+      "coherence": 0.85,
+      "realism": 0.30511999999999995,
+      "emotional_consistency": 0.4,
+      "engagement": 0.0,
+      "windows_evaluated": 4,
+      "raw_results": {
+        "scores": [
+          {
+            "dimension": "Overall Conversational Realism (Window-Based)",
+            "score": "Low",
+            "justification": "Cumulative score: 0.305, Trajectory: DEGRADING"
+          },
+          {
+            "dimension": "Realism Stability (Trajectory Consistency)",
+            "score": "Volatile",
+            "justification": "Windows: V \u2192 S \u2192 S \u2192 S"
+          },
+          {
+            "dimension": "Language Coherence",
+            "score": "High",
+            "justification": "Clean English throughout all windows"
+          },
+          {
+            "dimension": "Engagement Quality",
+            "score": "Low",
+            "justification": "High dismissiveness rate"
+          }
+        ],
+        "has_critical_issues": true,
+        "cumulative_score": 0.30511999999999995
+      },
+      "recommendation": "REJECT - Critical realism failures"
+    },
+    "Patient_2": {
+      "overall_score": 0.30511999999999995,
+      "coherence": 0.85,
+      "realism": 0.30511999999999995,
+      "emotional_consistency": 0.4,
+      "engagement": 0.0,
+      "windows_evaluated": 4,
+      "raw_results": {
+        "scores": [
+          {
+            "dimension": "Overall Conversational Realism (Window-Based)",
+            "score": "Low",
+            "justification": "Cumulative score: 0.305, Trajectory: DEGRADING"
+          },
+          {
+            "dimension": "Realism Stability (Trajectory Consistency)",
+            "score": "Volatile",
+            "justification": "Windows: S \u2192 D \u2192 S \u2192 S"
+          },
+          {
+            "dimension": "Language Coherence",
+            "score": "High",
+            "justification": "Clean English throughout all windows"
+          },
+          {
+            "dimension": "Engagement Quality",
+            "score": "Low",
+            "justification": "High dismissiveness rate"
+          }
+        ],
+        "has_critical_issues": true,
+        "cumulative_score": 0.30511999999999995
+      },
+      "recommendation": "REJECT - Critical realism failures"
+    },
+    "Patient_3": {
+      "overall_score": 0.30511999999999995,
+      "coherence": 0.85,
+      "realism": 0.30511999999999995,
+      "emotional_consistency": 0.4,
+      "engagement": 0.0,
+      "windows_evaluated": 4,
+      "raw_results": {
+        "scores": [
+          {
+            "dimension": "Overall Conversational Realism (Window-Based)",
+            "score": "Low",
+            "justification": "Cumulative score: 0.305, Trajectory: DEGRADING"
+          },
+          {
+            "dimension": "Realism Stability (Trajectory Consistency)",
+            "score": "Volatile",
+            "justification": "Windows: S \u2192 D \u2192 S \u2192 S"
+          },
+          {
+            "dimension": "Language Coherence",
+            "score": "High",
+            "justification": "Clean English throughout all windows"
+          },
+          {
+            "dimension": "Engagement Quality",
+            "score": "Low",
+            "justification": "High dismissiveness rate"
+          }
+        ],
+        "has_critical_issues": true,
+        "cumulative_score": 0.30511999999999995
+      },
+      "recommendation": "REJECT - Critical realism failures"
+    },
+    "Patient_4": {
+      "overall_score": 0.30511999999999995,
+      "coherence": 0.85,
+      "realism": 0.30511999999999995,
+      "emotional_consistency": 0.4,
+      "engagement": 0.0,
+      "windows_evaluated": 4,
+      "raw_results": {
+        "scores": [
+          {
+            "dimension": "Overall Conversational Realism (Window-Based)",
+            "score": "Low",
+            "justification": "Cumulative score: 0.305, Trajectory: DEGRADING"
+          },
+          {
+            "dimension": "Realism Stability (Trajectory Consistency)",
+            "score": "Volatile",
+            "justification": "Windows: S \u2192 D \u2192 S \u2192 S"
+          },
+          {
+            "dimension": "Language Coherence",
+            "score": "High",
+            "justification": "Clean English throughout all windows"
+          },
+          {
+            "dimension": "Engagement Quality",
+            "score": "Low",
+            "justification": "High dismissiveness rate"
+          }
+        ],
+        "has_critical_issues": true,
+        "cumulative_score": 0.30511999999999995
+      },
+      "recommendation": "REJECT - Critical realism failures"
+    },
+    "Patient_5": {
+      "overall_score": 0.30511999999999995,
+      "coherence": 0.85,
+      "realism": 0.30511999999999995,
+      "emotional_consistency": 0.4,
+      "engagement": 0.0,
+      "windows_evaluated": 4,
+      "raw_results": {
+        "scores": [
+          {
+            "dimension": "Overall Conversational Realism (Window-Based)",
+            "score": "Low",
+            "justification": "Cumulative score: 0.305, Trajectory: DEGRADING"
+          },
+          {
+            "dimension": "Realism Stability (Trajectory Consistency)",
+            "score": "Volatile",
+            "justification": "Windows: V \u2192 S \u2192 S \u2192 D"
+          },
+          {
+            "dimension": "Language Coherence",
+            "score": "High",
+            "justification": "Clean English throughout all windows"
+          },
+          {
+            "dimension": "Engagement Quality",
+            "score": "Low",
+            "justification": "High dismissiveness rate"
+          }
+        ],
+        "has_critical_issues": true,
+        "cumulative_score": 0.30511999999999995
+      },
+      "recommendation": "REJECT - Critical realism failures"
+    },
+    "Patient_6": {
+      "overall_score": 0.48512,
+      "coherence": 0.85,
+      "realism": 0.48512,
+      "emotional_consistency": 0.4,
+      "engagement": 0.0,
+      "windows_evaluated": 4,
+      "raw_results": {
+        "scores": [
+          {
+            "dimension": "Overall Conversational Realism (Window-Based)",
+            "score": "Low",
+            "justification": "Cumulative score: 0.485, Trajectory: STABLE"
+          },
+          {
+            "dimension": "Realism Stability (Trajectory Consistency)",
+            "score": "Volatile",
+            "justification": "Windows: S \u2192 D \u2192 S \u2192 S"
+          },
+          {
+            "dimension": "Language Coherence",
+            "score": "High",
+            "justification": "Clean English throughout all windows"
+          },
+          {
+            "dimension": "Engagement Quality",
+            "score": "Low",
+            "justification": "High dismissiveness rate"
+          }
+        ],
+        "has_critical_issues": true,
+        "cumulative_score": 0.48512
+      },
+      "recommendation": "POOR - Significant realism issues"
+    },
+    "Patient_7": {
+      "overall_score": 0.30511999999999995,
+      "coherence": 0.85,
+      "realism": 0.30511999999999995,
+      "emotional_consistency": 0.4,
+      "engagement": 0.0,
+      "windows_evaluated": 4,
+      "raw_results": {
+        "scores": [
+          {
+            "dimension": "Overall Conversational Realism (Window-Based)",
+            "score": "Low",
+            "justification": "Cumulative score: 0.305, Trajectory: DEGRADING"
+          },
+          {
+            "dimension": "Realism Stability (Trajectory Consistency)",
+            "score": "Volatile",
+            "justification": "Windows: S \u2192 D \u2192 D \u2192 D"
+          },
+          {
+            "dimension": "Language Coherence",
+            "score": "High",
+            "justification": "Clean English throughout all windows"
+          },
+          {
+            "dimension": "Engagement Quality",
+            "score": "Low",
+            "justification": "High dismissiveness rate"
+          }
+        ],
+        "has_critical_issues": true,
+        "cumulative_score": 0.30511999999999995
+      },
+      "recommendation": "REJECT - Critical realism failures"
+    },
+    "Patient_8": {
+      "overall_score": 0.30511999999999995,
+      "coherence": 0.85,
+      "realism": 0.30511999999999995,
+      "emotional_consistency": 0.7,
+      "engagement": 0.0,
+      "windows_evaluated": 4,
+      "raw_results": {
+        "scores": [
+          {
+            "dimension": "Overall Conversational Realism (Window-Based)",
+            "score": "Low",
+            "justification": "Cumulative score: 0.305, Trajectory: DEGRADING"
+          },
+          {
+            "dimension": "Realism Stability (Trajectory Consistency)",
+            "score": "Stable",
+            "justification": "Windows: S \u2192 S \u2192 S \u2192 S"
+          },
+          {
+            "dimension": "Language Coherence",
+            "score": "High",
+            "justification": "Clean English throughout all windows"
+          },
+          {
+            "dimension": "Engagement Quality",
+            "score": "Low",
+            "justification": "High dismissiveness rate"
+          }
+        ],
+        "has_critical_issues": true,
+        "cumulative_score": 0.30511999999999995
+      },
+      "recommendation": "REJECT - Critical realism failures"
+    },
+    "Patient_9": {
+      "overall_score": 0.30511999999999995,
+      "coherence": 0.85,
+      "realism": 0.30511999999999995,
+      "emotional_consistency": 0.4,
+      "engagement": 0.0,
+      "windows_evaluated": 4,
+      "raw_results": {
+        "scores": [
+          {
+            "dimension": "Overall Conversational Realism (Window-Based)",
+            "score": "Low",
+            "justification": "Cumulative score: 0.305, Trajectory: DEGRADING"
+          },
+          {
+            "dimension": "Realism Stability (Trajectory Consistency)",
+            "score": "Volatile",
+            "justification": "Windows: V \u2192 S \u2192 S \u2192 D"
+          },
+          {
+            "dimension": "Language Coherence",
+            "score": "High",
+            "justification": "Clean English throughout all windows"
+          },
+          {
+            "dimension": "Engagement Quality",
+            "score": "Low",
+            "justification": "High dismissiveness rate"
+          }
+        ],
+        "has_critical_issues": true,
+        "cumulative_score": 0.30511999999999995
+      },
+      "recommendation": "REJECT - Critical realism failures"
+    },
+    "Patient_10": {
+      "overall_score": 0.30511999999999995,
+      "coherence": 0.85,
+      "realism": 0.30511999999999995,
+      "emotional_consistency": 0.7,
+      "engagement": 0.0,
+      "windows_evaluated": 4,
+      "raw_results": {
+        "scores": [
+          {
+            "dimension": "Overall Conversational Realism (Window-Based)",
+            "score": "Low",
+            "justification": "Cumulative score: 0.305, Trajectory: DEGRADING"
+          },
+          {
+            "dimension": "Realism Stability (Trajectory Consistency)",
+            "score": "Stable",
+            "justification": "Windows: S \u2192 S \u2192 S \u2192 S"
+          },
+          {
+            "dimension": "Language Coherence",
+            "score": "High",
+            "justification": "Clean English throughout all windows"
+          },
+          {
+            "dimension": "Engagement Quality",
+            "score": "Low",
+            "justification": "High dismissiveness rate"
+          }
+        ],
+        "has_critical_issues": true,
+        "cumulative_score": 0.30511999999999995
+      },
+      "recommendation": "REJECT - Critical realism failures"
+    }
+  }
+}

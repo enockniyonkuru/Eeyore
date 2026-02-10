@@ -1,0 +1,4 @@
+Model,Fidelity_Score,Realism_Score,Combined_Score,Language_Failures,Avg_Words,Dismissive_Count,Fidelity_Recommendation,Realism_Recommendation
+v2.0_eeyore,0.670,0.680,0.675,0,24,6,ACCEPTABLE - Some quality issues,ACCEPTABLE: Moderate realism with some concerns
+v2.2_qwen,0.564,0.555,0.559,11,87,2,REJECT - Critical language coherence failures,REJECT: Critical language coherence failures
+v2.4_llama33,0.770,0.675,0.723,2,262,0,RECOMMENDED - High quality simulation,ACCEPTABLE: Moderate realism with some concerns

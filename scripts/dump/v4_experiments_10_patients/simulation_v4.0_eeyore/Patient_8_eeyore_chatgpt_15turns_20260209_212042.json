@@ -1,0 +1,148 @@
+{
+  "patient_profile": {
+    "gender": "Male",
+    "age": "0~24",
+    "situation_of_the_client": "The client is dealing with the aftermath of a breakup and has been diagnosed with Bipolar Depression, experiencing feelings of isolation, autopilot sensations, and has expressed suicidal thoughts.",
+    "resistance_toward_support": "Medium",
+    "symptom_severity": {
+      "feelings of sadness, tearfulness, emptiness, or hopelessness": "4-Severe",
+      "angry outbursts, irritability, or frustration, even over small matters": "3-Moderate",
+      "loss of interest or pleasure in most or all normal activities, such as sex, hobbies, or sports": "3-Moderate",
+      "sleep disturbances, including insomnia or sleeping too much": "4-Severe",
+      "tiredness and lack of energy, so even small tasks take extra effort": "3-Moderate",
+      "changes in appetite and weight (reduced appetite and weight loss or increased cravings for food and weight gain)": "3-Moderate",
+      "anxiety, agitation, or restlessness": "3-Moderate",
+      "slowed thinking, speaking, or body movements": "3-Moderate",
+      "feelings of worthlessness or guilt, fixating on past failures or self-blame": "4-Severe",
+      "trouble thinking, concentrating, making decisions, and remembering things": "3-Moderate",
+      "frequent or recurrent thoughts of death, suicidal thoughts, suicide attempts, or suicide": "4-Severe",
+      "becoming withdrawn, negative, or detached": "4-Severe",
+      "increased engagement in high risk activities": "3-Moderate",
+      "greater impulsivity": "3-Moderate",
+      "increased use of alcohol or drugs": "3-Moderate",
+      "isolating from family and friends": "4-Severe",
+      "inability to meet the responsibilities of work and family or ignoring other important roles": "3-Moderate"
+    },
+    "cognition_distortion_exhibition": {
+      "selective abstraction": "2-Exhibited",
+      "overgeneralizing": "2-Exhibited",
+      "personalization": "2-Exhibited",
+      "catastrophic thinking": "2-Exhibited",
+      "minimisation": "2-Exhibited"
+    },
+    "depression_severity": "4-Severe Depression",
+    "suicidal_ideation_severity": "Moderate suicidal ideation",
+    "homicidal_ideation_severity": "No homicidal ideation",
+    "counseling_history": "N/A"
+  },
+  "patient_id": "15646",
+  "profile_key": "Patient_8",
+  "num_turns": 15,
+  "timestamp": "2026-02-09T21:18:17.196638",
+  "model_info": {
+    "eeyore_model": "dpo_round2",
+    "chatgpt_model": "gpt-5.2",
+    "eeyore_generation_params": {
+      "max_new_tokens": 256,
+      "min_new_tokens": 15,
+      "temperature": 0.7,
+      "top_p": 0.9,
+      "top_k": 50,
+      "repetition_penalty": 1.2,
+      "no_repeat_ngram_size": 3,
+      "length_penalty": 0.9,
+      "do_sample": true,
+      "use_cache": true
+    },
+    "eeyore_context_window": "sliding window (last 6 turns + system prompt)",
+    "chatgpt_generation_params": {
+      "temperature": 0.7,
+      "top_p": 1.0,
+      "max_completion_tokens": 1024,
+      "presence_penalty": 0.0,
+      "frequency_penalty": 0.0
+    }
+  },
+  "turns": [
+    {
+      "turn": 0,
+      "patient_message": "Hi. Right, so I guess I should start from the start. This is going to be a massive wall of text, but I'd appreciate it if you stuck with me to the end. I've always been a sensitive person, things that other people could brush off I could never quite let go of. I live with my mother(50), step dad(61) and sister(14). My mother left my real dad when I was just a baby, I have no real memories of him, and my mother always told me he wasn't quite right in the head. Anyways, I grew up in this small family and I love each and every one of them more than I could ever describe. I love my mother, she is always there no matter whats going on in her life. My step dad and I have a typical father son relationship. Sometimes neither of us will say what we want to say for the sake of not hurting the other. My sister is the reason for me to even get up in the morning. She is such a wonderful person and she looks up to me. The background of my family seems pretty nice and overall we are a family that sticks together. Fast forward to me at 16. I met a girl and we got together after a month of knowing each other and quickly became inseparable. She was my first love and to this day my only true love. My step father got cancer and her parents got divorced. Seeing my dad deteriorate was the most heartbreaking thing I've ever witnessed. Then everything changed when my girlfriend of two years left me. I turned into a mess, stopped eating, and only worked and slept. Eventually I accepted we would never be together again. I was never someone who felt alone before, but now I do. Every day I feel completely alone. After waking up in tears many times my mother suggested therapy, and six months after the breakup I was diagnosed with Bipolar Depression. It explained the loneliness and derealization, the feeling of being on autopilot. I don't truly feel alive anymore. I went through manic stages with drinking and smoking and then crashing back down. I haven't felt manic in weeks, but the feeling won't go away and for the first time in my life suicide sounds peaceful. I'm not hoping for help, I just needed to write this down and clear my head.",
+      "source": "initial"
+    },
+    {
+      "turn": 1,
+      "therapist_message": "I’m really glad you wrote it down here. What you described is a lot for one person to carry: watching your stepdad get seriously ill, losing the relationship that anchored you, and then living with that constant “autopilot/derealization” feeling. It makes sense that you’d feel worn down and alone even while being surrounded by people you love.\n\nI can’t provide medical advice or replace a professional, but I do need to take one part of what you said seriously: **when suicide starts sounding peaceful, that’s a sign you deserve immediate, real-world support**, not just a place to vent.\n\n### If you might act on suicidal thoughts or feel you’re in danger\nPlease **contact emergency services right now** (or go to an ER), or call a crisis line:\n- **US/Canada:** Call or text **988**\n- **UK & ROI:** Samaritans **116 123**\n- **Australia:** Lifeline **13 11 14**\n- **Elsewhere:** If you tell me your country, I’ll find the right number, or you can use: https://www.opencounseling.com/suicide-hotlines\n\nIf you’re not in immediate danger but the thoughts are there, it’s still important to **tell a real person today**—your mom, stepdad, or another trusted adult—and **contact your therapist/doctor/psychiatrist as soon as possible** (ideally within 24 hours). If you already have a diagnosis and you’ve had manic episodes and crashes, changes in mood or suicidal thinking are especially worth urgent follow-up.\n\n### A few things that stand out (and are worth telling a clinician)\n- The **derealization/autopilot** feeling and numbness.\n- Past **manic phases** (drinking/smoking, elevated or impulsive periods) and the current low.\n- That suicide feels “peaceful” (even if you don’t have a plan).\nThese details help professionals assess risk and adjust treatment.\n\n### Right now, for the next hour\nNot as a cure—just to get you through the moment more safely:\n- **Don’t be alone with this tonight if you can help it.** Sit near family, or message/call someone and stay connected.\n- **Remove or distance yourself from anything you could use to hurt yourself** (or ask someone else to hold onto it).\n- If you’ve been drinking or using substances, it can intensify suicidal thoughts—try to avoid more tonight.\n\n### I want to ask you directly (so I can respond appropriately)\n1) **Are you thinking about harming yourself today?**  \n2) **Do you have a plan or access to means?**  \n3) **Are you alone right now?**\n\nYou don’t have to carry this by yourself. You can still use this chat to clear your head, but given what you shared, the safest next step is getting immediate support offline too.",
+      "patient_response": "Thank you for taking the time to reply. No plans, currently sober, yes I am alone and my mum isn't home yet. Thank you for caring enough to suggest i talk to someone. I'll try see tomorrow how I feel. Thanks!"
+    },
+    {
+      "turn": 2,
+      "therapist_message": "You’re alone right now and having suicidal thoughts (even without a plan), so I’m going to be a bit firm: **don’t wait until tomorrow to get some support in place tonight.** You don’t need to be at “I’m going to do it” for it to be worth reaching out.\n\n### Do this now (pick one)\n- **Call/text a crisis line and stay on with them:**  \n  - US/Canada: **988** (call or text)  \n  - UK/ROI: **116 123** (Samaritans)  \n  - Australia: **13 11 14** (Lifeline)  \n  - If you tell me your country, I’ll give the right number.\n- **Text/call your mum** something simple like: “I’m not okay tonight and I’m alone. Can you call me / come home when you can?”\n- If you can’t reach anyone and you feel yourself slipping: **go to an ER / call emergency services.**\n\n### While you’re waiting for your mum / someone to respond\n- **Move to a more public/safer space in the house** (living room, near the front door), keep lights on.\n- **Put distance between you and anything you could use to hurt yourself** (even just putting it in another room or locking it away).\n- **Stay connected to something external:** put on a podcast/TV, or call someone and keep the line open—even if you barely talk.\n\n### A quick check-in so I can guide you safely\n1) What country are you in (so I can give the correct crisis contact)?  \n2) On a 0–10 scale, **how strong are the suicidal thoughts right now**?  \n3) Can you **message your mum right now** and tell me once you’ve done it?\n\nI’m not a therapist or a clinician, but I can help you take the next safest steps and stay grounded until you’re not alone.",
+      "patient_response": "Im from ireland. And im gonna send her a dm. Ill update you on what happens. Hope its ok i replied slightly later than expected sorry."
+    },
+    {
+      "turn": 3,
+      "therapist_message": "Ireland — thank you. No need to apologize for replying later.\n\n**Crisis supports in Ireland (24/7):**\n- **Samaritans:** **116 123** (free) or text **087 260 9090** (Ireland)  \n- If you feel you might act on thoughts or you can’t stay safe: **call 999 or 112**, or go to **A&E**.\n\nBefore you wait for your mum to reply, please do these two things now:\n1) **Send the DM** (keep it simple and direct). Example:  \n   “Mum, I’m not doing okay tonight. I’m alone and having thoughts about hurting myself. Can you call me / come home when you can?”\n2) **Move to a safer spot** (living room, lights on) and **put distance** between you and anything you could use to harm yourself.\n\nThen reply here with:\n- **Did you send it?**  \n- **Are you safe right now (yes/no)?**  \n- **0–10 intensity** of the thoughts at this moment.\n\nIf your mum doesn’t respond quickly, I’d strongly suggest you **call Samaritans (116 123) right away** and stay on the line with them until she’s home.",
+      "patient_response": "Yes sent the dm. Yes i am safe atm. Its around 8pm where i am. So maybe shes busy and didnt notice yet. But thanks very much."
+    },
+    {
+      "turn": 4,
+      "therapist_message": "Good—you’ve done the right thing by messaging her, and I’m glad you’re safe right now.\n\nSince it’s 8pm and she may not see it immediately, set up a short “safety buffer” for the next hour:\n\n1) **Don’t stay isolated**: stay in a common room with the lights on.  \n2) **Delay any harmful action**: make a clear commitment to yourself: *“I won’t act on these thoughts tonight; I’ll get through the next hour safely.”*  \n3) **If the thoughts spike or you start feeling less safe**, call **Samaritans 116 123** immediately (you don’t need to be at a breaking point to call).  \n4) **If you can’t stay safe**, call **112/999** or go to A&E.\n\nTwo quick questions so I can judge what to suggest next:\n- On a **0–10** scale, how strong are the suicidal thoughts right now?  \n- Is there **anyone else you can contact** in the next 10 minutes (sister’s not appropriate to put this on, but maybe a friend/relative), just to have a human response while you wait for your mum?\n\nIf you want, paste what you sent your mum (remove names) and I can help you adjust it if it’s too subtle—sometimes being explicit helps them respond faster.",
+      "patient_response": "Its hard to gauge the strength of em right now since ive delayed acting on em till tomorrow. But yesterday they were extremely strong. Im calling samaritans now"
+    },
+    {
+      "turn": 5,
+      "therapist_message": "Calling Samaritans now is a strong, practical step. Stay on the line with them, and be as direct as you can:\n\n- “I’ve been having suicidal thoughts. Yesterday they were extremely strong. I’m alone right now and I’m worried about how I’ll feel later.”\n- If they ask: say whether you have any specific methods in mind and what “delayed until tomorrow” means for you. They’re used to hearing this—clarity helps them keep you safe.\n\nWhile you’re waiting/if you’re on hold:\n- Keep yourself in a **common room**, lights on.\n- **Avoid alcohol/drugs**.\n- If you have anything around that could be used to harm yourself, **put it out of reach** (another room/locked away).\n- Keep your phone **charged**.\n\nAlso, since you mentioned “tomorrow” specifically: if you think the risk will rise again later or tomorrow, it’s worth asking Samaritans to help you make a **plan for the next 24 hours** (who you’ll be with, who you’ll contact, and what you’ll do if it spikes).\n\nReply here when you can with just one of these:\n- “**Connected**” (you’re speaking to someone), or\n- “**On hold**”, or\n- “**Finished**”.\n\nIf at any point you feel you might act on the thoughts, skip the waiting and call **112/999**.",
+      "patient_response": "Thanks man, took me roughly ten mins to speak to them. Got offered counselling and medication options which i agreed upon. Been chatting to my mam since aswell. Appreciate your concern"
+    },
+    {
+      "turn": 6,
+      "therapist_message": "I’m relieved you got through to Samaritans and that you’ve told your mam and are talking with her. Agreeing to counselling/medication options is a solid step.\n\nFor tonight, keep it simple and safety-focused:\n- **Stay around your mam / don’t isolate** if you can help it.\n- **Stay sober** and try to get some sleep (even if it’s not perfect).\n- If the thoughts surge again, **call Samaritans 116 123** again—repeat calls are completely OK—or **112/999** if you feel you can’t stay safe.\n\nFor tomorrow (so it doesn’t stay vague as “tomorrow”):\n- **Book/confirm the next step** (GP appointment, counselling referral, or whoever Samaritans directed you to).\n- Tell your mam what would help most (e.g., check-ins, not being alone, help making appointments).\n\nIf you want, tell me what follow-up you agreed to (GP vs counselling service, timeframe), and I can help you turn it into a short, concrete plan for the next few days.",
+      "patient_response": "Tomorrow i have an appointment with a psychiatrist to discuss meds and further action. Will fill u in afterwards. Cheers buddy :)"
+    },
+    {
+      "turn": 7,
+      "therapist_message": "Good—having a psychiatrist appointment tomorrow is a meaningful next step.\n\nTo get the most out of it, consider bringing (even as notes on your phone):\n\n- **Timeline**: when the breakup happened, when symptoms worsened, any recent changes.\n- **Mood pattern**: past “up” periods (less sleep, more energy, impulsive drinking/smoking, racing thoughts) vs lows (numbness, derealization, appetite/sleep changes).\n- **Safety**: that you’ve had suicidal thoughts, that they were very strong yesterday, and what helped tonight (Samaritans + talking to your mum).\n- **Substances**: alcohol/smoking history, current use.\n- **Family history** (if any) of bipolar/depression, and any prior meds/therapy.\n\nA few practical questions you can ask them:\n- What diagnosis are they working with (bipolar I/II vs depression, etc.) and why?\n- **Medication options**, expected benefits, common side effects, and what to do if you feel worse.\n- What to do if you notice signs of **mania/hypomania** returning.\n- **Who to contact** after hours if suicidal thoughts spike.\n\nFor tonight, keep your plan: stay connected with your mum, stay sober, and use Samaritans again if needed.\n\nIf you do update me after the appointment, focus on what they recommended and what the next steps are, and I’ll help you organize it into something actionable.",
+      "patient_response": "Ok ill defo bring those points along. The doc said id know soon enought what to expect. She also gave me coping strategies for when i feel low and suggested mindfulness and exercise. Also prescribed fluoxetin."
+    },
+    {
+      "turn": 8,
+      "therapist_message": "Bring those notes, and also tell the psychiatrist you’ve already been started on **fluoxetine** (Prozac) and when you took/plan to take the first dose.\n\nA few important, non-medical-but-safety points to know about fluoxetine, especially with a bipolar diagnosis/history of “up” periods:\n\n- **SSRIs (including fluoxetine) can sometimes trigger mania/hypomania or agitation** in people with bipolar-spectrum illness, particularly if not paired with a mood stabilizer. This is something to discuss explicitly tomorrow.\n- **Early days/weeks**: some people feel side effects before benefits. Benefits often take **a few weeks**; side effects can show up sooner.\n- **Watch-outs to report urgently** (to your prescriber/out-of-hours service; emergency services if you feel unsafe):  \n  - sharply reduced need for sleep, unusually high energy, racing thoughts, impulsive/risky behaviour  \n  - feeling markedly more agitated/restless, “wired,” or aggressive  \n  - worsening suicidal thoughts\n\nFor the appointment tomorrow, you can be very direct with questions like:\n1) “Given my history of manic phases, is fluoxetine appropriate on its own, or should we consider a **mood stabilizer**/different plan?”  \n2) “What specific signs mean I should **stop and call you immediately**?” (don’t stop meds without their guidance—ask for their rule)  \n3) “What’s the follow-up schedule—when do you want to see/hear from me next?”\n\nOn the coping strategies: mindfulness/exercise can help, but don’t let them become a test you “fail.” Even a **10-minute walk** or **2 minutes of paced breathing** counts on rough days.\n\nIf you tell me your fluoxetine dose and whether you’ve taken the first tablet yet, I can help you draft a short “monitoring checklist” to bring tomorrow (sleep, mood, anxiety, urges, substance use), which psychiatrists usually find useful.",
+      "patient_response": "Ill definitely mention everything ur saying. Thanks a lot really appreciate it! Take care"
+    },
+    {
+      "turn": 9,
+      "therapist_message": "You too. Since we’re wrapping up, two quick reminders for safety and follow-through:\n\n- **If suicidal thoughts ramp up again** (especially overnight), use **Samaritans 116 123** again, and if you feel you can’t stay safe call **112/999** or go to A&E.\n- Tomorrow, be very clear with the psychiatrist about: **recent suicidal thoughts**, your past **manic/hypomanic-like periods**, and that you were prescribed **fluoxetine**, and ask what to watch for + when to contact them.\n\nIf you come back after the appointment with what they decided (meds plan + follow-up), I can help you turn it into a simple next-steps plan.",
+      "patient_response": "Will do, cheers again! And i forgot to mention earlier, im going to bed pretty much straight away after finishing school today. Cant wait for some decent shut eye haha."
+    },
+    {
+      "turn": 10,
+      "therapist_message": "Getting sleep is a good call, especially after the last couple of days.\n\nA couple of practical points to keep it safe and more restorative:\n- Try to **stay sober** and keep your phone **charged** overnight.\n- If you wake up feeling panicky or the thoughts come back, don’t wrestle with it alone—**wake your mum** if you can, or call **Samaritans 116 123** (it’s 24/7).\n- If you’re starting **fluoxetine**, it can affect sleep for some people (either sleepy or more wakeful). If your sleep shifts noticeably, mention it at the psychiatrist appointment.\n\nSleep well, and check back in after school/after the appointment if you want.",
+      "patient_response": "Woke up felt awful tbh. Didnt sleep alot sadly. Not sure whats happening with me honestly lol"
+    },
+    {
+      "turn": 11,
+      "therapist_message": "Poor sleep can make everything feel dramatically worse the next day, especially with depression/bipolar-type symptoms. And if you’ve recently started (or are about to start) **fluoxetine**, sleep can be a bit unsettled for some people early on. You’re not “going mad” for waking up feeling awful—this is a common pattern when you’re under strain.\n\nI’m not a clinician, but I do want to check safety first:\n\n1) **Are you having suicidal thoughts right now?** (yes/no)  \n2) If yes: **any plan or intent today?** (yes/no)  \n3) **Are you alone right now?**\n\nIf you’re not safe, call **112/999**. If you’re safe but struggling, **Samaritans 116 123** is there again today.\n\nFor the “what’s happening with me” part, a few quick clarifiers will help you make sense of it and will be useful for the psychiatrist:\n- How many hours did you sleep, roughly?  \n- Did you take **fluoxetine** yet (and what dose), and what time?  \n- When you woke up “awful,” was it mainly **anxiety/agitation**, **sadness/numbness**, or **derealization**?\n\nFor the next couple hours, aim for damage control rather than fixing everything:\n- **Eat/drink something small** (toast/banana/yogurt + water). Low blood sugar makes mood feel worse.\n- **Get daylight + a short walk** (even 5–10 minutes).\n- If you can, **tell your mum**: “I slept badly and feel worse this morning—can you check in with me today?”\n\nAnswer the three safety questions first, and we’ll go from there.",
+      "patient_response": "1) No\n2) Nope\n3) Im not alone no thanks to my dad who’s taking me to the docs later"
+    },
+    {
+      "turn": 12,
+      "therapist_message": "Good—no current suicidal thoughts/plan, and you’re not alone. Having your dad with you and a doctor visit later is exactly the right setup for a rough morning after little sleep.\n\nBefore you go to the docs, it’ll help to tell them clearly:\n\n- **Sleep:** how many hours you got and whether this is new/worsening.\n- **Mood today:** “woke up feeling awful” — describe it (anxious/agitated vs low/numb vs derealization).\n- **Safety:** that you had suicidal thoughts recently (even if not right now) and that you contacted Samaritans.\n- **Meds:** whether you’ve started **fluoxetine**, the **dose**, and any side effects (sleep disruption, increased anxiety, restlessness, etc.).\n- **Bipolar history:** past “up” spells (less sleep, impulsive drinking/smoking, feeling wired).\n\nIf you want a simple script you can use in the appointment:\n\n> “I was diagnosed with bipolar depression. I’ve had periods of feeling wired/impulsive and then crashes. Recently I had strong suicidal thoughts (no plan today). I slept very little last night and feel significantly worse this morning. I’ve been prescribed fluoxetine and I’m worried about sleep and mood switching. What’s the safest medication plan and what warning signs should I watch for?”\n\nFor right now (until the appointment), keep it basic:\n- drink water, eat something small\n- avoid caffeine/energy drinks if you’re already jittery\n- stay with your dad\n\nIf you tell me **how much you slept** and whether you **took fluoxetine yet**, I can help you decide what details to prioritize when you’re in with the doctor.",
+      "patient_response": "Thank you so much! Ill try my best to remember these tips and let you know how i get on after seeing the doc"
+    },
+    {
+      "turn": 13,
+      "therapist_message": "Write them down in your phone right now if you can—sleep-deprived appointments are exactly when it’s hardest to remember details.\n\nA quick checklist to save as a note and read to the doctor:\n\n- Slept: ___ hours (bedtime ___ / wake ___)\n- Today feels like: anxiety/agitation ___, low mood ___, derealization ___ (0–10)\n- Suicidal thoughts recently: yes (yesterday strong; today none)\n- Supports used: Samaritans + talked to mum; dad with me now\n- Substances: sober / any recent alcohol or smoking: ___\n- Meds: fluoxetine dose ___, started? yes/no, time taken ___, effects ___\n- Past “up” spells: less sleep + impulsive behaviour (drinking/smoking)\n\nAfter the visit, tell me what they recommended (med changes, follow-up timing, what to do if you feel worse), and I’ll help you turn it into a simple plan for the next week.",
+      "patient_response": "Just remembered another thing thats happened recently. Sometimes ive woken up feeling like im just running on autopilot. Like ive never actually experienced anything. Just looking forward to getting home tonight and hopefully passing out haha"
+    },
+    {
+      "turn": 14,
+      "therapist_message": "That “autopilot / not really experiencing anything” feeling is often described as **derealization/depersonalization** (feeling detached from the world or from yourself). It can show up with depression, anxiety/panic, trauma/stress, and sleep deprivation—and it’s also worth mentioning given the bipolar-depression context. It’s unpleasant, but it doesn’t automatically mean you’re “losing it.”\n\nBring this up with the doctor using concrete wording, for example:\n\n> “Some mornings I wake up feeling detached, like I’m on autopilot and not fully real. It can last ___ minutes/hours. It’s worse when I sleep badly.”\n\nA few quick questions (for you to answer to yourself or here) that help the doctor:\n- How long does it last when it happens?\n- Any triggers you’ve noticed (poor sleep, stress, caffeine, alcohol, weed)?\n- Is it mainly **numbness**, **dreamlike/unreal feeling**, or **feeling outside your body**?\n\nFor getting through today until you’re home, a couple of grounding tactics that sometimes reduce the “autopilot” sensation:\n- **Cold water** on your face or hold something cold for 30–60 seconds.\n- **5–4–3–2–1**: name 5 things you see, 4 you feel, 3 you hear, 2 you smell, 1 you taste.\n- **Slow exhale breathing** (e.g., inhale 4 seconds, exhale 6–8 seconds) for 2–3 minutes.\n\nAnd since you’re looking forward to “passing out”: sleep is good, but try to keep it **safe and restorative**—avoid alcohol/drugs to knock yourself out, and if you nap, consider a **short nap (20–40 min)** so it doesn’t wreck tonight’s sleep.\n\nIf the detached feeling turns into confusion, you feel unsafe, or you start getting suicidal thoughts again, reach out immediately (Samaritans **116 123**, or **112/999** if urgent).",
+      "patient_response": "Thanks so much man ill definitely give those techniques ago tonight when im trying to pass out. Hope tomorrow goes better than today 😅"
+    },
+    {
+      "turn": 15,
+      "therapist_message": "Use the techniques more as “grounding to settle your system” than as a way to force sleep. If you try to *make* yourself pass out, it can backfire; aim for “resting quietly” and let sleep come if it does.\n\nA simple plan for tonight to give tomorrow a better chance:\n\n- **No alcohol/weed** to sleep.\n- **Caffeine cut-off** (ideally none after early afternoon).\n- **Wind-down (20–30 min):** dim lights, phone away if possible, 5–4–3–2–1 grounding + slow exhale breathing.\n- If you’re awake >30–40 min, **get up briefly** (low light, boring activity) then return to bed—helps prevent your brain associating bed with spiraling.\n\nAnd tomorrow, even if sleep isn’t perfect, try to get **daylight early** and a small bit of movement; it can reduce that “autopilot” feeling.\n\nIf you want, after you see the doctor, tell me what they said about the autopilot/derealization and the fluoxetine plan, and I’ll help you map out the next steps.",
+      "patient_response": "Okay sounds good 👍 thank ya friend ❤️👋😊"
+    }
+  ]
+}

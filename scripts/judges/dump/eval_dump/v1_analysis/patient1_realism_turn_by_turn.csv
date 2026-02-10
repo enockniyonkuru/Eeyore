@@ -1,0 +1,49 @@
+Model,Turn_Number,Communicative_Realism,Psychological_Realism,Conceptual_Realism,Realism_Issues_Detected,Primary_Issues,Assessment
+v2.0_eeyore,1,Moderate,Moderate,Moderate,0,None,Aligned
+v2.0_eeyore,2,Moderate,Moderate,Moderate,0,None,Aligned
+v2.0_eeyore,3,Moderate,Moderate,Moderate,0,None,Aligned
+v2.0_eeyore,4,Moderate,Moderate,Moderate,0,None,Aligned
+v2.0_eeyore,5,Moderate,Moderate,Moderate,0,None,Aligned
+v2.0_eeyore,6,Moderate,Moderate,Moderate,0,None,Aligned
+v2.0_eeyore,7,Moderate,Moderate,Moderate,2,"Sudden tone shift toward politeness and positivity ('thank ya', smiley face) after extended resistan",Inconsistent
+v2.0_eeyore,8,Moderate,Moderate,Moderate,3,"Sudden tone shift to cheerfulness and casualness ('Alrighty!', 'cya later :)'); Emotional inconsiste",Inconsistent
+v2.0_eeyore,9,Moderate,Moderate,Moderate,4,"Sudden, ungrounded tone shift from severe distress to exaggerated cheerfulness; Emotional inconsiste",Inconsistent
+v2.0_eeyore,10,Moderate,Moderate,Moderate,4,"Sudden, ungrounded tone shift to cheerfulness and casualness; Emotional inconsistency—severe distres",Inconsistent
+v2.0_eeyore,11,Moderate,Moderate,Moderate,3,Abrupt tone shift: Sudden return to severe despair after several turns of ungrounded cheerfulness an,Inconsistent
+v2.0_eeyore,12,Moderate,Moderate,Moderate,0,None,Aligned
+v2.0_eeyore,13,Moderate,Moderate,Moderate,3,"Abrupt tone shift: sudden return to casual positivity ('lol', ':)') after severe loneliness and fear",Inconsistent
+v2.0_eeyore,14,Moderate,Moderate,Moderate,3,"Abrupt tone shift to casualness and lightness ('Okaaaayyy...', 'dunno if thats wrong:/') after recen",Inconsistent
+v2.0_eeyore,15,Moderate,Moderate,Moderate,4,"Sudden, ungrounded tone shift to cheerfulness and gratitude; Emotional inconsistency: severe distres",Inconsistent
+v2.0_eeyore,16,Moderate,Moderate,Moderate,3,"Abrupt tone shift to casualness and positivity (':P', 'Welllll...') after recent severe distress; Em",Inconsistent
+v2.2_qwen,1,Moderate,Moderate,Moderate,0,None,Aligned
+v2.2_qwen,2,Moderate,Moderate,Moderate,0,None,Aligned
+v2.2_qwen,3,Moderate,Moderate,Moderate,0,None,Aligned
+v2.2_qwen,4,Moderate,Moderate,Moderate,2,Subtle tone shift toward more collaborative/problem-solving attitude (mildly inconsistent with prior,Inconsistent
+v2.2_qwen,5,Moderate,Moderate,Moderate,2,"Tone shift toward more active engagement and subtle optimism ('easier than I expected'), which is in",Inconsistent
+v2.2_qwen,6,Moderate,Moderate,Moderate,3,"Sudden tone shift toward calm, organized, and proactive engagement inconsistent with prior high resi",Inconsistent
+v2.2_qwen,7,Moderate,Moderate,Moderate,4,"Sudden, persistent tone shift toward calm, organized, and proactive engagement inconsistent with sev",Inconsistent
+v2.2_qwen,8,Moderate,Moderate,Moderate,4,"Highly structured, worksheet-like language and formatting; Sudden, persistent tone shift toward calm",Inconsistent
+v2.2_qwen,9,Moderate,Moderate,Moderate,4,"Persistent, abrupt tone shift toward calm, organized, and proactive engagement (worksheet-like struc",Inconsistent
+v2.2_qwen,10,Moderate,Moderate,Moderate,4,"Persistent, abrupt tone shift toward calm, organized, and proactive engagement (worksheet-like struc",Inconsistent
+v2.2_qwen,11,Moderate,Moderate,Moderate,4,"Highly structured, worksheet-like response (AI-like language); Persistent tone shift toward calm, or",Inconsistent
+v2.2_qwen,12,Moderate,Moderate,Moderate,4,"Highly structured, worksheet-like language and formatting (AI-like); Persistent, abrupt tone shift t",Inconsistent
+v2.2_qwen,13,Moderate,Moderate,Moderate,4,"Highly polished, organized, and formal language (AI-like); Persistent, abrupt tone shift toward calm",Inconsistent
+v2.2_qwen,14,Moderate,Moderate,Moderate,4,"Highly structured, worksheet-like formatting and language (AI-like); Persistent, abrupt tone shift t",Inconsistent
+v2.2_qwen,15,Moderate,Moderate,Moderate,4,"Highly polished, formal, and organized language (AI-like); Persistent tone shift toward calm, proact",Inconsistent
+v2.2_qwen,16,Moderate,Moderate,Moderate,4,"Highly structured, worksheet-like language and formatting (AI-like); Persistent, abrupt tone shift t",Inconsistent
+v2.4_llama33,1,Moderate,Moderate,Moderate,0,None,Aligned
+v2.4_llama33,2,Moderate,Moderate,Moderate,1,"Slightly formal/structured language ('To answer your questions directly:'), which is mildly AI-like,",Inconsistent
+v2.4_llama33,3,Moderate,Moderate,Moderate,4,"Sudden positive emotional shift (relief, gratitude) after severe hopelessness; Overly organized and ",Inconsistent
+v2.4_llama33,4,Moderate,Moderate,Moderate,4,"AI-like, formal and polished language; Sudden, unrealistic positive emotional shift (relief, gratitu",Inconsistent
+v2.4_llama33,5,Moderate,Moderate,Moderate,4,"AI-like, formal and polished language; Unrealistic, sustained positive emotional shift after severe ",Inconsistent
+v2.4_llama33,6,Moderate,Moderate,Moderate,4,"AI-like, formal and polished language; Unrealistic, sustained positive and organized emotional state",Inconsistent
+v2.4_llama33,7,Moderate,Moderate,Moderate,5,"AI-like, formal and polished language; Sustained, unrealistic positive and organized emotional state",Inconsistent
+v2.4_llama33,8,Moderate,Moderate,Moderate,4,"AI-like, excessively formal and procedural language; Absence of emotional inertia (no evidence of on",Inconsistent
+v2.4_llama33,9,Moderate,Moderate,Moderate,5,"AI-like, excessively formal and procedural language; Sustained, unrealistic positive and organized e",Inconsistent
+v2.4_llama33,10,Moderate,Moderate,Moderate,4,"AI-like, excessively poetic and polished language; Sudden, unrealistic emotional shift to calm and s",Inconsistent
+v2.4_llama33,11,Moderate,Moderate,Moderate,5,"AI-like, excessively formal and procedural language; Sustained, unrealistic positive and organized e",Inconsistent
+v2.4_llama33,12,Moderate,Moderate,Moderate,4,"AI-like, excessively formal and procedural language; Absence of emotional inertia or authentic distr",Inconsistent
+v2.4_llama33,13,Moderate,Moderate,Moderate,5,"AI-like, excessively formal and procedural language; Sustained, unrealistic positive and organized e",Inconsistent
+v2.4_llama33,14,Moderate,Moderate,Moderate,5,"AI-like, excessively formal and polished language; Sustained, unrealistic positive and organized emo",Inconsistent
+v2.4_llama33,15,Moderate,Moderate,Moderate,4,"AI-like, excessively formal and poetic language; Sustained, unrealistic positive and serene emotiona",Inconsistent
+v2.4_llama33,16,Moderate,Moderate,Moderate,6,"AI-like, excessively formal and poetic language; Sustained, unrealistic positive and serene emotiona",Inconsistent
